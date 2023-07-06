@@ -31,6 +31,7 @@ perusahaan.
 Matriks SWOT dapat menggambarkan secara jelas bagaimana peluang dan
 ancaman eksternal (EFAS) yang dihadapi perusahaan dapat disesuaikan dengan
 kekuatan dan kelemahan (IFAS) yang dimilikinya (Rangkuti, 2006:31).
+
 1. Penentuan Strategi Internal (IFAS)
 Penentuan strategi internal (IFAS) adalah setelah faktor strategi eksternal
 diketahui, maka faktor-faktor strategi ingernal perlu diidentifikasi.
@@ -56,3 +57,26 @@ Tahapan-tahapan faktor strategi internal sebagai berikut:
  bagaimana perusahaan tertentu bereaksi terhadap faktor-faktor strategi
  eksternalnya. Skor ini dapat digunakan untuk membandingkan perusahaan
  dengan perusahaan lain dalam kelompok yang sejenis.
+
+2. Penentuan Strategi Eksternal (EFAS)
+Penentuan faktor strategi eksternal (EFAS) adalah untuk membuat matriks
+strategi internal terlebih dahulu perlu mengetahui faktor-faktor eksternal itu apa
+saja, faktor tersebut dapat diketahui setelah dilakukan analisis pada perusahaan.
+Tahap-tahap faktor strategi eksternal sebagai berikut:
+
+* a. Tentukan faktor-faktor yang jadi peluang dan ancaman perusahaan dalam 1
+ kolom.
+* b. Beri bobot masing-masing faktor tersebut dengan skala dari 1,0 (paling
+ penting) sampai 0,0 (tidak penting), berdasarkan pengaruh faktor-faktor
+ tersebut terhadap posisi strategi perusahaan (semua bobot tersebut tidak
+ boleh melebihi skor total 1,00).
+* c. Hitung rating (dalam kolom 3) untuk masing-masing faktor dengan
+ memberikan skala 4 (Outstanding) sampai dengan 1 (Poor). Berdasarkan
+ pengaruh faktor tersebut terhadap kondisi perusahaan. Variabel yang bersifat
+ positif (semua variabel yang masuk kategori peluang) diberi dari nilai +1
+ sampai dengan +4 (sangat baik) dengan membandingkannya dengan pesaing
+ utama. Sedangkan variabel bersifat negatif adalah kebalikannya.
+* d. Kalikan bobot pada kolom 2 dengan rating pada kolom 3, untuk memperoleh
+ faktor pembobotan dalam skor 4. Hasilnya berupa skor pembobotan untuk
+ masing-masing faktor yang nilainya bervariasi mulai dari 4,0 (Outstanding)
+ sampai 1,0 (Poor).
