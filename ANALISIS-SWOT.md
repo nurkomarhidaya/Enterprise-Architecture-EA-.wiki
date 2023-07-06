@@ -106,3 +106,80 @@ Strategi ini berdasarkan kegiatan yang bersifat defensive dan berusaha
 meminimalkan kelemahan yang ada serta menghindari ancaman. Strategi WT
 bertujuan untuk menggurangi kelemahan internal dengan menghindari ancaman
 eksternal.
+
+## 4.2. Diagram Analisis SWOT
+
+Setelah didapat hasil tabel bobot skor dari masing-masing IFAS dan EFAS,
+langkah selanjutnya adalah memasukan angka total bobot skor tersebut ke dalam
+diagram analisis SWOT berikut ini:
+1. Kuadran 1: merupakan situasi yang sangat menguntungkan perusahaan.
+Perusahaan tersebut memiliki peluang dan kekuatan sehingga dapat
+memanfaatkan peluang yang ada. Strategi yang harus diterapkan dalam kondisi
+ini adalah mendukung kebijakan pertumbuhan agresif (Growth oriented strategy)
+2. Kuadran 2: meskipun menghadapi berbagai ancaman, perusahaan ini masih
+memiliki kekuatan dari segi internal. Strategi yang harus diterapkan adalah
+menggunakan kekuatan dari segi internal. Strategi yang harus diterapkan adalah
+menggunakan kekuatan untuk memanfaatkan peluang jangka panjang dengan
+cara strategi diverifikasi (produk atau pasar).
+3. Kuadran 3: perusahaan menghadapi peluang pasar yang sangat besar, tetapi di
+lain pihak perusahaan menghadapi kendala atau kelemahan internal. Fokus
+strategi perusahaan ini adalah meminimalkan masalah-masalah internal
+perusahaan sehingga dapat merebut peluang yang lebih baik (turnaround).
+4. Kuadran 4: merupakan situasi yang sangat tidak menguntungkan perusahaan.
+Perusahaan tersebut menghadapi berbagai ancaman dan kelemahan internal
+(Strategi Defensif).
+
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/1ca79120-04a0-4266-be36-2e8403514e9c)
+
+> Keterangan diagram Analisis SWOT:
+1. Strategi Agresif (Intensif)
+Kelompok strategi ini disebut sebagai intensive strategies, karena mensyaratkan
+berbagai upaya yang intensif untuk meningkatkan posisi kompetitif perusahaan
+dengan produk yang ada. Kelompok strategi ini meliputi tiga strategi, yaitu:
+
+* a. Market Penetration
+Strategi penetrasi pasar berusaha untuk meningkatkan pangsa pasar untuk
+produk atau layanan yang ada saat ini di dalam pasar yang ada saat ini
+melalui upaya-upaya pemasaran yang lebih besar. Strategi ini umum
+diterapkan baik sendiri maupun sebagai kombinasi dengan strategi lainnya.
+Termasuk di dalam penetrasi pasar adalah meningkatan jumlah tenaga
+penjualan, peningkatan pembelanjaan iklan, penawaran barang-barang
+promosi secara ekstensif (besar-besaran), atau peningkatan upaya-upaya
+publisitas. Aktivitas pemasaran dan promosi yang intensif dari A-Mild
+Sampoerna dan berbagai perusahaan rokok lainnya merupakan contoh yang
+menarik. Demikian juga dengan upaya McDonald untuk memberikan
+berbagai cinderamata menarik maupun beberapa pabrik farmasi yang
+meningkatkan jumlah detailer obatnya.
+* b. Market Development
+Pengembangan pasar melibatkan upaya-upaya untuk mengenalkan produk
+atau layanan yang ada saat ini kepada berbagai wilayah geografis baru.
+Globalisasi dan iklim perkembangan pasar internasional semakin kondusif
+untuk strategi ini. Hal ini dibutuhkan karena tidak jarang persaingan yang
+demikian ketat pada suatu pasar tertentu menyebabkan pengalihan perhatian
+kepada pasar yang baru merupakan solusi agar perusahaan tidak tersingkir
+dari arena bisnisnya.
+Namun demikian, perlu dicermati bahwa pada wilayah-wilayah tertentu
+masuknya pemain baru yang besar akan menimbulkan pergesaran
+equilibrium persaingan bisnis yang ada. Oleh karenanya, tidak jarang para
+pemain besar akan mengalami tantangan dari para pemain lokal sehingga
+terpaksa harus melakukan berbagai konsesi yang dapat diterima. Berbagai
+perusahaan ritel yang bergerak pada skala grosir dan hypermarket, sering
+mengalami tantangan tersebut. Makro, Alfa, Holland Bakery, Matahari dan
+berbagai perusahaan lainnya, membuka gerai baru di berbagai lokasi
+merupakan contoh penerapan strategi ini.
+c. Product Development
+Pengembangan produk yang berusaha meningkatkan penjualan melalui
+perbaikan atau modifikasi produk atau layanan yang ada saat ini. Biasanya
+strategi pengembangan produk tercermin pada biaya penelitan dan
+pengembangan (Research and Development, disingkat R&D) yang besar.
+Beberapa industri yang sangat didominasi oleh aktivitas R&D adalah
+otomotif, komputer, dan farmasi. Pada industri yang berbasis R&D seperti
+ini, setiap keterlambatan untuk meluncurkan sesuatu yang baru akan berarti
+perusahaan tersebut berpeluang kehilangan posisi kompetitifnya. Dan oleh
+karenanya, aktivitas R&D menjadi tidak pernah berhenti untuk
+menghasilkan suatu perbaikan yang terus-menerus (continuous
+improvement). Rinso dengan berbagai variannya serta Pepsodent dengan
+berbagai variannya merupakan contoh dari strategi ini. Juga munculnya
+berbagai features baru pada produk handphone, komputer, dan perusahaan
+jasa seperti Telkom dengan Telkom Memo-nya merupakan contoh yang
+menarik.
