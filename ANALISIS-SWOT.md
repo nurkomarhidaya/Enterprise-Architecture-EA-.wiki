@@ -32,7 +32,7 @@ Matriks SWOT dapat menggambarkan secara jelas bagaimana peluang dan
 ancaman eksternal (EFAS) yang dihadapi perusahaan dapat disesuaikan dengan
 kekuatan dan kelemahan (IFAS) yang dimilikinya (Rangkuti, 2006:31).
 
-1. Penentuan Strategi Internal (IFAS)
+### 1. Penentuan Strategi Internal (IFAS)
 
 Penentuan strategi internal (IFAS) adalah setelah faktor strategi eksternal
 diketahui, maka faktor-faktor strategi ingernal perlu diidentifikasi.
@@ -59,7 +59,7 @@ Tahapan-tahapan faktor strategi internal sebagai berikut:
  eksternalnya. Skor ini dapat digunakan untuk membandingkan perusahaan
  dengan perusahaan lain dalam kelompok yang sejenis.
 
-2. Penentuan Strategi Eksternal (EFAS)
+### 2. Penentuan Strategi Eksternal (EFAS)
 
 Penentuan faktor strategi eksternal (EFAS) adalah untuk membuat matriks
 strategi internal terlebih dahulu perlu mengetahui faktor-faktor eksternal itu apa
@@ -91,17 +91,17 @@ dengan perusahaan lain dalam kelompok sejenis.
 ![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/893e72ca-ae39-481a-ab51-c208b9bae85a)
 
 > Berikut ini adalah keterangan matriks SWOT:
-1. Strategi SO
+1. **Strategi SO**
 Strategi ini dibuat berdasarkan jalan pikir perusahaan, yaitu dengan
 memanfaatkan seluruh kekuatan untuk merebut dan memanfaatkan peluang
 sebesar-besarnya.
-2. Strategi ST
+2. **Strategi ST**
 Strategi dalam menggunakan kekuatan yang dimiliki perusahaan untuk mengatasi
 ancaman.
-3. Strategi WO
+3. **Strategi WO**
 Strategi ini diterapkan berdasarkan pemanfaatan peluang yang ada dengan cara
 meminimalkan kelemahan yang ada.
-4. Strategi WT
+4. **Strategi WT**
 Strategi ini berdasarkan kegiatan yang bersifat defensive dan berusaha
 meminimalkan kelemahan yang ada serta menghindari ancaman. Strategi WT
 bertujuan untuk menggurangi kelemahan internal dengan menghindari ancaman
@@ -112,33 +112,33 @@ eksternal.
 Setelah didapat hasil tabel bobot skor dari masing-masing IFAS dan EFAS,
 langkah selanjutnya adalah memasukan angka total bobot skor tersebut ke dalam
 diagram analisis SWOT berikut ini:
-1. Kuadran 1: merupakan situasi yang sangat menguntungkan perusahaan.
+1. **Kuadran 1:** merupakan situasi yang sangat menguntungkan perusahaan.
 Perusahaan tersebut memiliki peluang dan kekuatan sehingga dapat
 memanfaatkan peluang yang ada. Strategi yang harus diterapkan dalam kondisi
 ini adalah mendukung kebijakan pertumbuhan agresif (Growth oriented strategy)
-2. Kuadran 2: meskipun menghadapi berbagai ancaman, perusahaan ini masih
+2. **Kuadran 2:** meskipun menghadapi berbagai ancaman, perusahaan ini masih
 memiliki kekuatan dari segi internal. Strategi yang harus diterapkan adalah
 menggunakan kekuatan dari segi internal. Strategi yang harus diterapkan adalah
 menggunakan kekuatan untuk memanfaatkan peluang jangka panjang dengan
 cara strategi diverifikasi (produk atau pasar).
-3. Kuadran 3: perusahaan menghadapi peluang pasar yang sangat besar, tetapi di
+3. **Kuadran 3:** perusahaan menghadapi peluang pasar yang sangat besar, tetapi di
 lain pihak perusahaan menghadapi kendala atau kelemahan internal. Fokus
 strategi perusahaan ini adalah meminimalkan masalah-masalah internal
 perusahaan sehingga dapat merebut peluang yang lebih baik (turnaround).
-4. Kuadran 4: merupakan situasi yang sangat tidak menguntungkan perusahaan.
+4. **Kuadran 4:** merupakan situasi yang sangat tidak menguntungkan perusahaan.
 Perusahaan tersebut menghadapi berbagai ancaman dan kelemahan internal
 (Strategi Defensif).
 
 ![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/1ca79120-04a0-4266-be36-2e8403514e9c)
 
-> Keterangan diagram Analisis SWOT:
+>** Keterangan diagram Analisis SWOT**:
 ### 1. Strategi Agresif (Intensif)
 
 Kelompok strategi ini disebut sebagai intensive strategies, karena mensyaratkan
 berbagai upaya yang intensif untuk meningkatkan posisi kompetitif perusahaan
 dengan produk yang ada. Kelompok strategi ini meliputi tiga strategi, yaitu:
 
-* a. Market Penetration
+* a. _Market Penetration_
 
 Strategi penetrasi pasar berusaha untuk meningkatkan pangsa pasar untuk
 produk atau layanan yang ada saat ini di dalam pasar yang ada saat ini
@@ -153,7 +153,7 @@ menarik. Demikian juga dengan upaya McDonald untuk memberikan
 berbagai cinderamata menarik maupun beberapa pabrik farmasi yang
 meningkatkan jumlah detailer obatnya.
 
-* b. Market Development
+* b. _Market Development_
 
 Pengembangan pasar melibatkan upaya-upaya untuk mengenalkan produk
 atau layanan yang ada saat ini kepada berbagai wilayah geografis baru.
@@ -172,7 +172,7 @@ mengalami tantangan tersebut. Makro, Alfa, Holland Bakery, Matahari dan
 berbagai perusahaan lainnya, membuka gerai baru di berbagai lokasi
 merupakan contoh penerapan strategi ini.
 
-* c. Product Development
+* c. _Product Development_
 
 Pengembangan produk yang berusaha meningkatkan penjualan melalui
 perbaikan atau modifikasi produk atau layanan yang ada saat ini. Biasanya
@@ -208,14 +208,14 @@ rokok membeli Kraft General Food, sebuah perusahaan makanan dalam
 kelompok Nestle. Hal ini dilakukan karena konsumsi rokok semakin menurun
 akibat peningkatan kesadaaran konsumen atas kesehatan dan bahaya rokok.
 
-* a. Concentric Diversification
+* a. _Concentric Diversification_
 
 Diversifikasi terkonsentrasi merupakan suatu strategi yang menghasilkan
 produk atau layanan baru tetapi berhubungan/terkait dengan yang telah ada.
 Contoh dari strategi ini adalah Harian Kompas yang memunculkan berbagai
 suratkabar, tabloid, dan majalah baru.
 
-* b. Horizontal Diversification
+* b. _Horizontal Diversification_
 
 Jika suatu perusahaan menerapkan strategi yang menambah produk atau
 layanan baru yang tidak berhubungan/terkait dengan yang telah ada, tetapi
@@ -223,7 +223,7 @@ ditujukan kepada pasar/ konsumen yang telah ada disebut sebagai
 diversifikasi horizontal. Perhatikan Garuda Indonesia Airways yang
 memiliki beberapa jaringan hotel di Indonesia.
 
-* c. Conglomerate Diversification
+* c. _Conglomerate Diversification_
 
 Ketika suatu perusahaan menambah suatu produk atau layanan baru yang
 tidak terkait/ berhubungan dengan yang sekarang ada, maka strategi tersebut
@@ -235,17 +235,17 @@ untuk bergerak di sektor properti atau ketika Bimantara memasuki sektor
 televisi merupakan dua contoh strategi konglomerasi. Demikian pula
 Maspion dengan Maspion Bank-nya.
 
-### 3. Strategi turnaround
-Strategi turnaround dilakukan ketika organisasi mengelompok kembali melalui
+### 3. Strategi _turnaround_
+Strategi _turnaround _dilakukan ketika organisasi mengelompok kembali melalui
 reduksi biaya dan aset dalam upaya membalikkan proses penurunan penjualan
 dan laba perusahaan. Strategi ini terkadang dikenal sebagai strategi
 reorganizational. Tujuan dari strategi ini adalah untuk memperkokoh keunggulan
-yang membedakan (distinctive competences) yang dimiliki perusahaan. Pada
+yang membedakan (_distinctive competences_) yang dimiliki perusahaan. Pada
 masa strategi ini dijalankan, operasi perusahaan berjalan dengan sumber daya
 (terutama dana) yang terbatas dan akan berada pada kondisi penuh tekanan dari
 berbagai pihak seperti pemilik saham, pegawai, dan media.
 
-Strategi turnaround dapat berbentuk penjualan aset untuk memperoleh dana
+Strategi _turnaround _dapat berbentuk penjualan aset untuk memperoleh dana
 tunai, pemangkasan lini produk (product line), menutup bisnis yang kurang
 menguntungkan atau yang tidak termasuk core competence perusahaan, otomasi
 proses, pengurangan jumlah pegawai, dan penerapan sistem kontrol pengeluaran
@@ -267,7 +267,7 @@ eksternal yang sulit (terkadang tidak mungkin) dikontrol dan diprediksi. Strateg
 defensif seringpula dikenal sebagai survival strategy, yang cenderung terjadi
 dalam suasana krisis ekonomi.
 
-* a. Joint Venture
+* a. _Joint Venture_
 
 Joint Venture, biasa disingkat JV, merupakan strategi yang sangat populer.
 Strategi ini muncul ketika dua atau lebih perusahaan membentuk suatu
@@ -294,7 +294,7 @@ Berbagai kisah di balik strategi Microsoft memasuki pasar Cina merupakan
 contoh penerapan strategi JV. Di bidang media adalah hadirnya Harian
 Surya di Surabaya sebagai hasil JV antara Kompas dan Pos Kota.
 
-* b. Divestiture
+* b. _Divestiture_
 
 Menjual sebuah divisi usaha atau bagian dari organisasi perusahaan disebut
 sebagai strategi divestasi. Seringkali strategi divestasi dilakukan dalam
@@ -312,7 +312,7 @@ Sampoerna untuk melepas berbagai bisnisnya seperti perbankan, properti,
 dan transportasi (dalam rangka kembali ke inti usahanya, rokok) sebelum
 krisis melanda Indonesia merupakan suatu contoh strategi ini.
 
-* c. Liquidation
+* c. _Liquidation_
 
 Strategi likuidasi dapat diidentifikasi ketika perusahaan melakukan
 penjualan seluruh asetnya secara bagian per bagian untuk menghasilkan dana
@@ -321,7 +321,7 @@ cenderung secara emosional sulit dijalani. Namun demikian, bisa dimengerti
 bahwa lebih baik menghentikan operasi daripada mengalami kerugian yang
 lebih besar. Likuidasi berbagai bank di Indonesia merupakan contoh.
 
-* d. Combination
+* d. _Combination_
 
 Strategi kombinasi adalah perpaduan antara dua atau lebih strategi yang
 dijalankan secara simultan. Namun demikian, perlu diperhatikan bahwa
