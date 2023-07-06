@@ -209,17 +209,22 @@ kelompok Nestle. Hal ini dilakukan karena konsumsi rokok semakin menurun
 akibat peningkatan kesadaaran konsumen atas kesehatan dan bahaya rokok.
 
 * a. Concentric Diversification
+
 Diversifikasi terkonsentrasi merupakan suatu strategi yang menghasilkan
 produk atau layanan baru tetapi berhubungan/terkait dengan yang telah ada.
 Contoh dari strategi ini adalah Harian Kompas yang memunculkan berbagai
 suratkabar, tabloid, dan majalah baru.
+
 * b. Horizontal Diversification
+
 Jika suatu perusahaan menerapkan strategi yang menambah produk atau
 layanan baru yang tidak berhubungan/terkait dengan yang telah ada, tetapi
 ditujukan kepada pasar/ konsumen yang telah ada disebut sebagai
 diversifikasi horizontal. Perhatikan Garuda Indonesia Airways yang
 memiliki beberapa jaringan hotel di Indonesia.
+
 * c. Conglomerate Diversification
+
 Ketika suatu perusahaan menambah suatu produk atau layanan baru yang
 tidak terkait/ berhubungan dengan yang sekarang ada, maka strategi tersebut
 disebut sebagai diversifikasi konglomerat. Pada beberapa kasus terjadi
@@ -229,3 +234,112 @@ kembali salah satu atau lebih devisinya. Ketika Lippobank memutuskan
 untuk bergerak di sektor properti atau ketika Bimantara memasuki sektor
 televisi merupakan dua contoh strategi konglomerasi. Demikian pula
 Maspion dengan Maspion Bank-nya.
+
+### 3. Strategi turnaround
+Strategi turnaround dilakukan ketika organisasi mengelompok kembali melalui
+reduksi biaya dan aset dalam upaya membalikkan proses penurunan penjualan
+dan laba perusahaan. Strategi ini terkadang dikenal sebagai strategi
+reorganizational. Tujuan dari strategi ini adalah untuk memperkokoh keunggulan
+yang membedakan (distinctive competences) yang dimiliki perusahaan. Pada
+masa strategi ini dijalankan, operasi perusahaan berjalan dengan sumber daya
+(terutama dana) yang terbatas dan akan berada pada kondisi penuh tekanan dari
+berbagai pihak seperti pemilik saham, pegawai, dan media.
+
+Strategi turnaround dapat berbentuk penjualan aset untuk memperoleh dana
+tunai, pemangkasan lini produk (product line), menutup bisnis yang kurang
+menguntungkan atau yang tidak termasuk core competence perusahaan, otomasi
+proses, pengurangan jumlah pegawai, dan penerapan sistem kontrol pengeluaran
+biaya. Pengurangan kapasitas produksi berbagai perusahaan selama krisis
+moneter di Indonesia dapat diangkat sebagai contoh. Demikian pula dengan
+kebijakan PHK maupun pemulangan tenaga kerja asing demi menjaga
+keberlangsungan bisnis selama krisis.
+
+Yang perlu diperhatikan adalah keputusan untuk membangkrutkan diri bisa juga
+hadir sebagai salah satu bentuk penerapan strategi penciutan ini. Oleh karenanya
+perlu dicermati hubungan antar perusahaan dalam satu kelompok usaha dan
+kesehatan keuangan keseluruhan kelompok usaha tersebut dalam kaitan dengan
+strategi pembangkrutan diri ini.
+
+### 4. Strategi Defensive
+Pada prinsipnya, strategi defensif ditujukan untuk mempertahankan eksistensi
+perusahaan dari semakin ketatnya persaingan bisnis dan berbagai ketidakpastian
+eksternal yang sulit (terkadang tidak mungkin) dikontrol dan diprediksi. Strategi
+defensif seringpula dikenal sebagai survival strategy, yang cenderung terjadi
+dalam suasana krisis ekonomi.
+
+* a. Joint Venture
+
+Joint Venture, biasa disingkat JV, merupakan strategi yang sangat populer.
+Strategi ini muncul ketika dua atau lebih perusahaan membentuk suatu
+kerjasama atau konsorsium dalam rangka memanfaatkan peluang yang ada
+secara bersama-sama. Strategi ini masuk dalam kategori strategi defensif
+karena perusahaan yang melakukan JV tidak berminat untuk bekerja/
+mengambil resiko sendiri. Tidak jarang, pihak-pihak yang bermaksud
+melakukan kerjasama tersebut membentuk suatu perusahaan baru dengan
+tujuan menjalankan kerjasama yang dimaksud. JV bisa terjadi dalam
+berbagai bentuk seperti R&D, jaringan dan sistem distribusi, kesepakatan
+linsensi, kesepakatan produksi, juga upaya untuk mengajukan penawaran
+bersama agar dapat memenangkan suatu tender.
+
+JV dan kesepakatan kerjasama banyak digunakan secara luas karena
+kemampuannya untuk meningkatkan komunikasi dan jaringan kerja, untuk
+melakukan operasi secara global, serta untuk menurunkan resiko. Bahkan
+kesepakatan kerjasama antar perusahaan yang sedang bersaing secara
+langsung juga terjadi. Biasanya kesepakatan kerjasama ini merupakan
+jembatan untuk mensinergikan keunggulan kempetitif di bidang masingmasing,
+baik itu teknologi, distribusi, riset dasar, maupun kapasitas produksi.
+Strategi ini begitu populer di kelompok industri yang bersifat padat modal
+(intensive capital) dan penuh resiko, seperti industri farmasi dan komputer.
+Berbagai kisah di balik strategi Microsoft memasuki pasar Cina merupakan
+contoh penerapan strategi JV. Di bidang media adalah hadirnya Harian
+Surya di Surabaya sebagai hasil JV antara Kompas dan Pos Kota.
+
+* b. Divestiture
+
+Menjual sebuah divisi usaha atau bagian dari organisasi perusahaan disebut
+sebagai strategi divestasi. Seringkali strategi divestasi dilakukan dalam
+rangka memperoleh dana segar bagi kepentingan investasi atau akuisisi
+strategik lebih lanjut atau di bidang lain yang lebih prospektif. Divestasi bisa
+pula merupakan bagian dari keseluruhan strategi penciutan untuk
+membersihkan /menyingkirkan berbagai bisnis yang tidak menguntungkan,
+yang membutuhkan terlalu banyak modal, atau bagian yang tidak
+sepenuhnya sesuai dengan aktivitas perusahaan.
+
+Strategi divestasi menjadi populer ketika perusahaan berupaya untuk
+kembali dalam core competence-nya serta mengurangi kompleksitas
+diversifikasinya agar lebih terkelola dengan baik. Keputusan PT. HM
+Sampoerna untuk melepas berbagai bisnisnya seperti perbankan, properti,
+dan transportasi (dalam rangka kembali ke inti usahanya, rokok) sebelum
+krisis melanda Indonesia merupakan suatu contoh strategi ini.
+
+* c. Liquidation
+
+Strategi likuidasi dapat diidentifikasi ketika perusahaan melakukan
+penjualan seluruh asetnya secara bagian per bagian untuk menghasilkan dana
+tunai. Likuidasi biasanya dipahami sebagai pengakuan atas kekalahan dan
+cenderung secara emosional sulit dijalani. Namun demikian, bisa dimengerti
+bahwa lebih baik menghentikan operasi daripada mengalami kerugian yang
+lebih besar. Likuidasi berbagai bank di Indonesia merupakan contoh.
+
+* d. Combination
+
+Strategi kombinasi adalah perpaduan antara dua atau lebih strategi yang
+dijalankan secara simultan. Namun demikian, perlu diperhatikan bahwa
+strategi kombinasi harus dioperasikan secara sangat hati-hati karena jika
+terlalu dalam dalam membawa resiko yang lebih besar. Tidak ada
+perusahaan yang dapat menerapkan semua strategi secara bersamaan
+meskipun semuanya ditujukan utnuk memberikan keuntungan pada
+perusahaan. Oleh karenanya, di tengah sulitnya penentuan yang diambil,
+skala prioritas yang baik dan tepat perlu dibangun. Hal ini dibutuhkan karena
+sumber daya yang dimiliki perusahaan tentunya memiliki keterbatasan
+tertentu. Prioritas sangat dibutuhkan, karena dalam penerapan strategi
+kombinasi akan berarti pula terjadinya penyebaran sumber daya dan
+kemampuan yang mungkin akan terbaca oleh kompetitor sehingga mereka
+dapat mengambil langkah-langkah yang justru membahayakan posisi
+perusahaan.
+
+Dalam suatu perusahaan yang sangat terdiversifikasi, strategi kombinasi
+seringkali diterapkan ketika divisi-divisi yang ada menerapkan strategi
+berbeda. Demikian juga perusahaan yang sedang berusaha untuk
+mempertahankan operasinya (struggle for survival) biasanya menerapkan
+strategi kombinasi dari beberapa strategi defensif secara simultan.
