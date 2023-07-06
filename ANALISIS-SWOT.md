@@ -33,6 +33,7 @@ ancaman eksternal (EFAS) yang dihadapi perusahaan dapat disesuaikan dengan
 kekuatan dan kelemahan (IFAS) yang dimilikinya (Rangkuti, 2006:31).
 
 1. Penentuan Strategi Internal (IFAS)
+
 Penentuan strategi internal (IFAS) adalah setelah faktor strategi eksternal
 diketahui, maka faktor-faktor strategi ingernal perlu diidentifikasi.
 Tahapan-tahapan faktor strategi internal sebagai berikut:
@@ -59,6 +60,7 @@ Tahapan-tahapan faktor strategi internal sebagai berikut:
  dengan perusahaan lain dalam kelompok yang sejenis.
 
 2. Penentuan Strategi Eksternal (EFAS)
+
 Penentuan faktor strategi eksternal (EFAS) adalah untuk membuat matriks
 strategi internal terlebih dahulu perlu mengetahui faktor-faktor eksternal itu apa
 saja, faktor tersebut dapat diketahui setelah dilakukan analisis pada perusahaan.
