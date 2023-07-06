@@ -82,3 +82,8 @@ Tahap-tahap faktor strategi eksternal sebagai berikut:
  faktor pembobotan dalam skor 4. Hasilnya berupa skor pembobotan untuk
  masing-masing faktor yang nilainya bervariasi mulai dari 4,0 (Outstanding)
  sampai 1,0 (Poor).
+* e. Jumlahkan skor pembobotan (pada kolom 4), untuk memperoleh total skor
+pembobotan bagi perusahaan yang bersangkutan. Nilai total ini menunjukan
+bagaimana perusahaan tertentu bereaksi terhadap faktor-faktor strategi
+eksternalnya. Skor ini dapat digunakan untuk membandingkan perusahaan
+dengan perusahaan lain dalam kelompok sejenis.
