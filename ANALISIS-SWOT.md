@@ -133,11 +133,13 @@ Perusahaan tersebut menghadapi berbagai ancaman dan kelemahan internal
 
 > Keterangan diagram Analisis SWOT:
 1. Strategi Agresif (Intensif)
+
 Kelompok strategi ini disebut sebagai intensive strategies, karena mensyaratkan
 berbagai upaya yang intensif untuk meningkatkan posisi kompetitif perusahaan
 dengan produk yang ada. Kelompok strategi ini meliputi tiga strategi, yaitu:
 
 * a. Market Penetration
+
 Strategi penetrasi pasar berusaha untuk meningkatkan pangsa pasar untuk
 produk atau layanan yang ada saat ini di dalam pasar yang ada saat ini
 melalui upaya-upaya pemasaran yang lebih besar. Strategi ini umum
@@ -150,7 +152,9 @@ Sampoerna dan berbagai perusahaan rokok lainnya merupakan contoh yang
 menarik. Demikian juga dengan upaya McDonald untuk memberikan
 berbagai cinderamata menarik maupun beberapa pabrik farmasi yang
 meningkatkan jumlah detailer obatnya.
+
 * b. Market Development
+
 Pengembangan pasar melibatkan upaya-upaya untuk mengenalkan produk
 atau layanan yang ada saat ini kepada berbagai wilayah geografis baru.
 Globalisasi dan iklim perkembangan pasar internasional semakin kondusif
@@ -167,7 +171,9 @@ perusahaan ritel yang bergerak pada skala grosir dan hypermarket, sering
 mengalami tantangan tersebut. Makro, Alfa, Holland Bakery, Matahari dan
 berbagai perusahaan lainnya, membuka gerai baru di berbagai lokasi
 merupakan contoh penerapan strategi ini.
+
 c. Product Development
+
 Pengembangan produk yang berusaha meningkatkan penjualan melalui
 perbaikan atau modifikasi produk atau layanan yang ada saat ini. Biasanya
 strategi pengembangan produk tercermin pada biaya penelitan dan
