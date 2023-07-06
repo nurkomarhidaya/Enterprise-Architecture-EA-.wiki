@@ -172,7 +172,7 @@ mengalami tantangan tersebut. Makro, Alfa, Holland Bakery, Matahari dan
 berbagai perusahaan lainnya, membuka gerai baru di berbagai lokasi
 merupakan contoh penerapan strategi ini.
 
-c. Product Development
+* c. Product Development
 
 Pengembangan produk yang berusaha meningkatkan penjualan melalui
 perbaikan atau modifikasi produk atau layanan yang ada saat ini. Biasanya
