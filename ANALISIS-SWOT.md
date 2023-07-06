@@ -207,3 +207,25 @@ kecenderungan menurun (decline), seperti ketika Philip Morris, sebuah produsen
 rokok membeli Kraft General Food, sebuah perusahaan makanan dalam
 kelompok Nestle. Hal ini dilakukan karena konsumsi rokok semakin menurun
 akibat peningkatan kesadaaran konsumen atas kesehatan dan bahaya rokok.
+
+* a. Concentric Diversification
+Diversifikasi terkonsentrasi merupakan suatu strategi yang menghasilkan
+produk atau layanan baru tetapi berhubungan/terkait dengan yang telah ada.
+Contoh dari strategi ini adalah Harian Kompas yang memunculkan berbagai
+suratkabar, tabloid, dan majalah baru.
+* b. Horizontal Diversification
+Jika suatu perusahaan menerapkan strategi yang menambah produk atau
+layanan baru yang tidak berhubungan/terkait dengan yang telah ada, tetapi
+ditujukan kepada pasar/ konsumen yang telah ada disebut sebagai
+diversifikasi horizontal. Perhatikan Garuda Indonesia Airways yang
+memiliki beberapa jaringan hotel di Indonesia.
+* c. Conglomerate Diversification
+Ketika suatu perusahaan menambah suatu produk atau layanan baru yang
+tidak terkait/ berhubungan dengan yang sekarang ada, maka strategi tersebut
+disebut sebagai diversifikasi konglomerat. Pada beberapa kasus terjadi
+bahwa strategi ini dilakukan dengan tujuan untuk memperoleh keuntungan
+melalui aktivitas memecah perusahaan yang telah dibeli atau menjual
+kembali salah satu atau lebih devisinya. Ketika Lippobank memutuskan
+untuk bergerak di sektor properti atau ketika Bimantara memasuki sektor
+televisi merupakan dua contoh strategi konglomerasi. Demikian pula
+Maspion dengan Maspion Bank-nya.
