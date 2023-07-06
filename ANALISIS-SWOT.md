@@ -87,3 +87,22 @@ pembobotan bagi perusahaan yang bersangkutan. Nilai total ini menunjukan
 bagaimana perusahaan tertentu bereaksi terhadap faktor-faktor strategi
 eksternalnya. Skor ini dapat digunakan untuk membandingkan perusahaan
 dengan perusahaan lain dalam kelompok sejenis.
+
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/893e72ca-ae39-481a-ab51-c208b9bae85a)
+
+> Berikut ini adalah keterangan matriks SWOT:
+1. Strategi SO
+Strategi ini dibuat berdasarkan jalan pikir perusahaan, yaitu dengan
+memanfaatkan seluruh kekuatan untuk merebut dan memanfaatkan peluang
+sebesar-besarnya.
+2. Strategi ST
+Strategi dalam menggunakan kekuatan yang dimiliki perusahaan untuk mengatasi
+ancaman.
+3. Strategi WO
+Strategi ini diterapkan berdasarkan pemanfaatan peluang yang ada dengan cara
+meminimalkan kelemahan yang ada.
+4. Strategi WT
+Strategi ini berdasarkan kegiatan yang bersifat defensive dan berusaha
+meminimalkan kelemahan yang ada serta menghindari ancaman. Strategi WT
+bertujuan untuk menggurangi kelemahan internal dengan menghindari ancaman
+eksternal.
