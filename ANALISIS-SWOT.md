@@ -189,3 +189,5 @@ berbagai variannya merupakan contoh dari strategi ini. Juga munculnya
 berbagai features baru pada produk handphone, komputer, dan perusahaan
 jasa seperti Telkom dengan Telkom Memo-nya merupakan contoh yang
 menarik.
+
+2. Strategi Diversifikasi
