@@ -132,7 +132,7 @@ Perusahaan tersebut menghadapi berbagai ancaman dan kelemahan internal
 ![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/1ca79120-04a0-4266-be36-2e8403514e9c)
 
 > Keterangan diagram Analisis SWOT:
-1. Strategi Agresif (Intensif)
+### 1. Strategi Agresif (Intensif)
 
 Kelompok strategi ini disebut sebagai intensive strategies, karena mensyaratkan
 berbagai upaya yang intensif untuk meningkatkan posisi kompetitif perusahaan
@@ -190,4 +190,20 @@ berbagai features baru pada produk handphone, komputer, dan perusahaan
 jasa seperti Telkom dengan Telkom Memo-nya merupakan contoh yang
 menarik.
 
-2. Strategi Diversifikasi
+### 2. Strategi Diversifikasi
+Dari waktu ke waktu semakin sedikit perusahaan yang melakukan diversifikasi
+usaha, justru karena kompleksitas persoalan yang dimunculkan oleh strategi ini.
+Suatu kelompok usaha yang bergerak pada sektor yang beragam tentunya
+sangatlah sulit dikelola. Pada dekade 1960-an dan 1970-an, strategi diversifikasi
+menjadi populer karena setiap perusahaan berusaha semaksimal mungkin agar
+tidak tergantung hanya pada satu jenis usaha saja. Tetapi konsep pemikiran
+tersebut mulai surut sejak dekade 1980-an. Pada prinsipnya kecenderungan baru
+tersebut dimotori oleh keinginan untuk menjadi lebih baik dan tidak bergerak
+terlalu jauh dari basis kompetensi utama (core competence) setiap perusahaan.
+Namun demikian, hal tersebut bukan berarti strategi diversifikasi sudah benarbenar
+hilang. Masih cukup banyak pula perusahaan yang berhasil dengan strategi
+ini, terutama bagi perusahaan yang bergerak di wilayah bisnis yang mengalami
+kecenderungan menurun (decline), seperti ketika Philip Morris, sebuah produsen
+rokok membeli Kraft General Food, sebuah perusahaan makanan dalam
+kelompok Nestle. Hal ini dilakukan karena konsumsi rokok semakin menurun
+akibat peningkatan kesadaaran konsumen atas kesehatan dan bahaya rokok.
