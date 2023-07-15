@@ -1,11 +1,3 @@
-# Pengantar Arsitektur Enterprise
-
-Arsitektur _Enterprise_ mendeskripsikan rencana pengembangan suatu sistem atau sekumpulan sistem. 
-
-Arsitektur _enterprise_ merupakan salah satu ilmu teknologi informasi yang penting, agar ketika akan mengembangkan, memanfaatkan, dan mengimplementasikan teknologi informasi dapat selaras dengan kebutuhan bisnis suatu perusahaan.  
-
-Pada pembahasaan ini, akan  dijelaskan konsep dan pengertian, peran dan komponen arsitektur enterprise
-
 # Skema Pembelajaran Enterprise Aesitektur 
 
 Skema pembelajaran _Enterprise Architecture_ adalah pendekatan yang digunakan untuk memahami dan menerapkan konsep, metodologi, dan praktik Arsitektur Enterprise. Skema pembelajaran ini mencakup serangkaian langkah atau tahapan yang membantu individu atau organisasi dalam memperoleh pengetahuan dan keterampilan yang diperlukan untuk menjadi praktisi Arsitektur Enterprise yang kompeten. Berikut adalah penjelasan umum tentang skema pembelajaran Enterprise Architecture:
