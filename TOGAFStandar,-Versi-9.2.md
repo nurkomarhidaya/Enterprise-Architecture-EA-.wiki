@@ -1,0 +1,3 @@
+TOGAF®standar adalah kerangka kerja konsensus industri terbuka untuk Arsitektur Perusahaan. Ini adalah kerangka kerja dasar, yang berarti dapat diterapkan pada pengembangan segala jenis arsitektur dalam konteks apa pun. Kerangka dasar ini dilengkapi dengan _The Open Group TOGAF Library_, portofolio materi panduan yang luas dan berkembang, memberikan panduan praktis dalam penerapan kerangka TOGAF dalam konteks tertentu.
+
+Standar TOGAF, Versi 9.2 adalah pembaruan standar TOGAF 9.1 untuk memberikan panduan tambahan, memperbaiki kesalahan, mengatasi beberapa tantangan struktural, dan menghapus konten usang. Semua perubahan ini akan membuat framework TOGAF lebih mudah digunakan dan dipelihara.2 
