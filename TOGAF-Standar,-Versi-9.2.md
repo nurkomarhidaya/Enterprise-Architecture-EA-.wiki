@@ -166,4 +166,44 @@ Press, 1979
 * ■ The SOA Patterns community website (refer to www.soapatterns.org/), dedicated to the ongoing
 * development and expansion of the SOA design pattern catalog
 * ■ The Volere website has a useful list of leading requirements tools www.volere.co.uk/tools.htm
+
+# 2.1 Apa itu Standar TOGAF?
+
+Standar TOGAF adalah kerangka kerja arsitektur. Ini menyediakan metode dan alat untuk membantu dalam penerimaan, produksi, penggunaan, dan pemeliharaan Arsitektur Perusahaan. Ini didasarkan pada model proses berulang yang didukung oleh praktik terbaik dan kumpulan aset arsitektur yang ada yang dapat digunakan kembali.
+
+# 2.2 Apa itu Arsitektur dalam Konteks Standar TOGAF? 
+
+## ISO/IEC/IEEE 42010: 2011 mendefinisikan "arsitektur" sebagai:
+"Konsep dasar atau sifat dari suatu sistem di lingkungannya diwujudkan dalam unsur-unsurnya, hubungan, dan prinsip-prinsip desain dan evolusi."
+
+Standar TOGAF mencakup tetapi tidak secara ketat mematuhi terminologi ISO/IEC/IEEE 42010: 2011. Selain definisi "arsitektur" ISO/IEC/IEEE 42010: 2011, standar TOGAF mendefinisikan arti kedua tergantung pada konteksnya:
+
+"Struktur komponen, keterkaitannya, dan prinsip serta pedoman yang mengatur desain dan evolusinya dari waktu ke waktu."
+Standar TOGAF menganggap perusahaan sebagai suatu sistem dan berupaya mencapai keseimbangan antara mempromosikan konsep dan terminologi yang diambil dari standar yang relevan, dan terminologi yang diterima secara umum yang akrab bagi mayoritas pembaca TOGAF. 
+Untuk lebih lanjut tentang terminologi, lihat bagian 3 dan Bagian IV,Bab 31.
+
+# 2.3 Jenis Arsitektur Apa yang Dihadapi Standar TOGAF?
+Ada empat domain arsitektur yang secara umum diterima sebagai himpunan bagian dari keseluruhan Arsitektur Perusahaan, yang kesemuanya dirancang untuk didukung oleh standar TOGAF:
+
+* ■ Arsitektur Bisnis mendefinisikan strategi bisnis, tata kelola, organisasi, dan proses bisnis utama
+* ■ Arsitektur Data menggambarkan struktur aset data logis dan fisik organisasi dan sumber daya manajemen data
+* ■ Arsitektur Aplikasi menyediakan cetak biru untuk aplikasi individual yang akan digunakan, interaksinya, dan hubungannya dengan proses bisnis inti organisasi
+* ■Arsitektur Teknologi menjelaskan kemampuan perangkat lunak dan perangkat keras logis yang diperlukan untuk mendukung penerapan layanan bisnis, data, dan aplikasi; ini termasuk infrastruktur TI, middleware, jaringan, komunikasi, pemrosesan, standar, dll.
  
+# 2.4 Metode Pengembangan Arsitektur
+Metode Pengembangan Arsitektur TOGAF (ADM) menyediakan proses yang teruji dan dapat diulang untuk mengembangkan arsitektur. ADM termasuk membangun kerangka kerja arsitektur, mengembangkan konten arsitektur, transisi, dan mengatur realisasi arsitektur.
+
+Semua aktivitas ini dilakukan dalam siklus iteratif dari definisi dan realisasi arsitektur berkelanjutan yang memungkinkan organisasi mengubah perusahaan mereka dengan cara yang terkendali sebagai respons terhadap tujuan dan peluang bisnis
+
+## Tahapan dalam ADM adalah sebagai berikut:
+* ■ Fase Pendahuluan (Preliminary Phase) menjelaskan kegiatan persiapan dan inisiasi yang diperlukan untuk membuat Kemampuan Arsitektur termasuk penyesuaian kerangka kerja TOGAF dan definisi Prinsip Arsitektur
+* ■ Fase A: Visi Arsitektur (Architecture Vision) menggambarkan fase awal dari siklus pengembangan arsitektur Ini mencakup informasi tentang menentukan ruang lingkup inisiatif pengembangan arsitektur, mengidentifikasi pemangku kepentingan, membuat Visi Arsitektur, dan mendapatkan persetujuan untuk melanjutkan pengembangan arsitektur.
+* ■Fase B: Arsitektur Bisnis (Business Architecture) menjelaskan tentang pengembangan Arsitektur Bisnis untuk mendukung Architecture Vision yang telah disepakati
+* ■Fase C: Arsitektur Sistem Informasi (Information Systems Architectures) menjelaskan tentang pengembangan Arsitektur Sistem Informasi untuk mendukung Architecture Vision yang telah disepakati
+* ■Fase D: Arsitektur Teknologi (Technology Architecture) menjelaskan perkembangan Arsitektur Teknologi untuk mendukung Architecture Vision yang telah disepakati
+* ■Fase E: Peluang & Solusi (Opportunities & Solutions) melakukan perencanaan implementasi awal dan identifikasi kendaraan pengiriman untuk arsitektur yang ditentukan pada fase sebelumnya
+* ■Fase F: Perencanaan Migrasi (Migration Planning) membahas cara berpindah dari Baseline ke Arsitektur Target dengan menyelesaikan Rencana Implementasi dan Migrasi yang terperinci
+* ■Fase G: Tata Kelola Implementasi (Implementation Governance) memberikan pengawasan arsitektur implementasi
+* ■Fase H: Manajemen Perubahan Arsitektur (Architecture Change Management) menetapkan prosedur untuk mengelola perubahan ke arsitektur baru
+* ■Manajemen Persyaratan (Requirements Management) memeriksa proses mengelola persyaratan arsitektur di seluruh ADM
+
