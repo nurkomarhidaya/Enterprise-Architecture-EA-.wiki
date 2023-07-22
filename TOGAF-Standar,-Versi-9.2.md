@@ -1,10 +1,85 @@
-MEngutip dari **The Open Group Standard, The TOGAF® Standard, Version 9.2, ISBN: 1-947754-11-9, Document Number: C182**
+Mengutip dari **The Open Group Standard, The TOGAF® Standard, Version 9.2, ISBN: 1-947754-11-9, Document Number: C182**
 
 Standar TOGAF adalah kerangka kerja untuk Arsitektur Perusahaan. Ini dapat digunakan secara bebas oleh organisasi mana pun yang ingin mengembangkan Arsitektur Perusahaan untuk digunakan dalam organisasi itu (lihat Bagian 1.4.1).
 
 TOGAF®standar adalah kerangka kerja konsensus industri terbuka untuk Arsitektur Perusahaan. Ini adalah kerangka kerja dasar, yang berarti dapat diterapkan pada pengembangan segala jenis arsitektur dalam konteks apa pun. Kerangka dasar ini dilengkapi dengan _The Open Group TOGAF Library_, portofolio materi panduan yang luas dan berkembang, memberikan panduan praktis dalam penerapan kerangka TOGAF dalam konteks tertentu.
 
 Standar TOGAF dikembangkan dan dikelola oleh anggota The Open Group, yang bekerja dalam Forum Arsitektur (www.opengroup.org/arsitektur). Pengembangan asli TOGAF Versi 1 pada tahun 1995 didasarkan pada Kerangka Kerja Arsitektur Teknis untuk Manajemen Informasi (TAFIM), yang dikembangkan oleh Departemen Pertahanan AS (DoD). DoD memberikan izin dan dorongan eksplisit kepada The Open Group untuk menciptakan Versi 1 dari standar TOGAF dengan mengembangkan TAFIM, yang merupakan hasil dari upaya pengembangan selama bertahun-tahun dan investasi Pemerintah AS yang bernilai jutaan dolar.
+
+# Tinjauan Eksekutif
+Bagian ini memberikan tinjauan eksekutif tentang Arsitektur Perusahaan, konsep dasar tentang apa itu (bukan hanya nama lain untuk Arsitektur TI), dan mengapa diperlukan. Ini memberikan ringkasan manfaat membangun Arsitektur Perusahaan dan mengadopsi pendekatan TOGAF untuk mencapainya
+
+# Apa itu perusahaan?
+Standar TOGAF menganggap "perusahaan" sebagai kumpulan organisasi yang memiliki tujuan bersama.
+Misalnya, suatu perusahaan dapat berupa:
+* ■Seluruh perusahaan atau divisi dari perusahaan
+* ■Instansi pemerintah atau satu departemen pemerintah
+* ■Rantai organisasi yang jauh secara geografis dihubungkan bersama oleh kepemilikan bersama
+* ■Sekelompok negara atau pemerintah bekerja sama untuk menciptakan pengiriman atau infrastruktur yang umum atau dapat dibagikan
+* ■Kemitraan dan aliansi bisnis yang bekerja sama, seperti konsorsium atau rantai pasokan
+
+Istilah "Perusahaan" dalam konteks "Arsitektur Perusahaan" dapat diterapkan baik untuk seluruh perusahaan, yang mencakup semua aktivitas dan kemampuan bisnisnya, informasi, dan teknologi yang membentuk seluruh infrastruktur dan tata kelola perusahaan, atau untuk satu atau area kepentingan yang lebih spesifik dalam perusahaan. Dalam kedua kasus, arsitektur melintasi banyak sistem, dan beberapa grup fungsional di dalam perusahaan.
+Kebingungan sering muncul dari sifat istilah "perusahaan" yang berkembang. Perusahaan yang diperluas saat ini sering kali mencakup mitra, pemasok, dan pelanggan. Jika tujuannya adalah untuk mengintegrasikan perusahaan yang diperluas, maka perusahaan tersebut terdiri dari mitra, pemasok, dan pelanggan, serta unit bisnis internal.
+
+Konsep model operasi perusahaan berguna untuk menentukan sifat dan ruang lingkup Arsitektur Perusahaan dalam suatu organisasi. Banyak organisasi dapat terdiri dari beberapa perusahaan, dan dapat mengembangkan dan memelihara sejumlah Arsitektur Perusahaan independen untuk mengatasi masing-masing. Perusahaan-perusahaan ini sering memiliki banyak kesamaan satu sama lain termasuk proses, fungsi, dan sistem informasinya, dan seringkali terdapat potensi besar untuk keuntungan yang lebih luas dalam penggunaan kerangka kerja arsitektur umum. Misalnya, kerangka kerja umum dapat memberikan dasar untuk pengembangan blok bangunan dan solusi umum, dan Repositori Arsitektur yang dapat dibagikan untuk integrasi dan penggunaan kembali model bisnis, desain, informasi, dan data.
+
+Istilah "Perusahaan" dalam konteks "Arsitektur Perusahaan" dapat diterapkan baik untuk seluruh perusahaan, yang mencakup semua aktivitas dan kemampuan bisnisnya, informasi, dan teknologi yang membentuk seluruh infrastruktur dan tata kelola perusahaan, atau untuk satu atau area kepentingan yang lebih spesifik dalam perusahaan. Dalam kedua kasus, arsitektur melintasi banyak sistem, dan beberapa grup fungsional di dalam perusahaan.
+Kebingungan sering muncul dari sifat istilah "perusahaan" yang berkembang. Perusahaan yang diperluas saat ini sering kali mencakup mitra, pemasok, dan pelanggan. Jika tujuannya adalah untuk mengintegrasikan perusahaan yang diperluas, maka perusahaan tersebut terdiri dari mitra, pemasok, dan pelanggan, serta unit bisnis internal.
+
+Konsep model operasi perusahaan berguna untuk menentukan sifat dan ruang lingkup Arsitektur Perusahaan dalam suatu organisasi. Banyak organisasi dapat terdiri dari beberapa perusahaan, dan dapat mengembangkan dan memelihara sejumlah Arsitektur Perusahaan independen untuk mengatasi masing-masing. Perusahaan-perusahaan ini sering memiliki banyak kesamaan satu sama lain termasuk proses, fungsi, dan sistem informasinya, dan seringkali terdapat potensi besar untuk keuntungan yang lebih luas dalam penggunaan kerangka kerja arsitektur umum. Misalnya, kerangka kerja umum dapat memberikan dasar untuk pengembangan blok bangunan dan solusi umum, dan Repositori Arsitektur yang dapat dibagikan untuk integrasi dan penggunaan kembali model bisnis, desain, informasi, dan data.
+
+# Mengapa Enterprise Architecture dibutuhkan?
+
+Tujuan dari Arsitektur Perusahaan adalah untuk mengoptimalkan di seluruh perusahaan warisan proses yang sering terfragmentasi (baik manual maupun otomatis) ke dalam lingkungan terintegrasi yang responsif terhadap perubahan dan mendukung penyampaian strategi bisnis.
+CEO masa kini mengetahui bahwa pengelolaan dan eksploitasi informasi dan Transformasi Digital yang efektif adalah faktor kunci keberhasilan bisnis, dan sarana yang sangat diperlukan untuk mencapai keunggulan kompetitif. Arsitektur Perusahaan menjawab kebutuhan ini, dengan menyediakan konteks strategis untuk evolusi dan jangkauan kapabilitas digital dalam menanggapi kebutuhan lingkungan bisnis yang terus berubah.
+
+Misalnya, perkembangan pesat media sosial, Internet of Things, dan komputasi awan telah secara radikal memperluas kapasitas perusahaan untuk menciptakan peluang pasar baru. Selain itu, Arsitektur Perusahaan yang baik memungkinkan Anda mencapai keseimbangan yang tepat antara transformasi bisnis dan efisiensi operasional yang berkelanjutan. Ini memungkinkan unit bisnis individu untuk berinovasi dengan aman dalam mengejar tujuan bisnis yang berkembang dan keunggulan kompetitif. Pada saat yang sama, Arsitektur Perusahaan memungkinkan kebutuhan organisasi dipenuhi dengan strategi terintegrasi yang memungkinkan sinergi terdekat di seluruh perusahaan dan seterusnya.
+
+# Apa manfaat dari Arsitektur Perusahaan?
+Arsitektur Perusahaan yang efektif dapat membawa manfaat penting bagi organisasi. Manfaat khusus dari Arsitektur Perusahaan meliputi:
+
+1. ■Operasi bisnis yang lebih efektif dan efisien:
+* — Biaya operasi bisnis lebih rendah
+* — Organisasi yang lebih gesit
+* — Kemampuan bisnis yang dibagikan di seluruh organisasi
+* — Biaya manajemen perubahan yang lebih rendah
+* - Tenaga kerja yang lebih fleksibel
+* — Peningkatan produktivitas bisnis
+
+2. ■Operasi Transformasi Digital dan TI yang lebih efektif dan efisien:
+* — Memperluas jangkauan efektif perusahaan melalui kemampuan digital
+* — Membawa semua komponen perusahaan ke dalam lingkungan yang harmonis
+* — Biaya pengembangan, dukungan, dan pemeliharaan perangkat lunak yang lebih rendah
+* — Peningkatan portabilitas aplikasi
+* — Peningkatan interoperabilitas dan manajemen sistem dan jaringan yang lebih mudah
+* — Peningkatan kemampuan untuk mengatasi masalah penting di seluruh perusahaan seperti keamanan
+* — Peningkatan dan pertukaran komponen sistem yang lebih mudah
+
+3. ■Pengembalian yang lebih baik atas investasi yang ada, pengurangan risiko untuk investasi masa depan:
+* — Mengurangi kompleksitas dalam bisnis dan TI
+* — Pengembalian investasi maksimum dalam bisnis yang ada dan infrastruktur TI
+* — Fleksibilitas untuk membuat, membeli, atau mengalihdayakan bisnis dan solusi TI
+* — Mengurangi risiko secara keseluruhan dalam investasi baru dan biaya kepemilikannya
+
+4. ■Pengadaan yang lebih cepat, sederhana, dan lebih murah:
+* — Keputusan pembelian lebih sederhana, karena informasi yang mengatur pengadaan sudah tersedia dalam rencana yang koheren
+* — Proses pengadaan lebih cepat — memaksimalkan kecepatan dan fleksibilitas pengadaan tanpa mengorbankan koherensi arsitektural
+* — Kemampuan untuk mendapatkan sistem terbuka multi-vendor yang heterogen
+* — Kemampuan untuk mengamankan lebih banyak kemampuan ekonomi
+
+# Apa yang secara khusus mendorong pengembangan Arsitektur Perusahaan?
+Biasanya, persiapan untuk kebutuhan transformasi bisnis atau untuk perubahan infrastruktur radikal memulai tinjauan atau pengembangan Arsitektur Perusahaan. Seringkali orang kunci mengidentifikasi bidang perubahan yang diperlukan agar tujuan bisnis baru dapat dipenuhi. Orang-orang seperti itu biasanya disebut sebagai "pemangku kepentingan" dalam perubahan. Peran arsitek adalah untuk mengatasi masalah mereka dengan:
+
+* ■Mengidentifikasi dan menyempurnakan persyaratan yang dimiliki pemangku kepentingan
+* ■Mengembangkan pandangan arsitektur yang menunjukkan bagaimana perhatian dan persyaratan akan ditangani
+* ■Menampilkan trade-off yang akan dilakukan dalam merekonsiliasi masalah yang berpotensi menimbulkan konflik dari berbagai pemangku kepentingan
+
+Tanpa Arsitektur Perusahaan, sangat tidak mungkin semua perhatian dan persyaratan akan dipertimbangkan dan dipenuhi.
+
+
+1. Mengapa Enterprise Architecture dibutuhkan?
+1. Mengapa menggunakan standar TOGAF sebagai framework untuk Enterprise Architecture?
+
 
 ## Ada enam bagian dari dokumen ini:
 * BAGIAN I  (Pengantar) Bagian ini memberikan pengantar tingkat tinggi untuk konsep kunci Arsitektur Perusahaan dan khususnya pendekatan TOGAF. Ini berisi definisi istilah yang digunakan di seluruh dokumentasi TOGAF.
@@ -13,9 +88,6 @@ Standar TOGAF dikembangkan dan dikelola oleh anggota The Open Group, yang bekerj
 * BAGIAN IV (Kerangka Konten Arsitektur) Bagian ini menjelaskan kerangka konten TOGAF, termasuk metamodel terstruktur untuk artefak arsitektural, penggunaan Architecture Building Blocks (ABBs) yang dapat digunakan kembali, dan ikhtisar tentang penyampaian arsitektur tipikal.
 * BAGIAN V (Enterprise Continuum & Tools) Bagian ini membahas taksonomi yang tepat dan alat untuk mengkategorikan dan menyimpan output dari aktivitas arsitektur dalam suatu perusahaan.
 * BAGIAN VI (Kerangka Kemampuan Arsitektur) Bagian ini membahas organisasi, proses, keterampilan, peran, dan tanggung jawab yang diperlukan untuk membangun dan mengoperasikan fungsi arsitektur dalam suatu perusahaan.
-
-1. Mengapa Enterprise Architecture dibutuhkan?
-1. Mengapa menggunakan standar TOGAF sebagai framework untuk Enterprise Architecture?
 
 # Referenced Documents
 
