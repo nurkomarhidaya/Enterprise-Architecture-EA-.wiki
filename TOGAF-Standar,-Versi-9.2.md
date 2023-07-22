@@ -43,7 +43,7 @@ Arsitektur Perusahaan yang efektif dapat membawa manfaat penting bagi organisasi
 * — Organisasi yang lebih gesit
 * — Kemampuan bisnis yang dibagikan di seluruh organisasi
 * — Biaya manajemen perubahan yang lebih rendah
-* - Tenaga kerja yang lebih fleksibel
+* — Tenaga kerja yang lebih fleksibel
 * — Peningkatan produktivitas bisnis
 
 2. ■Operasi Transformasi Digital dan TI yang lebih efektif dan efisien:
@@ -75,6 +75,22 @@ Biasanya, persiapan untuk kebutuhan transformasi bisnis atau untuk perubahan inf
 * ■Menampilkan trade-off yang akan dilakukan dalam merekonsiliasi masalah yang berpotensi menimbulkan konflik dari berbagai pemangku kepentingan
 
 Tanpa Arsitektur Perusahaan, sangat tidak mungkin semua perhatian dan persyaratan akan dipertimbangkan dan dipenuhi.
+
+# Apa itu framework arsitektur?
+Kerangka kerja arsitektur adalah struktur dasar, atau kumpulan struktur, yang dapat digunakan untuk mengembangkan berbagai arsitektur yang berbeda. Itu harus menjelaskan metode untuk merancang keadaan target perusahaan dalam hal satu set blok bangunan, dan untuk menunjukkan bagaimana blok bangunan cocok satu sama lain. Itu harus berisi seperangkat alat dan menyediakan kosakata umum. Itu juga harus mencakup daftar standar yang direkomendasikan dan produk yang sesuai yang dapat digunakan untuk mengimplementasikan blok bangunan
+
+# Mengapa menggunakan standar TOGAF sebagai framework untuk Enterprise Architecture?
+Standar TOGAF telah dikembangkan melalui upaya kolaboratif seluruh komunitas. Menggunakan hasil standar TOGAF dalam Arsitektur Perusahaan yang konsisten, mencerminkan kebutuhan pemangku kepentingan, menggunakan praktik terbaik, dan memberikan pertimbangan baik untuk persyaratan saat ini maupun kebutuhan bisnis yang dirasakan di masa mendatang.
+
+Mengembangkan dan mempertahankan Arsitektur Perusahaan adalah proses yang kompleks secara teknis yang melibatkan banyak pemangku kepentingan dan proses pengambilan keputusan dalam organisasi. Standar TOGAF memainkan peran penting dalam menstandarkan dan mengurangi risiko proses pengembangan arsitektur. Standar TOGAF memberikan kerangka praktik terbaik untuk menambah nilai, dan memungkinkan organisasi membangun solusi yang dapat diterapkan dan ekonomis yang menangani masalah dan kebutuhan bisnis mereka.
+
+# Siapa yang akan mendapat manfaat dari penggunaan standar TOGAF?
+Setiap organisasi yang melakukan, atau berencana untuk melakukan, pengembangan dan penerapan Arsitektur Perusahaan untuk mendukung transformasi bisnis akan mendapat manfaat dari penggunaan standar TOGAF.
+Organisasi yang mencari Arus Informasi Tanpa Batas™dapat menggunakan standar TOGAF untuk mendefinisikan dan mengimplementasikan struktur dan proses untuk memungkinkan akses ke informasi terintegrasi di dalam dan di antara perusahaan.
+Organisasi yang merancang dan mengimplementasikan Arsitektur Perusahaan menggunakan standar TOGAF dijamin akan memiliki desain dan spesifikasi pengadaan yang dapat memfasilitasi penerapan sistem terbuka, sehingga memungkinkan manfaat sistem terbuka dengan risiko yang lebih rendah.
+
+
+
 
 
 1. Mengapa Enterprise Architecture dibutuhkan?
