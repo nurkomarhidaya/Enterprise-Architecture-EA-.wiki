@@ -122,7 +122,7 @@ Standar TOGAF mencakup tetapi tidak secara ketat mematuhi terminologi ISO/IEC/IE
 Standar TOGAF menganggap perusahaan sebagai suatu sistem dan berupaya mencapai keseimbangan antara mempromosikan konsep dan terminologi yang diambil dari standar yang relevan, dan terminologi yang diterima secara umum yang akrab bagi mayoritas pembaca TOGAF. 
 Untuk lebih lanjut tentang terminologi, lihat bagian 3 dan Bagian IV,Bab 31.
 
-# 2.3 Jenis Arsitektur Apa yang Dihadapi Standar TOGAF?
+##  2.3 Jenis Arsitektur Apa yang Dihadapi Standar TOGAF?
 Ada empat domain arsitektur yang secara umum diterima sebagai himpunan bagian dari keseluruhan Arsitektur Perusahaan, yang kesemuanya dirancang untuk didukung oleh standar TOGAF:
 
 * ■ Arsitektur Bisnis mendefinisikan strategi bisnis, tata kelola, organisasi, dan proses bisnis utama
@@ -146,6 +146,29 @@ Semua aktivitas ini dilakukan dalam siklus iteratif dari definisi dan realisasi 
 * ■Fase G: Tata Kelola Implementasi (Implementation Governance) memberikan pengawasan arsitektur implementasi
 * ■Fase H: Manajemen Perubahan Arsitektur (Architecture Change Management) menetapkan prosedur untuk mengelola perubahan ke arsitektur baru
 * ■Manajemen Persyaratan (Requirements Management) memeriksa proses mengelola persyaratan arsitektur di seluruh ADM
+
+## 2.5 Kiriman, Artefak, dan Blok Bangunan
+Arsitek yang melaksanakan ADM akan menghasilkan sejumlah keluaran sebagai hasil dari upaya mereka, seperti alur proses, persyaratan arsitektur, rencana proyek, penilaian kepatuhan proyek, dll. Kerangka Konten Arsitektur TOGAF (lihat Bagian IV,Bab 29) menyediakan model struktural untuk konten arsitektural yang memungkinkan produk kerja utama didefinisikan, disusun, dan disajikan secara konsisten.
+
+Kerangka Konten Arsitektur menggunakan tiga kategori berikut untuk menggambarkan jenis produk karya arsitektur dalam konteks penggunaan:
+
+■A dapat dikirim (deliverable)  adalah produk kerja yang ditentukan secara kontraktual dan pada gilirannya secara formal ditinjau, disetujui, dan ditandatangani oleh para pemangku kepentingan
+Kiriman mewakili keluaran proyek dan kiriman yang ada dalam bentuk dokumentasi biasanya akan diarsipkan pada penyelesaian proyek, atau dialihkan ke Repositori Arsitektur sebagai model referensi, standar, atau potret Lanskap Arsitektur pada suatu titik waktu.
+
+■Sebuah artefak merupakan produk karya arsitektur yang menggambarkan suatu aspek arsitektur
+Artefak umumnya diklasifikasikan sebagai katalog (daftar benda), matriks (menunjukkan hubungan antar benda), dan diagram (gambar benda). Contohnya termasuk katalog persyaratan, matriks interaksi bisnis, dan diagram kasus penggunaan. Pengiriman arsitektur dapat berisi banyak artefak dan artefak akan membentuk konten Repositori Arsitektur.
+
+■A blok bangunan (building block) mewakili komponen kemampuan perusahaan (berpotensi dapat digunakan kembali) yang dapat digabungkan dengan blok bangunan lain untuk menghadirkan arsitektur dan solusi
+Blok bangunan dapat didefinisikan pada berbagai tingkat detail, tergantung pada tahap perkembangan arsitektur apa yang telah dicapai. Misalnya, pada tahap awal, sebuah blok bangunan dapat terdiri dari nama atau deskripsi garis besar. Nantinya, sebuah blok bangunan dapat diuraikan menjadi beberapa blok bangunan pendukung dan dapat disertai dengan spesifikasi lengkap. Blok bangunan dapat berhubungan dengan "arsitektur" atau "solusi".
+
+—Blok Bangunan Arsitektur (Architecture Building Blocks) (ABB)biasanya menjelaskan kemampuan yang diperlukan dan membentuk spesifikasi Solution Building Blocks (SBB); misalnya, kemampuan layanan pelanggan mungkin diperlukan dalam suatu perusahaan, didukung oleh banyak SBB, seperti proses, data, dan perangkat lunak aplikasi
+
+—Blok Penyusun Solusi (Solution Building Blocks) (SBB)mewakili komponen yang akan digunakan untuk mengimplementasikan kemampuan yang dibutuhkan; misalnya, jaringan adalah blok bangunan yang dapat dijelaskan melalui artefak pelengkap dan kemudian digunakan untuk merealisasikan solusi bagi perusahaan
+
+
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/e33c0e77-d68d-4498-a391-39017c8ad98f)
+Gambar 2-1 Hubungan antara Kiriman, Artefak, dan Blok Bangunan
+
 
 # Referenced Documents
 
