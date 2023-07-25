@@ -326,19 +326,336 @@ Bagian dari Kesinambungan Perusahaan. Repositori elemen arsitektur dengan detail
 
 Catatan : Rangkaian ini dimulai dengan definisi dasar seperti model referensi, strategi inti, dan blok bangunan dasar. Dari sana ia membentang ke Arsitektur Industri dan sampai ke Arsitektur Khusus Organisasi.
 
+Lihat juga Bagian 3.39.
 
+## 3.10 Metode Pengembangan Arsitektur (Architecture Development Method) (ADM)
+Inti dari kerangka TOGAF. Pendekatan multi-fase, iteratif untuk mengembangkan dan menggunakan Arsitektur Perusahaan untuk membentuk dan mengatur proyek transformasi dan implementasi bisnis.
 
+Catatan : ADM dijelaskan dalam Bagian II: Metode Pengembangan Arsitektur (ADM).
 
+## 3.11 Domain Arsitektur (Architecture Domain)
+Area arsitektur sedang dipertimbangkan. Framework TOGAF memiliki empat domain arsitektur utama: bisnis, data, aplikasi, dan teknologi. Domain lain juga dapat dipertimbangkan (mis., keamanan).
 
+## 3.12 Kerangka Arsitektur (Architecture Framework)
+Struktur konseptual yang digunakan untuk merencanakan, mengembangkan, mengimplementasikan, mengatur, dan mempertahankan arsitektur.
 
+## 3.13 Tata Kelola Arsitektur (Architecture Governance)
+Praktek memantau dan mengarahkan pekerjaan yang berhubungan dengan arsitektur. Tujuannya adalah untuk memberikan hasil yang diinginkan dan mematuhi prinsip, standar, dan peta jalan yang relevan.
 
+Lihat juga Bagian 3.43
 
+## 3.14 Arsitektur Lansekap (Architecture Landscape)
+Representasi arsitektur aset yang digunakan, atau direncanakan, oleh perusahaan pada titik waktu tertentu.
 
+3.15 Model Arsitektur (Architecture Model)
+Representasi dari subjek yang diminati.
 
+Catatan:Model arsitektur memberikan skala yang lebih kecil, disederhanakan, dan/atau representasi abstrak dari materi pelajaran.
 
+Lihat juga Bagian 3.72,Bagian 3.17, Dan Bagian 3.18.
 
+## 3.16 Prinsip Arsitektur (Architecture Principle)
+Pernyataan niat kualitatif yang harus dipenuhi oleh arsitektur.
 
+Catatan:Satu set sampel Prinsip Arsitektur didefinisikan dalam Bagian III, Bab 20.
 
+## 3.17 Tampilan Arsitektur (Architecture View)
+Representasi sistem dari perspektif serangkaian masalah terkait.
+
+Catatan:Di beberapa bagian standar ini, istilah "tampilan" digunakan sebagai sinonim untuk "tampilan arsitektur".
+
+Lihat juga Bagian 3.72 Dan Bagian 3.18.
+
+## 3.18 Sudut Pandang Arsitektur (Architecture Viewpoint)
+Spesifikasi konvensi untuk jenis tampilan arsitektur tertentu.
+
+Catatan:Sudut pandang arsitektur juga dapat dilihat sebagai definisi atau skema untuk jenis tampilan arsitektur tersebut. Ini menetapkan konvensi untuk membangun, menafsirkan, dan menggunakan tampilan arsitektur untuk mengatasi masalah khusus (atau serangkaian masalah) tentang sistem kepentingan.
+Di beberapa bagian standar ini, istilah "sudut pandang" digunakan sebagai sinonim untuk "sudut pandang arsitektur".
+
+Lihat juga Bagian A.38.
+
+## 3.19 Visi Arsitektur (Architecture Vision)
+Deskripsi singkat tentang Arsitektur Target yang menjelaskan nilai bisnisnya dan perubahan pada perusahaan yang akan dihasilkan dari penerapannya yang berhasil. Ini berfungsi sebagai visi aspirasional dan batas untuk pengembangan arsitektur terperinci.
+
+Catatan:Fase A (Visi Arsitektur) dijelaskan di Bagian II,Bab 6.
+
+## 3.20 Artefak
+Produk karya arsitektur yang menggambarkan suatu aspek arsitektur.
+
+Lihat jugaBagian 3.23.
+
+## 3.21 Garis Dasar (Baseline)
+Sebuah spesifikasi yang telah ditinjau dan disepakati secara formal, yang selanjutnya berfungsi sebagai dasar untuk pengembangan atau perubahan lebih lanjut dan yang dapat diubah hanya melalui prosedur kontrol perubahan formal atau jenis prosedur seperti manajemen konfigurasi.
+
+## 3.22 Arus Informasi Tanpa Batas™ (Boundaryless Information Flow)
+Representasi singkat dari "akses ke informasi terintegrasi untuk mendukung perbaikan proses bisnis" yang mewakili keadaan yang diinginkan dari infrastruktur perusahaan yang spesifik untuk kebutuhan bisnis organisasi.
+
+Catatan:Kebutuhan akan Aliran Informasi Tanpa Batas — merek dagang dari The Open Group — dijelaskan dalam TOGAF®Panduan Seri: Model Referensi Infrastruktur Informasi Terpadu TOGAF (III-RM).
+
+## 3.23 Blok Bangunan (Building Block)
+Komponen kapabilitas perusahaan (berpotensi dapat digunakan kembali) yang dapat digabungkan dengan blok bangunan lain untuk menghadirkan arsitektur dan solusi.
+
+Catatan:Blok bangunan dapat didefinisikan pada berbagai tingkat detail, tergantung pada tahap perkembangan arsitektur apa yang telah dicapai. Misalnya, pada tahap awal, sebuah blok bangunan dapat terdiri dari nama atau deskripsi garis besar. Nantinya, sebuah blok bangunan dapat diuraikan menjadi beberapa blok bangunan pendukung dan dapat disertai dengan spesifikasi lengkap. Blok bangunan dapat berhubungan dengan "arsitektur" atau "solusi".
+Blok bangunan dijelaskan dalam Bagian IV,Bab 33.
+
+Lihat juga Bagian 3.20.
+
+## 3.24 Arsitektur Bisnis (Business Architecture)
+Representasi dari pandangan bisnis holistik dan multidimensi tentang: kapabilitas, pengiriman nilai ujung ke ujung, informasi, dan struktur organisasi; dan hubungan antara pandangan bisnis dan strategi, produk, kebijakan, inisiatif, dan pemangku kepentingan.
+
+Catatan:Arsitektur Bisnis menghubungkan elemen bisnis dengan tujuan bisnis dan elemen domain lainnya.
+
+Arsitektur Bisnis dijelaskan pada Bagian II,Bab 7.
+
+## 3.25 Kemampuan Bisnis (Business Capability)
+Kemampuan tertentu yang mungkin dimiliki atau ditukar oleh bisnis untuk mencapai tujuan tertentu.
+
+## 3.26 Fungsi Bisnis (Business Function)
+Memberikan kemampuan bisnis yang sangat selaras dengan organisasi, tetapi tidak harus secara eksplisit diatur oleh organisasi.
+
+## 3.27 Tata Kelola Bisnis (Business Governance)
+Berkaitan dengan memastikan bahwa proses dan kebijakan bisnis (dan operasinya) memberikan hasil bisnis dan mematuhi peraturan bisnis yang relevan.
+
+## 3.28 Model Bisnis (Business Model)
+Model yang menggambarkan alasan bagaimana suatu perusahaan menciptakan, memberikan, dan menangkap nilai.
+
+## 3.29 Layanan Bisnis (Business Service)
+Mendukung kapabilitas bisnis melalui antarmuka yang ditentukan secara eksplisit dan diatur secara eksplisit oleh organisasi.
+
+## 3.30 Kemampuan (Capability)
+Kemampuan yang dimiliki organisasi, orang, atau sistem.
+
+Catatan:Misalnya, Arsitektur Perusahaan, pemasaran, kontak pelanggan, atau telemarketing keluar.
+
+## 3.31 Arsitektur Kemampuan (Capability Architecture)
+Deskripsi yang sangat rinci tentang pendekatan arsitektur untuk mewujudkan solusi atau aspek solusi tertentu.
+
+## 3.32 Peningkatan Kemampuan  (Capability Increment)
+Bagian diskrit dari arsitektur kapabilitas yang memberikan nilai spesifik. Ketika semua peningkatan telah selesai, kemampuan telah direalisasikan.
+
+## 3.33 Komunikasi dan Manajemen Pemangku Kepentingan (Communications and Stakeholder Management)
+Pengelolaan kebutuhan pemangku kepentingan praktik Arsitektur Perusahaan. Itu juga mengelola pelaksanaan komunikasi antara praktik dan pemangku kepentingan dan praktik dan konsumen layanannya.
+
+Catatan:Manajemen pemangku kepentingan arsitektur dijelaskan dalam Bab 21.
+
+## 3.34 Kekhawatiran (Concern)
+Kepentingan dalam sistem yang relevan dengan satu atau lebih pemangku kepentingannya.
+
+Catatan:Kekhawatiran mungkin berkaitan dengan aspek apa pun dari fungsi, pengembangan, atau operasi sistem, termasuk pertimbangan seperti kinerja, keandalan, keamanan, distribusi, dan kemampuan berevolusi dan dapat menentukan penerimaan sistem.
+
+Lihat juga Bagian 3.72.
+
+## 3.35 Tindakan (Course of Action)
+Arah dan fokus yang diberikan oleh tujuan dan sasaran strategis, seringkali untuk menyampaikan proposisi nilai yang dicirikan dalam model bisnis.
+
+## 3.36 Arsitektur Data (Data Architecture)
+Deskripsi struktur dan interaksi jenis dan sumber data utama perusahaan, aset data logis, aset data fisik, dan sumber daya manajemen data.
+
+Catatan:Arsitektur Data dijelaskan pada Bagian II,Bab 9.
+
+## 3.37 Dapat Disampaikan (Deliverable)
+Produk karya arsitektur yang ditentukan secara kontrak dan pada gilirannya secara formal ditinjau, disetujui, dan ditandatangani oleh para pemangku kepentingan.
+
+Catatan:Kiriman mewakili keluaran proyek dan kiriman yang ada dalam bentuk dokumentasi biasanya akan diarsipkan pada penyelesaian proyek, atau dialihkan ke Repositori Arsitektur sebagai model referensi, standar, atau potret Lanskap Arsitektur pada suatu titik waktu.
+
+## 3.38 Perusahaan (Enterprise)
+Level tertinggi (biasanya) dari deskripsi organisasi dan biasanya mencakup semua misi dan fungsi. Suatu perusahaan akan sering menjangkau banyak organisasi.
+
+## 3.39 Kesinambungan Perusahaan (Enterprise Continuum)
+Mekanisme kategorisasi yang berguna untuk mengklasifikasikan arsitektur dan artefak solusi, baik internal maupun eksternal ke Repositori Arsitektur, karena mereka berkembang dari Arsitektur Dasar generik menjadi Arsitektur Khusus Organisasi.
+
+Lihat jugaBagian 3.9 Dan Bagian 3.71.
+
+## 3.40 Arsitektur Fondasi (Foundation Architecture)
+Blok bangunan generik, hubungan antar mereka dengan blok bangunan lain, dikombinasikan dengan prinsip dan pedoman yang memberikan landasan di mana arsitektur yang lebih spesifik dapat dibangun.
+
+## 3.41 Kerangka (Framework)
+Struktur konten atau proses yang dapat digunakan sebagai alat untuk menyusun pemikiran, memastikan konsistensi dan kelengkapan.
+
+## 3.42 Kesenjangan (Gap)
+Pernyataan perbedaan antara dua negara. Digunakan dalam konteks analisis kesenjangan, di mana perbedaan antara Baseline dan Target Architecture diidentifikasi.
+
+Catatan:Analisis kesenjangan dijelaskan pada Bagian III,Bab 23.
+
+## 3.43 Tata Kelola (Governance)
+Disiplin dalam memantau, mengelola, dan mengarahkan bisnis (atau lanskap SI/TI) untuk memberikan hasil bisnis yang diperlukan.
+
+Lihat juga Bagian 3.13,Bagian 3.27, Dan Bagian A.40 di dalam Lampiran A.
+
+## 3.44 Informasi (Information)
+Setiap komunikasi atau representasi fakta, data, atau pendapat, dalam media atau bentuk apa pun, termasuk bentuk tekstual, numerik, grafik, kartografi, narasi, atau audio-visual.
+
+## 3.45 Pelayanan Sistem Informasi (Information System Service)
+ice)
+1. Perilaku terpisah yang dapat diminta dari aplikasi (misalnya, masuk, memesan kursi kereta, mentransfer uang).
+
+Catatan:Ini mendukung dan memungkinkan peran dan proses bisnis dengan menangkap atau menyediakan data atau mengotomatiskan proses. Itu bisa berbutir kasar atau berbutir halus (lih. kasus penggunaan atau cerita pengguna). Itu dapat ditemukan di dan dipanggil melalui antarmuka.
+2. Elemen otomatis dari layanan bisnis.
+
+## 3.46 Teknologi Informasi (Information Technology) (TI)
+1. Manajemen siklus hidup informasi dan teknologi terkait yang digunakan oleh suatu organisasi.
+2. Istilah umum yang mencakup semua atau beberapa bidang subjek yang berkaitan dengan industri komputer, seperti Kelangsungan Bisnis, Antarmuka TI Bisnis, Pemodelan dan Manajemen Proses Bisnis, Komunikasi, Kepatuhan dan Legislasi, Komputer, Manajemen Konten, Perangkat Keras, Manajemen Informasi , Internet, Lepas Pantai, Jaringan, Pemrograman dan Perangkat Lunak, Masalah Profesional, Manajemen Proyek, Keamanan, Standar, Penyimpanan, Komunikasi Suara dan Data. Berbagai negara dan industri menggunakan istilah payung lain untuk menggambarkan koleksi yang sama ini.
+3. Suatu istilah yang biasanya diberikan kepada suatu departemen dalam suatu organisasi yang ditugaskan untuk menyediakan beberapa atau semua domain yang dijelaskan pada (2) di atas.
+4. Nama alternatif yang biasa diadopsi termasuk Layanan Informasi, Manajemen Informasi, dkk
+
+## 3.47 Interoperabilitas (Interoperability)
+1. Kemampuan berbagi informasi dan layanan.
+2. Kemampuan dua atau lebih sistem atau komponen untuk bertukar dan menggunakan informasi.
+3. Kemampuan sistem untuk menyediakan dan menerima layanan dari sistem lain dan menggunakan layanan yang saling dipertukarkan untuk memungkinkan mereka beroperasi bersama secara efektif.
+
+## 3.48 Logis (Logical)
+Definisi implementasi-independen dari arsitektur, seringkali mengelompokkan entitas fisik terkait sesuai dengan tujuan dan strukturnya.
+
+Catatan : Misalnya, produk dari beberapa vendor perangkat lunak infrastruktur semuanya dapat dikelompokkan secara logis sebagai Java®platform server aplikasi.
+
+## 3.49 Metadata (Metadata) 
+Data tentang data, dalam bentuk apa pun di media apa pun, yang menggambarkan karakteristik suatu entitas.
+
+## 3.50 Metamodel (Metamodel)
+Sebuah model yang menggambarkan bagaimana dan dengan apa arsitektur akan digambarkan secara terstruktur.
+
+## 3.51 Metode (Method)
+Pendekatan yang ditentukan dan dapat diulang untuk mengatasi jenis masalah tertentu.
+
+## 3.52 Pemodelan (Modeling)
+Teknik melalui konstruksi model yang memungkinkan subjek direpresentasikan dalam bentuk yang memungkinkan penalaran, wawasan, dan kejelasan tentang esensi materi pelajaran.
+
+## 3.53 Jenis Model (Model Kind)
+Konvensi untuk jenis pemodelan.
+
+Catatan:Sudut pandang arsitektur mereferensikan satu atau lebih jenis model; tampilan arsitektur menggabungkan satu atau lebih model.
+
+## 3.54 Tujuan (Objective)
+Tonggak sejarah yang terikat waktu untuk sebuah organisasi yang digunakan untuk menunjukkan kemajuan menuju suatu tujuan; misalnya, "Tingkatkan utilisasi kapasitas sebesar 30% pada akhir tahun 2019 untuk mendukung rencana peningkatan pangsa pasar".
+
+## 3.55 Peta Organisasi (Organization Map)
+Artikulasi hubungan antara entitas utama yang membentuk perusahaan, mitranya, dan pemangku kepentingan.
+
+## 3.56 Pola (Pattern)
+Sebuah teknik untuk menempatkan blok bangunan ke dalam konteks; misalnya, untuk mendeskripsikan solusi yang dapat digunakan kembali untuk suatu masalah.
+
+Catatan:Blok bangunan adalah apa yang Anda gunakan: (arsitektur) pola dapat memberi tahu Anda bagaimana Anda menggunakannya, kapan, mengapa, dan pertukaran apa yang harus Anda lakukan untuk melakukannya.
+Lihat juga Bagian 3.23.
+
+## 3.57 Fisik (Physical)
+Deskripsi entitas dunia nyata. Elemen fisik dalam Arsitektur Perusahaan mungkin masih sangat abstrak dari Arsitektur Solusi, desain, atau tampilan implementasi.
+
+## 3.58 Prinsip (Principle
+Melihat Bagian 3.16.
+
+## 3.59 Model Referensi (Reference Model) (RM)
+Kerangka abstrak untuk memahami hubungan yang signifikan antara entitas [an] lingkungan, dan untuk pengembangan standar atau spesifikasi yang konsisten yang mendukung lingkungan tersebut.
+
+Catatan : Model referensi didasarkan pada sejumlah kecil konsep pemersatu dan dapat digunakan sebagai dasar untuk pendidikan dan menjelaskan standar kepada non-spesialis. Model referensi tidak secara langsung terkait dengan standar, teknologi, atau detail implementasi konkret lainnya, tetapi ia berupaya menyediakan semantik umum yang dapat digunakan secara jelas di antara implementasi yang berbeda.
+
+## 3.60 Repositori (Repository)
+Sistem yang mengelola semua data perusahaan, termasuk data dan model proses serta informasi perusahaan lainnya.
+
+Catatan : Data dalam repositori jauh lebih luas daripada kamus data, yang umumnya hanya mendefinisikan data yang menyusun database.
+
+## 3.61 Persyaratan (Requirement)
+Pernyataan kebutuhan yang harus dipenuhi oleh arsitektur atau paket kerja tertentu.
+
+## 3.62 Peta Jalan (Roadmap)
+Rencana abstrak untuk perubahan bisnis atau teknologi, biasanya beroperasi di berbagai disiplin ilmu selama beberapa tahun. Biasanya digunakan dalam frase Technology Roadmap, Architecture Roadmap, dll.
+
+## 3.63 Peran ( Role )
+1. Fungsi yang biasa atau yang diharapkan dari seorang aktor, atau peran seseorang atau sesuatu dalam tindakan atau peristiwa tertentu. Seorang aktor mungkin memiliki sejumlah peran.
+2. Bagian yang dimainkan individu dalam organisasi dan kontribusi yang mereka berikan melalui penerapan keterampilan, pengetahuan, pengalaman, dan kemampuan mereka.
+
+Lihat juga Bagian 3.2.
+
+## 3.64 Arsitektur Segmen ( Segment Architecture )
+Penjelasan rinci dan formal tentang area dalam suatu perusahaan, yang digunakan pada tingkat program atau portofolio untuk mengatur dan menyelaraskan aktivitas perubahan.
+
+Lihat juga Bagian 3.74.
+
+## 3.65 Layanan ( Service )
+1. Kegiatan yang berulang; perilaku diskrit yang mungkin diminta atau dipicu oleh blok penyusun.
+
+Catatan:Contohnya termasuk memeriksa kredit pelanggan, memberikan data cuaca, dan menggabungkan laporan pengeboran. Ini melayani klien atau pelanggan dengan memberikan output atau mengubah status sistem. Ini dapat didefinisikan dalam kontrak layanan logis yang mendefinisikan aliran input dan output dan/atau perubahan status. Itu merangkum setiap blok bangunan yang memproses aliran input dan output. Ini mungkin salah satu dari beberapa layanan dalam portofolio layanan atau Perjanjian Tingkat Layanan (SLA). Ini dapat dipanggil melalui antarmuka. Itu bisa berbutir kasar (membangun rumah) atau berbutir halus (mengambil alamat).
+
+2. Unsur perilaku yang menyediakan fungsionalitas khusus sebagai tanggapan atas permintaan dari aktor atau layanan lainnya.
+
+## 3.66 Orientasi Layanan ( Service Orientation )
+Melihat perusahaan, sistem, atau blok bangunan dalam hal layanan yang disediakan dan dikonsumsi. 
+
+Lihat juga Bagian 3.67.
+
+## 3.67 Arsitektur Berorientasi Layanan ( Service-Oriented Architecture ) (SOA)
+Gaya arsitektur yang mendukung orientasi layanan.
+Lihat juga Bagian 3.6 Dan Bagian 3.66.
+
+## 3.68 Portofolio Layanan ( Service Portfolio )
+Kumpulan layanan, berpotensi definisi antarmuka.
+
+Catatan : Ini digunakan dalam kerangka TOGAF untuk menentukan persyaratan untuk blok bangunan atau sistem.
+
+## 3.69 Arsitektur Solusi (Solution Architecture )
+Deskripsi tentang operasi atau aktivitas bisnis yang terpisah dan terfokus dan bagaimana SI/TI mendukung operasi tersebut.
+
+Catatan : Arsitektur Solusi biasanya berlaku untuk proyek tunggal atau rilis proyek, membantu menerjemahkan persyaratan menjadi visi solusi, spesifikasi bisnis tingkat tinggi dan/atau sistem TI, dan portofolio tugas implementasi.
+
+3.70 Blok Bangunan Solusi ( Solution Building Block ) (SBB)
+Kandidat solusi yang sesuai dengan spesifikasi dari Architecture Building Block (ABB).
+
+## 3.71 Rangkaian Solusi ( Solutions Continuum )
+Bagian dari Kesinambungan Perusahaan. Repositori solusi yang dapat digunakan kembali untuk upaya implementasi di masa mendatang. Ini berisi implementasi dari definisi yang sesuai di Architecture Continuum.
+
+Lihat juga Bagian 3.39 Dan Bagian 3.9.
+
+## 3.72 Pemangku Kepentingan ( Stakeholder )
+Seorang individu, tim, organisasi, atau kelasnya, yang memiliki kepentingan dalam suatu sistem.
+
+## 3.73 Basis Informasi Standar ( Standards Information Base ) (SIB)
+Basis data standar yang dapat digunakan untuk menentukan layanan tertentu dan komponen lain dari Arsitektur Khusus Organisasi.
+
+Catatan:Basis Informasi Standar dijelaskan di Bagian V,Bagian 37.4.
+
+## 3.74 Arsitektur Strategis (Strategic Architecture )
+Ringkasan deskripsi formal perusahaan, menyediakan kerangka kerja pengorganisasian untuk aktivitas operasional dan perubahan, dan pandangan jangka panjang tingkat eksekutif untuk penetapan arah.
+
+## 3.75 Arsitektur Sasaran ( Target Architecture )
+Deskripsi keadaan arsitektur masa depan yang sedang dikembangkan untuk suatu organisasi.
+
+Catatan:Mungkin ada beberapa status masa depan yang dikembangkan sebagai peta jalan untuk menunjukkan evolusi arsitektur ke status target.
+
+## 3.76 Taksonomi Tampilan Arsitektur ( Taxonomy of Architecture Views )
+Koleksi terorganisir dari semua tampilan arsitektur yang berkaitan dengan arsitektur.
+
+## 3.77 Arsitektur Teknologi ( Technologi Architecture )
+Deskripsi struktur dan interaksi layanan teknologi dan komponen teknologi.
+
+Catatan:Arsitektur Teknologi dijelaskan di Bagian II,Bab 11.
+
+## 3.78 Komponen Teknologi ( Technologi Component )
+1. Sebuah blok bangunan teknologi. Sebuah teknologi infrastruktur generik yang mendukung dan mengaktifkan komponen aplikasi atau data (langsung atau tidak langsung) dengan menyediakan layanan teknologi.
+2. Enkapsulasi infrastruktur teknologi yang mewakili kelas produk teknologi atau produk teknologi tertentu.
+
+## 3.79 Layanan Teknologi ( Technpogy Service )
+Kemampuan teknis yang diperlukan untuk menyediakan infrastruktur pendukung yang mendukung pengiriman aplikasi.
+
+## 3.80 Arsitektur Transisi ( Transition Architecture )
+Deskripsi formal dari satu keadaan arsitektur pada titik waktu yang signifikan secara arsitektural.
+
+Catatan:Satu atau lebih Arsitektur Transisi dapat digunakan untuk menjelaskan perkembangan waktu dari Baseline ke Target Architecture.
+
+Arsitektur Transisi dijelaskan di Bagian IV,Bagian 32.2.3.
+
+## 3.81 Aliran Nilai ( Value Stream )
+Representasi kumpulan aktivitas penambahan nilai ujung ke ujung yang menciptakan hasil keseluruhan untuk pelanggan, pemangku kepentingan, atau pengguna akhir.
+
+3.82 Lihat ( View )
+Melihat Bagian 3.17.
+
+3.83 Sudut Pandang ( Viewpoint )
+Melihat Bagian 3.18.
+
+3.84 Pustaka Sudut Pandang ( Viewpoint Library )
+Kumpulan spesifikasi sudut pandang arsitektur yang terdapat di bagian Perpustakaan Referensi dari Repositori Arsitektur.
+
+3.85 Paket Kerja ( Work Package )
+Serangkaian tindakan yang diidentifikasi untuk mencapai satu atau lebih tujuan untuk bisnis. Paket pekerjaan dapat menjadi bagian dari proyek, proyek lengkap, atau program.
 
 ***
 
