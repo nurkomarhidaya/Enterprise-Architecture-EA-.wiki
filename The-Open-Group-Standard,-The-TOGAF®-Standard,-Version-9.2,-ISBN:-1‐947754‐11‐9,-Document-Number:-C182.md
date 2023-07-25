@@ -208,7 +208,7 @@ Struktur Repositori Arsitektur TOGAF ditunjukkan pada Gambar 2-4.
 
 ![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/cd6995c0-58c6-4fd5-a81b-c7fe3cb06b09)
 
-Gambar 2-4 Struktur Repositori Arsitektur TOGAF
+**Gambar 2-4 Struktur Repositori Arsitektur TOGAF**
 
 Komponen utama dalam **Architecture Repository** adalah sebagai berikut:
 * Metamodel Arsitektur (_Architecture Metamodel_) menjelaskan aplikasi kerangka kerja arsitektur yang disesuaikan secara organisasi, termasuk metamodel untuk konten arsitektur
@@ -221,6 +221,54 @@ Komponen utama dalam **Architecture Repository** adalah sebagai berikut:
 * Lanskap Solusi (_Solutions Landscape_) menyajikan representasi arsitektur dari SBB yang mendukung Lanskap Arsitektur yang telah direncanakan atau diterapkan oleh perusahaan
 
 ***
+## 2.8 Membangun dan Memelihara Kapabilitas Arsitektur Perusahaan
+
+Untuk melaksanakan aktivitas arsitektur secara efektif dalam suatu perusahaan, perlu menempatkan kemampuan bisnis yang sesuai untuk arsitektur, melalui struktur organisasi, peran, tanggung jawab, keterampilan, dan proses. Tinjauan Kemampuan Arsitektur TOGAF ditampilkan di Gambar 2-5.
+
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/48b1fcd9-ae8d-4ff5-bd8c-4e67b62930dc)
+
+**Gambar 2-5 Tinjauan Kemampuan Arsitektur TOGAF ( _TOGAF Architecture Capability Overview_ )**
+
+***
+## 2.9 Membangun Kemampuan Arsitektur sebagai Entitas Operasional 
+
+Kemampuan Bidang Yang di perlukan dalam praktek Arsitektur Perusahaan sebagai berikut:
+* Manajemen keuangan
+* Manajemen kinerja
+* Manajemen Pelayanan
+* Manajemen Risiko (lihat Bagian A.54)
+* Pengelolaan sumber daya
+* Komunikasi dan Manajemen Pemangku Kepentingan (lihat Bagian 3.33)
+* Manajemen mutu
+* Manajemen Pemasok (lihat Bagian A.60)
+* Manajemen Konfigurasi (lihat Bagian A.7)
+* Manajemen Lingkungan
+
+Inti dari gagasan mengoperasikan arsitektur yang berkelanjutan adalah pelaksanaan tata kelola yang terdefinisi dengan baik dan efektif, di mana semua aktivitas arsitektural yang signifikan dikendalikan dan diselaraskan dalam satu kerangka kerja.
+
+Karena tata kelola telah menjadi persyaratan yang semakin terlihat untuk manajemen organisasi, penyertaan tata kelola dalam standar TOGAF menyelaraskan kerangka kerja dengan praktik terbaik bisnis saat ini dan juga memastikan tingkat visibilitas, panduan, dan kontrol yang akan mendukung semua persyaratan dan kewajiban pemangku kepentingan arsitektur.
+
+Manfaat Tata Kelola Arsitektur antara lain:
+* Peningkatan transparansi akuntabilitas, dan pendelegasian wewenang yang terinformasi
+* Manajemen risiko yang terkendali
+* Perlindungan basis aset yang ada melalui memaksimalkan penggunaan kembali komponen arsitektur yang ada
+Kontrol proaktif, pemantauan, dan mekanisme manajemen
+* Penggunaan ulang proses, konsep, dan komponen di semua unit bisnis organisasi■Penciptaan nilai melalui pemantauan, pengukuran, evaluasi, dan umpan balik
+* Peningkatan visibilitas yang mendukung proses internal dan persyaratan pihak eksternal; khususnya, peningkatan visibilitas pengambilan keputusan di tingkat yang lebih rendah memastikan pengawasan pada tingkat yang sesuai dalam perusahaan terhadap keputusan yang mungkin memiliki konsekuensi strategis yang luas bagi organisasi
+* Nilai pemegang saham yang lebih besar; khususnya, Arsitektur Perusahaan semakin mewakili kekayaan intelektual inti perusahaan — penelitian telah menunjukkan korelasi antara peningkatan nilai pemegang saham dan perusahaan yang dikelola dengan baik
+* Terintegrasi dengan proses dan metodologi yang ada dan melengkapi fungsionalitas dengan menambahkan kemampuan kontrol
+
+Detail lebih lanjut tentang membangun Kemampuan Arsitektur Perusahaan diberikan di Bagian VI,Bab 39.
+
+***
+## 2.10 Menggunakan Standar TOGAF dengan Framework 
+
+Dalam semua kasus, diharapkan arsitek akan mengadaptasi dan membangun kerangka kerja TOGAF untuk menentukan metode yang disesuaikan yang diintegrasikan ke dalam proses dan struktur organisasi perusahaan. Penyesuaian arsitektur ini mungkin termasuk mengadopsi elemen dari kerangka kerja arsitektur lain, atau mengintegrasikan metode TOGAF dengan kerangka kerja standar lain atau praktik terbaik, seperti ITIL®, CMMI®, COBIT®, PANGERAN2®, PMBOK®, dan MSP®. Mungkin juga termasuk mengadopsi bahan referensi dari Perpustakaan TOGAF, seperti IT4IT™Arsitektur Referensi. Pedoman mengadaptasi TOGAF ADM sedemikian rupa diberikan pada Bagian II, Bagian 4.3.
+
+Sebagai kerangka umum dan metode untuk Arsitektur Perusahaan, standar TOGAF menyediakan kemampuan dan lingkungan kolaboratif untuk berintegrasi dengan kerangka kerja lain. Organisasi dapat sepenuhnya memanfaatkan domain bisnis vertikal, area teknologi horizontal (seperti keamanan atau pengelolaan), atau area aplikasi (seperti e-Commerce) untuk menghasilkan kerangka Arsitektur Perusahaan yang kompetitif yang memaksimalkan peluang bisnis mereka
+
+***
+
 
 
 
