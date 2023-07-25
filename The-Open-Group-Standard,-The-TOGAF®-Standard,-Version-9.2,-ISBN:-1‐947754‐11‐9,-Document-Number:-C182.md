@@ -22,8 +22,23 @@ Gambar 1-1 Struktur Standar TOGAF
 * **BAGIAN IV** (Kerangka Konten Arsitektur(_Architecture Content Framework_))) Bagian ini menjelaskan kerangka konten TOGAF, termasuk metamodel terstruktur untuk artefak arsitektural, penggunaan Architecture Building Blocks (ABBs) yang dapat digunakan kembali, dan ikhtisar tentang penyampaian arsitektur tipikal.
 * **BAGIAN V** (Enterprise Continuum & Tools _(Enterprise Continuum & Tools_))) Bagian ini membahas taksonomi yang tepat dan alat untuk mengkategorikan dan menyimpan output dari aktivitas arsitektur dalam suatu perusahaan.
 * **BAGIAN VI** (Kerangka Kemampuan Arsitektur (_Architecture Capability Framework_)) Bagian ini membahas organisasi, proses, keterampilan, peran, dan tanggung jawab yang diperlukan untuk membangun dan mengoperasikan fungsi arsitektur dalam suatu perusahaan.
+***
 
 # 1.2 Struktur Perpustakaan TOGAF
+
+Standar ini dilengkapi dengan portofolio bahan panduan, yang dikenal sebagai Perpustakaan TOGAF, untuk mendukung aplikasi praktis dari pendekatan TOGAF. Perpustakaan TOGAF adalah perpustakaan referensi yang berisi pedoman, template, pola, dan bentuk bahan referensi lainnya untuk mempercepat pembuatan arsitektur baru untuk perusahaan.
+Perpustakaan TOGAF dikelola di bawah tata kelola The Open Group Architecture Forum.
+
+Sumber daya perpustakaan disusun menjadi empat bagian:
+* Bagian 1. Dokumen Yayasan
+* Bagian 2. Pedoman dan Teknik Umum
+* Bagian 3. Pedoman dan Teknik Khusus Industri
+* Bagian 4. Pedoman dan Teknik Khusus Organisasi
+
+Di mana sumber daya di dalam Perpustakaan berlaku untuk penerapan TOGAF ADM dan membuat referensi eksplisit ke "titik jangkar" dalam standar TOGAF, mereka diklasifikasikan di dalam Perpustakaan sebagai dokumen yang Bergantungan. Sumber daya yang memberikan panduan tentang cara menggunakan fitur yang dijelaskan dalam standar diklasifikasikan sebagai Dokumen Pendukung. Sumber daya yang terkait dengan Arsitektur Perusahaan secara umum, dan yang tidak membuat referensi khusus ke standar TOGAF, diklasifikasikan sebagai dokumen Umum EA.
+
+***
+
 
 # 1.3  Tinjauan Eksekutif
 Bagian ini memberikan tinjauan eksekutif tentang Arsitektur Perusahaan, konsep dasar tentang apa itu (bukan hanya nama lain untuk Arsitektur TI), dan mengapa diperlukan. Ini memberikan ringkasan manfaat membangun Arsitektur Perusahaan dan mengadopsi pendekatan TOGAF untuk mencapainya
