@@ -1,3 +1,5 @@
+# Introduction
+
 Mengutip dari **The Open Group Standard, The TOGAF® Standard, Version 9.2, ISBN: 1-947754-11-9, Document Number: C182**
 
 Standar TOGAF adalah kerangka kerja untuk Arsitektur Perusahaan. Ini dapat digunakan secara bebas oleh organisasi mana pun yang ingin mengembangkan Arsitektur Perusahaan untuk digunakan dalam organisasi itu (lihat Bagian 1.4.1).
@@ -128,8 +130,7 @@ Organisasi yang merancang dan mengimplementasikan Arsitektur Perusahaan mengguna
 ***
 
 
-Chapter 2
-# 2. Konsep
+# BAB 2. Konsep
 ##  2.1 Apa itu Standar TOGAF?
 
 Standar TOGAF adalah kerangka kerja arsitektur. menyediakan metode dan alat untuk membantu dalam penerimaan, produksi, penggunaan, dan pemeliharaan Arsitektur Perusahaan, dan didasarkan pada model proses berulang yang didukung oleh praktik terbaik dan kumpulan aset arsitektur yang ada yang dapat digunakan kembali.
@@ -284,6 +285,7 @@ Sebagai kerangka umum dan metode untuk Arsitektur Perusahaan, standar TOGAF meny
 
 ***
 
+# BAB 3 Definisi
 
 
 
