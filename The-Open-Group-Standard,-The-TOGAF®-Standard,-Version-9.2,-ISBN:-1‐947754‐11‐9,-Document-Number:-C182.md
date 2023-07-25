@@ -6,10 +6,28 @@ TOGAF®standar adalah kerangka kerja konsensus industri terbuka untuk Arsitektur
 
 Standar TOGAF dikembangkan dan dikelola oleh anggota The Open Group, yang bekerja dalam Forum Arsitektur (www.opengroup.org/arsitektur). Pengembangan asli TOGAF Versi 1 pada tahun 1995 didasarkan pada Kerangka Kerja Arsitektur Teknis untuk Manajemen Informasi (TAFIM), yang dikembangkan oleh Departemen Pertahanan AS (DoD). DoD memberikan izin dan dorongan eksplisit kepada The Open Group untuk menciptakan Versi 1 dari standar TOGAF dengan mengembangkan TAFIM, yang merupakan hasil dari upaya pengembangan selama bertahun-tahun dan investasi Pemerintah AS yang bernilai jutaan dolar.
 
-#  Tinjauan Eksekutif
+
+
+# 1.1 Struktur Dokumen TOGAF
+Struktur dokumen ini mencerminkan struktur dan isi Kemampuan Arsitektur dalam suatu perusahaan, 
+
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/814e2380-4bc0-4d87-bcbc-135e110f12bc)
+
+Gambar 1-1 Struktur Standar TOGAF
+
+## Ada enam bagian dari dokumen ini:
+* **BAGIAN I** (Pengantar (_Introduction_)) Bagian ini memberikan pengantar tingkat tinggi untuk konsep kunci Arsitektur Perusahaan dan khususnya pendekatan TOGAF. Ini berisi definisi istilah yang digunakan di seluruh standar ini.
+* **BAGIAN II** (Metode Pengembangan Arsitektur (_Architecture Development Method_))) Bagian ini merupakan inti dari framework TOGAF. Ini menjelaskan Metode Pengembangan Arsitektur TOGAF (ADM) — pendekatan langkah demi langkah untuk mengembangkan Arsitektur Perusahaan.
+* **BAGIAN III** (Panduan & Teknik ADM (_ADM Guidelines & Techniques_))) Bagian ini berisi kumpulan pedoman dan teknik yang tersedia untuk digunakan dalam menerapkan pendekatan TOGAF dan TOGAF ADM. Panduan dan teknik tambahan tersedia di Perpustakaan TOGAF.
+* **BAGIAN IV** (Kerangka Konten Arsitektur(_Architecture Content Framework_))) Bagian ini menjelaskan kerangka konten TOGAF, termasuk metamodel terstruktur untuk artefak arsitektural, penggunaan Architecture Building Blocks (ABBs) yang dapat digunakan kembali, dan ikhtisar tentang penyampaian arsitektur tipikal.
+* **BAGIAN V** (Enterprise Continuum & Tools _(Enterprise Continuum & Tools_))) Bagian ini membahas taksonomi yang tepat dan alat untuk mengkategorikan dan menyimpan output dari aktivitas arsitektur dalam suatu perusahaan.
+* **BAGIAN VI** (Kerangka Kemampuan Arsitektur (_Architecture Capability Framework_)) Bagian ini membahas organisasi, proses, keterampilan, peran, dan tanggung jawab yang diperlukan untuk membangun dan mengoperasikan fungsi arsitektur dalam suatu perusahaan.
+
+
+# 1.3  Tinjauan Eksekutif
 Bagian ini memberikan tinjauan eksekutif tentang Arsitektur Perusahaan, konsep dasar tentang apa itu (bukan hanya nama lain untuk Arsitektur TI), dan mengapa diperlukan. Ini memberikan ringkasan manfaat membangun Arsitektur Perusahaan dan mengadopsi pendekatan TOGAF untuk mencapainya
 
-# Apa itu perusahaan?
+##  Apa itu perusahaan?
 Standar TOGAF menganggap "perusahaan" sebagai kumpulan organisasi yang memiliki tujuan bersama.
 Misalnya, suatu perusahaan dapat berupa:
 * ■Seluruh perusahaan atau divisi dari perusahaan
@@ -28,14 +46,14 @@ Kebingungan sering muncul dari sifat istilah "perusahaan" yang berkembang. Perus
 
 Konsep model operasi perusahaan berguna untuk menentukan sifat dan ruang lingkup Arsitektur Perusahaan dalam suatu organisasi. Banyak organisasi dapat terdiri dari beberapa perusahaan, dan dapat mengembangkan dan memelihara sejumlah Arsitektur Perusahaan independen untuk mengatasi masing-masing. Perusahaan-perusahaan ini sering memiliki banyak kesamaan satu sama lain termasuk proses, fungsi, dan sistem informasinya, dan seringkali terdapat potensi besar untuk keuntungan yang lebih luas dalam penggunaan kerangka kerja arsitektur umum. Misalnya, kerangka kerja umum dapat memberikan dasar untuk pengembangan blok bangunan dan solusi umum, dan Repositori Arsitektur yang dapat dibagikan untuk integrasi dan penggunaan kembali model bisnis, desain, informasi, dan data.
 
-# Mengapa Enterprise Architecture dibutuhkan?
+##  Mengapa Enterprise Architecture dibutuhkan?
 
 Tujuan dari Arsitektur Perusahaan adalah untuk mengoptimalkan di seluruh perusahaan warisan proses yang sering terfragmentasi (baik manual maupun otomatis) ke dalam lingkungan terintegrasi yang responsif terhadap perubahan dan mendukung penyampaian strategi bisnis.
 CEO masa kini mengetahui bahwa pengelolaan dan eksploitasi informasi dan Transformasi Digital yang efektif adalah faktor kunci keberhasilan bisnis, dan sarana yang sangat diperlukan untuk mencapai keunggulan kompetitif. Arsitektur Perusahaan menjawab kebutuhan ini, dengan menyediakan konteks strategis untuk evolusi dan jangkauan kapabilitas digital dalam menanggapi kebutuhan lingkungan bisnis yang terus berubah.
 
 Misalnya, perkembangan pesat media sosial, Internet of Things, dan komputasi awan telah secara radikal memperluas kapasitas perusahaan untuk menciptakan peluang pasar baru. Selain itu, Arsitektur Perusahaan yang baik memungkinkan Anda mencapai keseimbangan yang tepat antara transformasi bisnis dan efisiensi operasional yang berkelanjutan. Ini memungkinkan unit bisnis individu untuk berinovasi dengan aman dalam mengejar tujuan bisnis yang berkembang dan keunggulan kompetitif. Pada saat yang sama, Arsitektur Perusahaan memungkinkan kebutuhan organisasi dipenuhi dengan strategi terintegrasi yang memungkinkan sinergi terdekat di seluruh perusahaan dan seterusnya.
 
-# Apa manfaat dari Arsitektur Perusahaan?
+##  Apa manfaat dari Arsitektur Perusahaan?
 Arsitektur Perusahaan yang efektif dapat membawa manfaat penting bagi organisasi. Manfaat khusus dari Arsitektur Perusahaan meliputi:
 
 1. ■Operasi bisnis yang lebih efektif dan efisien:
@@ -67,7 +85,7 @@ Arsitektur Perusahaan yang efektif dapat membawa manfaat penting bagi organisasi
 * — Kemampuan untuk mendapatkan sistem terbuka multi-vendor yang heterogen
 * — Kemampuan untuk mengamankan lebih banyak kemampuan ekonomi
 
-# Apa yang secara khusus mendorong pengembangan Arsitektur Perusahaan?
+##  Apa yang secara khusus mendorong pengembangan Arsitektur Perusahaan?
 Biasanya, persiapan untuk kebutuhan transformasi bisnis atau untuk perubahan infrastruktur radikal memulai tinjauan atau pengembangan Arsitektur Perusahaan. Seringkali orang kunci mengidentifikasi bidang perubahan yang diperlukan agar tujuan bisnis baru dapat dipenuhi. Orang-orang seperti itu biasanya disebut sebagai "pemangku kepentingan" dalam perubahan. Peran arsitek adalah untuk mengatasi masalah mereka dengan:
 
 * ■Mengidentifikasi dan menyempurnakan persyaratan yang dimiliki pemangku kepentingan
@@ -76,29 +94,23 @@ Biasanya, persiapan untuk kebutuhan transformasi bisnis atau untuk perubahan inf
 
 Tanpa Arsitektur Perusahaan, sangat tidak mungkin semua perhatian dan persyaratan akan dipertimbangkan dan dipenuhi.
 
-# Apa itu framework arsitektur?
+##  Apa itu framework arsitektur?
+
 Kerangka kerja arsitektur adalah struktur dasar, atau kumpulan struktur, yang dapat digunakan untuk mengembangkan berbagai arsitektur yang berbeda. Itu harus menjelaskan metode untuk merancang keadaan target perusahaan dalam hal satu set blok bangunan, dan untuk menunjukkan bagaimana blok bangunan cocok satu sama lain. Itu harus berisi seperangkat alat dan menyediakan kosakata umum. Itu juga harus mencakup daftar standar yang direkomendasikan dan produk yang sesuai yang dapat digunakan untuk mengimplementasikan blok bangunan
 
-# Mengapa menggunakan standar TOGAF sebagai framework untuk Enterprise Architecture?
+##  Mengapa menggunakan standar TOGAF sebagai framework untuk Enterprise Architecture?
+
 Standar TOGAF telah dikembangkan melalui upaya kolaboratif seluruh komunitas. Menggunakan hasil standar TOGAF dalam Arsitektur Perusahaan yang konsisten, mencerminkan kebutuhan pemangku kepentingan, menggunakan praktik terbaik, dan memberikan pertimbangan baik untuk persyaratan saat ini maupun kebutuhan bisnis yang dirasakan di masa mendatang.
 
 Mengembangkan dan mempertahankan Arsitektur Perusahaan adalah proses yang kompleks secara teknis yang melibatkan banyak pemangku kepentingan dan proses pengambilan keputusan dalam organisasi. Standar TOGAF memainkan peran penting dalam menstandarkan dan mengurangi risiko proses pengembangan arsitektur. Standar TOGAF memberikan kerangka praktik terbaik untuk menambah nilai, dan memungkinkan organisasi membangun solusi yang dapat diterapkan dan ekonomis yang menangani masalah dan kebutuhan bisnis mereka.
 
-# Siapa yang akan mendapat manfaat dari penggunaan standar TOGAF?
+##  Siapa yang akan mendapat manfaat dari penggunaan standar TOGAF?
+
 Setiap organisasi yang melakukan, atau berencana untuk melakukan, pengembangan dan penerapan Arsitektur Perusahaan untuk mendukung transformasi bisnis akan mendapat manfaat dari penggunaan standar TOGAF.
 Organisasi yang mencari Arus Informasi Tanpa Batas™dapat menggunakan standar TOGAF untuk mendefinisikan dan mengimplementasikan struktur dan proses untuk memungkinkan akses ke informasi terintegrasi di dalam dan di antara perusahaan.
 Organisasi yang merancang dan mengimplementasikan Arsitektur Perusahaan menggunakan standar TOGAF dijamin akan memiliki desain dan spesifikasi pengadaan yang dapat memfasilitasi penerapan sistem terbuka, sehingga memungkinkan manfaat sistem terbuka dengan risiko yang lebih rendah.
 
 
-
-
-## Ada enam bagian dari dokumen ini:
-* BAGIAN I  (Pengantar) Bagian ini memberikan pengantar tingkat tinggi untuk konsep kunci Arsitektur Perusahaan dan khususnya pendekatan TOGAF. Ini berisi definisi istilah yang digunakan di seluruh dokumentasi TOGAF.
-* BAGIAN II (Metode Pengembangan Arsitektur) Bagian ini merupakan inti dari framework TOGAF. Ini menjelaskan Metode Pengembangan Arsitektur TOGAF (ADM) — pendekatan langkah demi langkah untuk mengembangkan Arsitektur Perusahaan.
-* BAGIAN III (Panduan & Teknik ADM) Bagian ini berisi kumpulan pedoman dan teknik yang tersedia untuk digunakan dalam menerapkan pendekatan TOGAF dan TOGAF ADM.
-* BAGIAN IV (Kerangka Konten Arsitektur) Bagian ini menjelaskan kerangka konten TOGAF, termasuk metamodel terstruktur untuk artefak arsitektural, penggunaan Architecture Building Blocks (ABBs) yang dapat digunakan kembali, dan ikhtisar tentang penyampaian arsitektur tipikal.
-* BAGIAN V (Enterprise Continuum & Tools) Bagian ini membahas taksonomi yang tepat dan alat untuk mengkategorikan dan menyimpan output dari aktivitas arsitektur dalam suatu perusahaan.
-* BAGIAN VI (Kerangka Kemampuan Arsitektur) Bagian ini membahas organisasi, proses, keterampilan, peran, dan tanggung jawab yang diperlukan untuk membangun dan mengoperasikan fungsi arsitektur dalam suatu perusahaan.
 
 Chapter 2
 # Core Concepts
