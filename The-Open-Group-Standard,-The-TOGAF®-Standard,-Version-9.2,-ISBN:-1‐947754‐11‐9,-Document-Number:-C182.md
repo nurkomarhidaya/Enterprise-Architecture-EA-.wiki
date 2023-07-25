@@ -287,7 +287,60 @@ Sebagai kerangka umum dan metode untuk Arsitektur Perusahaan, standar TOGAF meny
 
 # BAB 3 Definisi
 
+## 3.1 Abstraksi (Abstraction)
+Teknik memberikan deskripsi yang diringkas atau digeneralisasikan dari konten yang terperinci dan kompleks.
 
+Catatan: Abstraksi, seperti dalam "tingkat abstraksi", juga dapat berarti memberikan fokus untuk analisis yang berkaitan dengan tingkat detail atau abstraksi yang konsisten dan umum. Abstraksi dalam pengertian ini biasanya digunakan dalam arsitektur untuk memungkinkan tingkat definisi dan pemahaman yang konsisten untuk dicapai di setiap area arsitektur untuk mendukung komunikasi dan pengambilan keputusan yang efektif. Ini sangat berguna ketika berhadapan dengan arsitektur besar dan kompleks karena memungkinkan masalah yang relevan diidentifikasi sebelum detail lebih lanjut dicoba.
+
+## 3.2 Aktor (Actor)
+Seseorang, organisasi, atau sistem yang memiliki satu atau lebih peran yang memulai atau berinteraksi dengan aktivitas; misalnya, perwakilan penjualan yang melakukan perjalanan untuk mengunjungi pelanggan. Aktor mungkin internal atau eksternal organisasi.
+
+Catatan:Dalam industri otomotif, pabrikan peralatan asli akan dianggap sebagai aktor oleh dealer otomotif yang berinteraksi dengan aktivitas rantai pasokannya
+
+## 3.3 Arsitektur Aplikasi (Application Architecture)
+Deskripsi struktur dan interaksi aplikasi sebagai kelompok kemampuan yang menyediakan fungsi bisnis utama dan mengelola aset data.
+
+Catatan:Arsitektur Aplikasi dijelaskan di Bagian II,Bab 10.
+
+## 3.4 Komponen Aplikasi (Application Component)
+Enkapsulasi fungsionalitas aplikasi yang diselaraskan dengan struktur implementasi, yang bersifat modular dan dapat diganti. Itu merangkum perilaku dan datanya, menyediakan layanan, dan membuatnya tersedia melalui antarmuka.
+
+Catatan : Misalnya, aplikasi bisnis seperti sistem akuntansi, penggajian, atau CRM.
+Komponen aplikasi biasanya memelihara komponen data. Ini diaktifkan oleh layanan teknologi yang disediakan oleh komponen teknologi.
+
+## 3.5 Platform Aplikasi (Application Platform)
+Kumpulan komponen teknologi perangkat keras dan perangkat lunak yang menyediakan layanan yang digunakan untuk mendukung aplikasi.
+
+## 3.6 Gaya Arsitektur (Architectural Style)
+Kombinasi ciri khas yang terkait dengan konteks spesifik di mana arsitektur dilakukan atau diekspresikan; kumpulan prinsip dan karakteristik yang mengarahkan atau membatasi bagaimana arsitektur terbentuk.
+
+## 3.7 Arsitektur (Architecture)
+1. Konsep dasar atau sifat suatu sistem di lingkungannya yang diwujudkan dalam elemen, hubungan, dan prinsip desain dan evolusinya. (Sumber: ISO/IEC/IEEE 42010: 2011)
+2. Struktur komponen, keterkaitannya, dan prinsip serta pedoman yang mengatur desain dan evolusinya dari waktu ke waktu.
+
+## 3.8 Blok Bangunan Arsitektur (Architecture Building Block) (ABB)
+Sebuah konstituen dari model arsitektur yang menggambarkan satu aspek dari keseluruhan model. Lihat juga Bagian 3.23.
+
+## 3.9 Rangkaian Arsitektur (Architecture Continuum)
+Bagian dari Kesinambungan Perusahaan. Repositori elemen arsitektur dengan detail dan spesialisasi yang meningkat.
+
+Catatan : Rangkaian ini dimulai dengan definisi dasar seperti model referensi, strategi inti, dan blok bangunan dasar. Dari sana ia membentang ke Arsitektur Industri dan sampai ke Arsitektur Khusus Organisasi.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+***
 
 # Referenced Documents
 
