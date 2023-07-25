@@ -659,6 +659,47 @@ Kumpulan spesifikasi sudut pandang arsitektur yang terdapat di bagian Perpustaka
 Serangkaian tindakan yang diidentifikasi untuk mencapai satu atau lebih tujuan untuk bisnis. Paket pekerjaan dapat menjadi bagian dari proyek, proyek lengkap, atau program.
 
 ***
+# Bagian 2
+# BAB 4 Pengantar Bagian II
+
+Bab ini menjelaskan siklus Metode Pengembangan Arsitektur (ADM), mengadaptasi ADM, ruang lingkup arsitektur, dan integrasi arsitektur.
+
+## 4.1 Ikhtisar ADM
+TOGAF ADM merupakan hasil kontribusi berkelanjutan dari sejumlah besar praktisi arsitektur. Ini menjelaskan metode untuk mengembangkan dan mengelola siklus hidup Enterprise Architecture, dan membentuk inti dari standar TOGAF. Ini mengintegrasikan elemen standar TOGAF yang dijelaskan dalam dokumen ini serta aset arsitektur lain yang tersedia, untuk memenuhi kebutuhan bisnis dan TI organisasi.
+
+### 4.1.1 ADM, Enterprise Continuum, dan Architecture Repository
+Enterprise Continuum menyediakan kerangka kerja dan konteks untuk mendukung pemanfaatan aset arsitektur yang relevan dalam menjalankan ADM. Aset ini dapat mencakup Deskripsi Arsitektur, model, dan pola yang diambil dari berbagai sumber, seperti yang dijelaskan di Bagian V: Rangkaian & Alat Perusahaan.
+
+Enterprise Continuum mengkategorikan materi sumber arsitektur — baik konten repositori perusahaan organisasi itu sendiri maupun kumpulan model dan standar referensi yang relevan dan tersedia di industri.
+
+Implementasi praktis dari Enterprise Continuum biasanya akan berbentuk Repositori Arsitektur (lihat Bagian V,Bab 37) yang mencakup referensi arsitektur, model, dan pola yang telah diterima untuk digunakan di dalam perusahaan, dan pekerjaan arsitektur sebenarnya yang dilakukan sebelumnya di dalam perusahaan. Arsitek akan berusaha untuk menggunakan kembali sebanyak mungkin dari Repositori Arsitektur yang relevan dengan proyek yang sedang dikerjakan. (Selain kumpulan materi sumber arsitektur, repositori juga akan berisi pekerjaan pengembangan arsitektur yang sedang berjalan.)
+
+Di tempat-tempat yang relevan di seluruh ADM ada pengingat untuk mempertimbangkan aset arsitektur mana, jika ada, dari Repositori Arsitektur yang harus digunakan oleh arsitek. Dalam beberapa kasus — misalnya, dalam pengembangan Arsitektur Teknologi — ini mungkin Arsitektur Yayasan TOGAF. Dalam kasus lain — misalnya, dalam pengembangan Arsitektur Bisnis — ini mungkin menjadi model referensi untuk e-Commerce yang diambil dari industri pada umumnya.
+
+Kriteria untuk menyertakan bahan sumber dalam Repositori Arsitektur organisasi biasanya akan menjadi bagian dari proses Tata Kelola Arsitektur Perusahaan. Proses tata kelola ini harus mempertimbangkan sumber daya yang tersedia baik di dalam maupun di luar perusahaan untuk menentukan kapan sumber daya umum dapat diadaptasi untuk kebutuhan perusahaan tertentu dan juga untuk menentukan di mana solusi spesifik dapat digeneralisasikan untuk mendukung penggunaan ulang yang lebih luas.
+
+Pengembangan arsitektur adalah proses siklus yang berkelanjutan, dan dalam menjalankan ADM berulang kali dari waktu ke waktu, arsitek secara bertahap menambahkan lebih banyak konten ke Repositori Arsitektur organisasi. Meskipun fokus utama ADM adalah pada pengembangan arsitektur khusus perusahaan, dalam konteks yang lebih luas ini ADM juga dapat dilihat sebagai proses mengisi Repositori Arsitektur milik perusahaan dengan blok bangunan relevan yang dapat digunakan kembali yang diambil dari "kiri ", sisi yang lebih umum dari Enterprise Continuum.
+
+Nyatanya, eksekusi pertama ADM seringkali menjadi yang tersulit, karena aset arsitektur yang tersedia untuk digunakan kembali akan relatif langka. Bahkan pada tahap pengembangan ini, akan ada aset arsitektur yang tersedia dari sumber eksternal seperti standar TOGAF, serta industri TI pada umumnya, yang dapat dimanfaatkan untuk mendukung upaya tersebut.
+
+Eksekusi selanjutnya akan lebih mudah, karena semakin banyak aset arsitektur yang teridentifikasi, digunakan untuk mengisi Repositori Arsitektur organisasi, dan dengan demikian tersedia untuk digunakan kembali di masa mendatang.
+
+### 4.1.2 ADM dan Arsitektur Fondasi
+
+ADM juga berguna untuk mengisi Foundation Architecture dari suatu perusahaan. Persyaratan bisnis suatu perusahaan dapat digunakan untuk mengidentifikasi definisi dan pilihan yang diperlukan dalam Arsitektur Fondasi. Ini bisa berupa serangkaian model umum, definisi kebijakan dan tata kelola yang dapat digunakan kembali, atau bahkan sespesifik pemilihan teknologi utama (misalnya, jika diamanatkan oleh undang-undang). Populasi Foundation Architecture mengikuti prinsip yang sama dengan Enterprise Architecture, dengan perbedaan bahwa persyaratan untuk keseluruhan enterprise dibatasi untuk kepentingan keseluruhan dan dengan demikian kurang lengkap dibandingkan untuk enterprise tertentu.
+
+Penting untuk diketahui bahwa model yang ada dari berbagai sumber ini, ketika diintegrasikan, belum tentu menghasilkan Arsitektur Perusahaan yang koheren. "Integratabilitas" Deskripsi Arsitektur dipertimbangkan dalamBagian 4.6.
+
+### 4.1.3 ADM dan Pedoman dan Teknik Pendukung
+Penerapan TOGAF ADM didukung oleh serangkaian sumber yang diperluas — pedoman, templat, daftar periksa, dan materi terperinci lainnya. Ini termasuk dalam:
+1. Bagian III: Pedoman & Teknik ADM
+2. Buku Putih dan Panduan diterbitkan oleh The Open Group, diklasifikasikan dan dirujuk di Perpustakaan TOGAF (lihathttps://publications.opengroup.org/togaf-library)
+
+Pedoman dan teknik individu dijelaskan secara terpisah, sehingga dapat dirujuk dari poin-poin yang relevan dalam ADM sebagaimana diperlukan, daripada membuat teks terperinci mengacaukan deskripsi ADM itu sendiri.
+
+
+***
+
 
 # Referenced Documents
 
