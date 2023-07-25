@@ -23,6 +23,7 @@ Gambar 1-1 Struktur Standar TOGAF
 * **BAGIAN V** (Enterprise Continuum & Tools _(Enterprise Continuum & Tools_))) Bagian ini membahas taksonomi yang tepat dan alat untuk mengkategorikan dan menyimpan output dari aktivitas arsitektur dalam suatu perusahaan.
 * **BAGIAN VI** (Kerangka Kemampuan Arsitektur (_Architecture Capability Framework_)) Bagian ini membahas organisasi, proses, keterampilan, peran, dan tanggung jawab yang diperlukan untuk membangun dan mengoperasikan fungsi arsitektur dalam suatu perusahaan.
 
+# 1.2 Struktur Perpustakaan TOGAF
 
 # 1.3  Tinjauan Eksekutif
 Bagian ini memberikan tinjauan eksekutif tentang Arsitektur Perusahaan, konsep dasar tentang apa itu (bukan hanya nama lain untuk Arsitektur TI), dan mengapa diperlukan. Ini memberikan ringkasan manfaat membangun Arsitektur Perusahaan dan mengadopsi pendekatan TOGAF untuk mencapainya
@@ -109,11 +110,11 @@ Mengembangkan dan mempertahankan Arsitektur Perusahaan adalah proses yang komple
 Setiap organisasi yang melakukan, atau berencana untuk melakukan, pengembangan dan penerapan Arsitektur Perusahaan untuk mendukung transformasi bisnis akan mendapat manfaat dari penggunaan standar TOGAF.
 Organisasi yang mencari Arus Informasi Tanpa Batas™dapat menggunakan standar TOGAF untuk mendefinisikan dan mengimplementasikan struktur dan proses untuk memungkinkan akses ke informasi terintegrasi di dalam dan di antara perusahaan.
 Organisasi yang merancang dan mengimplementasikan Arsitektur Perusahaan menggunakan standar TOGAF dijamin akan memiliki desain dan spesifikasi pengadaan yang dapat memfasilitasi penerapan sistem terbuka, sehingga memungkinkan manfaat sistem terbuka dengan risiko yang lebih rendah.
-
+***
 
 
 Chapter 2
-# Core Concepts
+# 2. Konsep
 ##  2.1 Apa itu Standar TOGAF?
 
 Standar TOGAF adalah kerangka kerja arsitektur. menyediakan metode dan alat untuk membantu dalam penerimaan, produksi, penggunaan, dan pemeliharaan Arsitektur Perusahaan, dan didasarkan pada model proses berulang yang didukung oleh praktik terbaik dan kumpulan aset arsitektur yang ada yang dapat digunakan kembali.
@@ -158,22 +159,69 @@ Arsitek yang melaksanakan ADM akan menghasilkan sejumlah keluaran sebagai hasil 
 
 Kerangka Konten Arsitektur menggunakan tiga kategori berikut untuk menggambarkan jenis produk karya arsitektur dalam konteks penggunaan:
 
-■A dapat dikirim (deliverable)  adalah produk kerja yang ditentukan secara kontraktual dan pada gilirannya secara formal ditinjau, disetujui, dan ditandatangani oleh para pemangku kepentingan
+■ A **dapat dikirim (_deliverable_)**  adalah produk kerja yang ditentukan secara kontraktual dan pada gilirannya secara formal ditinjau, disetujui, dan ditandatangani oleh para pemangku kepentingan.
+
 Kiriman mewakili keluaran proyek dan kiriman yang ada dalam bentuk dokumentasi biasanya akan diarsipkan pada penyelesaian proyek, atau dialihkan ke Repositori Arsitektur sebagai model referensi, standar, atau potret Lanskap Arsitektur pada suatu titik waktu.
 
-■Sebuah artefak merupakan produk karya arsitektur yang menggambarkan suatu aspek arsitektur
+■ Sebuah **artefak** merupakan produk karya arsitektur yang menggambarkan suatu aspek arsitektur.
+
 Artefak umumnya diklasifikasikan sebagai katalog (daftar benda), matriks (menunjukkan hubungan antar benda), dan diagram (gambar benda). Contohnya termasuk katalog persyaratan, matriks interaksi bisnis, dan diagram kasus penggunaan. Pengiriman arsitektur dapat berisi banyak artefak dan artefak akan membentuk konten Repositori Arsitektur.
 
-■A blok bangunan (building block) mewakili komponen kemampuan perusahaan (berpotensi dapat digunakan kembali) yang dapat digabungkan dengan blok bangunan lain untuk menghadirkan arsitektur dan solusi
+■ A **blok bangunan** (_building block_) mewakili komponen kemampuan perusahaan (berpotensi dapat digunakan kembali) yang dapat digabungkan dengan blok bangunan lain untuk menghadirkan arsitektur dan solusi
 Blok bangunan dapat didefinisikan pada berbagai tingkat detail, tergantung pada tahap perkembangan arsitektur apa yang telah dicapai. Misalnya, pada tahap awal, sebuah blok bangunan dapat terdiri dari nama atau deskripsi garis besar. Nantinya, sebuah blok bangunan dapat diuraikan menjadi beberapa blok bangunan pendukung dan dapat disertai dengan spesifikasi lengkap. Blok bangunan dapat berhubungan dengan "arsitektur" atau "solusi".
 
-—Blok Bangunan Arsitektur (Architecture Building Blocks) (ABB)biasanya menjelaskan kemampuan yang diperlukan dan membentuk spesifikasi Solution Building Blocks (SBB); misalnya, kemampuan layanan pelanggan mungkin diperlukan dalam suatu perusahaan, didukung oleh banyak SBB, seperti proses, data, dan perangkat lunak aplikasi
+— **Blok Bangunan Arsitektur **(_Architecture Building Blocks_) (ABB)biasanya menjelaskan kemampuan yang diperlukan dan membentuk spesifikasi Solution Building Blocks (SBB); misalnya, kemampuan layanan pelanggan mungkin diperlukan dalam suatu perusahaan, didukung oleh banyak SBB, seperti proses, data, dan perangkat lunak aplikasi
 
-—Blok Penyusun Solusi (Solution Building Blocks) (SBB)mewakili komponen yang akan digunakan untuk mengimplementasikan kemampuan yang dibutuhkan; misalnya, jaringan adalah blok bangunan yang dapat dijelaskan melalui artefak pelengkap dan kemudian digunakan untuk merealisasikan solusi bagi perusahaan
+— **Blok Penyusun Solusi** (_Solution Building Blocks_) (SBB)mewakili komponen yang akan digunakan untuk mengimplementasikan kemampuan yang dibutuhkan; misalnya, jaringan adalah blok bangunan yang dapat dijelaskan melalui artefak pelengkap dan kemudian digunakan untuk merealisasikan solusi bagi perusahaan
 
 
 ![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/e33c0e77-d68d-4498-a391-39017c8ad98f)
-Gambar 2-1 Hubungan antara Kiriman, Artefak, dan Blok Bangunan
+
+**Gambar 2-1 Hubungan antara Kiriman, Artefak, dan Blok Bangunan**
+
+Misalnya, Dokumen Definisi Arsitektur adalah hasil yang mendokumentasikan Deskripsi Arsitektur. Dokumen ini akan berisi sejumlah artefak pelengkap yang merupakan pandangan dari blok bangunan yang relevan dengan arsitektur. Misalnya, diagram alir proses (artefak) dapat dibuat untuk menggambarkan proses penanganan panggilan target (blok bangunan). Artefak ini juga dapat menjelaskan blok bangunan lainnya, seperti aktor yang terlibat dalam proses (misalnya, Perwakilan Layanan Pelanggan). Contoh hubungan antara kiriman, artefak, dan blok bangunan diilustrasikan dalam Gambar 29-2.
+
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/865ce603-eb94-4d63-84b4-385ff5dd4691)
+
+**Gambar 2-2 Contoh — Dokumen Definisi Arsitektur**
+
+***
+## 2.6 Kesinambungan Perusahaan
+
+Standar TOGAF mencakup konsep Enterprise Continuum, yang menetapkan konteks yang lebih luas untuk seorang arsitek dan menjelaskan bagaimana solusi generik dapat dimanfaatkan dan dispesialisasikan untuk mendukung persyaratan organisasi individual. Enterprise Continuum adalah tampilan Repositori Arsitektur yang menyediakan metode untuk mengklasifikasikan arsitektur dan artefak solusi saat mereka berevolusi dari Arsitektur Dasar generik menjadi Arsitektur Khusus Organisasi. Rangkaian Perusahaan terdiri dari dua konsep yang saling melengkapi: Rangkaian Arsitektur dan Rangkaian Solusi.
+
+Tinjauan tentang struktur dan konteks untuk Enterprise Continuum ditampilkan di Gambar 2-3.
+
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/0d5ef944-928c-43a1-8cf3-15c1c8ef7b43)
+
+**Gambar 2-3 Kontinuum Perusahaan**
+***
+## 2.7 Repositori Arsitektur
+
+Mendukung Enterprise Continuum adalah konsep Repositori Arsitektur yang dapat digunakan untuk menyimpan berbagai kelas keluaran arsitektur pada berbagai tingkat abstraksi, yang dibuat oleh ADM. Dengan cara ini, standar TOGAF memfasilitasi pemahaman dan kerja sama antara pemangku kepentingan dan praktisi di berbagai tingkatan.
+
+Melalui Enterprise Continuum dan Architecture Repository, arsitek didorong untuk memanfaatkan semua sumber daya dan aset arsitektur lain yang relevan dalam mengembangkan Arsitektur Khusus Organisasi.
+
+Dalam konteks ini, TOGAF ADM dapat dianggap menggambarkan siklus hidup proses yang beroperasi di berbagai tingkatan dalam organisasi, beroperasi dalam kerangka kerja tata kelola holistik dan menghasilkan keluaran yang selaras yang berada dalam Repositori Arsitektur. Enterprise Continuum memberikan konteks yang berharga untuk memahami model arsitektur: ini menunjukkan blok bangunan dan hubungannya satu sama lain, serta kendala dan persyaratan pada siklus pengembangan arsitektur.
+
+Struktur Repositori Arsitektur TOGAF ditunjukkan pada Gambar 2-4.
+
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/cd6995c0-58c6-4fd5-a81b-c7fe3cb06b09)
+
+Gambar 2-4 Struktur Repositori Arsitektur TOGAF
+
+Komponen utama dalam **Architecture Repository** adalah sebagai berikut:
+* Metamodel Arsitektur (_Architecture Metamodel_) menjelaskan aplikasi kerangka kerja arsitektur yang disesuaikan secara organisasi, termasuk metamodel untuk konten arsitektur
+* Kemampuan Arsitektur (_Architecture Capability_) mendefinisikan parameter, struktur, dan proses yang mendukung tata kelola Repositori Arsitektur
+* Lanskap Arsitektur (_Architecture Landscape_) adalah representasi arsitektural dari aset yang digunakan dalam perusahaan yang beroperasi pada titik waktu tertentu — lanskap kemungkinan ada pada berbagai tingkat abstraksi untuk menyesuaikan dengan tujuan arsitektur yang berbeda
+* Basis Informasi Standar ( _Standards Information Base_) (SIB) menangkap standar yang harus dipatuhi oleh arsitektur baru, yang dapat mencakup standar industri, produk dan layanan pilihan dari pemasok, atau layanan bersama yang sudah digunakan dalam organisasi
+* Perpustakaan Referensi (_Reference Library_) menyediakan pedoman, template, pola, dan bentuk bahan referensi lainnya yang dapat dimanfaatkan untuk mempercepat pembuatan arsitektur baru untuk perusahaan
+* Catatan Tata Kelola (_Governance Log_) memberikan catatan aktivitas tata kelola di seluruh perusahaan
+* Repositori Persyaratan Arsitektur (_Architecture Requirements Repository_) memberikan pandangan tentang semua persyaratan arsitektur resmi yang telah disetujui oleh Dewan Arsitektur
+* Lanskap Solusi (_Solutions Landscape_) menyajikan representasi arsitektur dari SBB yang mendukung Lanskap Arsitektur yang telah direncanakan atau diterapkan oleh perusahaan
+
+***
+
 
 
 # Referenced Documents
