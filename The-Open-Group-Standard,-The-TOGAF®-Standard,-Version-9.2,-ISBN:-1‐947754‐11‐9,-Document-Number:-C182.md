@@ -1,3 +1,4 @@
+# Bagian 1
 # BAB 1 Introduction
 
 Mengutip dari **The Open Group Standard, The TOGAF® Standard, Version 9.2, ISBN: 1-947754-11-9, Document Number: C182**
