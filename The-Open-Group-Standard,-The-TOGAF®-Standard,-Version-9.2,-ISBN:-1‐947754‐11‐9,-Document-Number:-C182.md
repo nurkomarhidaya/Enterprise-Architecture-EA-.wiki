@@ -75,7 +75,7 @@ Misalnya, perkembangan pesat media sosial, Internet of Things, dan komputasi awa
 ##  Apa manfaat dari Arsitektur Perusahaan?
 Arsitektur Perusahaan yang efektif dapat membawa manfaat penting bagi organisasi. Manfaat khusus dari Arsitektur Perusahaan meliputi:
 
-1. ■Operasi bisnis yang lebih efektif dan efisien:
+1. ■ Operasional bisnis yang lebih efektif dan efisien:
 * — Biaya operasi bisnis lebih rendah
 * — Organisasi yang lebih gesit
 * — Kemampuan bisnis yang dibagikan di seluruh organisasi
@@ -83,7 +83,7 @@ Arsitektur Perusahaan yang efektif dapat membawa manfaat penting bagi organisasi
 * — Tenaga kerja yang lebih fleksibel
 * — Peningkatan produktivitas bisnis
 
-2. ■Operasi Transformasi Digital dan TI yang lebih efektif dan efisien:
+2. ■ Operasional Transformasi Digital dan TI yang lebih efektif dan efisien:
 * — Memperluas jangkauan efektif perusahaan melalui kemampuan digital
 * — Membawa semua komponen perusahaan ke dalam lingkungan yang harmonis
 * — Biaya pengembangan, dukungan, dan pemeliharaan perangkat lunak yang lebih rendah
@@ -92,13 +92,13 @@ Arsitektur Perusahaan yang efektif dapat membawa manfaat penting bagi organisasi
 * — Peningkatan kemampuan untuk mengatasi masalah penting di seluruh perusahaan seperti keamanan
 * — Peningkatan dan pertukaran komponen sistem yang lebih mudah
 
-3. ■Pengembalian yang lebih baik atas investasi yang ada, pengurangan risiko untuk investasi masa depan:
+3. ■ Pengembalian yang lebih baik atas investasi yang ada, pengurangan risiko untuk investasi masa depan:
 * — Mengurangi kompleksitas dalam bisnis dan TI
 * — Pengembalian investasi maksimum dalam bisnis yang ada dan infrastruktur TI
 * — Fleksibilitas untuk membuat, membeli, atau mengalihdayakan bisnis dan solusi TI
 * — Mengurangi risiko secara keseluruhan dalam investasi baru dan biaya kepemilikannya
 
-4. ■Pengadaan yang lebih cepat, sederhana, dan lebih murah:
+4. ■ Pengadaan yang lebih cepat, sederhana, dan lebih murah:
 * — Keputusan pembelian lebih sederhana, karena informasi yang mengatur pengadaan sudah tersedia dalam rencana yang koheren
 * — Proses pengadaan lebih cepat — memaksimalkan kecepatan dan fleksibilitas pengadaan tanpa mengorbankan koherensi arsitektural
 * — Kemampuan untuk mendapatkan sistem terbuka multi-vendor yang heterogen
