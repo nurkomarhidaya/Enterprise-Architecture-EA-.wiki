@@ -1,4 +1,4 @@
-# Skema Pembelajaran Enterprise Aesitektur 
+# Skema Pembelajaran Enterprise Arsitektur 
 
 Skema pembelajaran _Enterprise Architecture_ adalah pendekatan yang digunakan untuk memahami dan menerapkan konsep, metodologi, dan praktik Arsitektur Enterprise. Skema pembelajaran ini mencakup serangkaian langkah atau tahapan yang membantu individu atau organisasi dalam memperoleh pengetahuan dan keterampilan yang diperlukan untuk menjadi praktisi Arsitektur Enterprise yang kompeten. Berikut adalah penjelasan umum tentang skema pembelajaran Enterprise Architecture:
 
