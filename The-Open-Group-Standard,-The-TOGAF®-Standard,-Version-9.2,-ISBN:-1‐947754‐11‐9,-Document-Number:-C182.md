@@ -710,9 +710,9 @@ Berikut ini adalah poin-poin penting tentang ADM:
 5. Aset yang dibuat dalam iterasi sebelumnya dari siklus ADM dalam perusahaan
 6. Aset tersedia di tempat lain dalam industri (kerangka kerja lain, model sistem, model industri vertikal, dll.)
 
-* ■Keputusan-keputusan ini harus didasarkan pada penilaian praktis ketersediaan sumber daya dan kompetensi, dan nilai yang secara realistis dapat diharapkan untuk diperoleh perusahaan dari lingkup pekerjaan arsitektur yang dipilih.
+* ■ Keputusan-keputusan ini harus didasarkan pada penilaian praktis ketersediaan sumber daya dan kompetensi, dan nilai yang secara realistis dapat diharapkan untuk diperoleh perusahaan dari lingkup pekerjaan arsitektur yang dipilih.
 
-* ■Sebagai metode generik, ADM dimaksudkan untuk digunakan oleh perusahaan di berbagai geografi yang berbeda dan diterapkan di sektor vertikal/jenis industri yang berbeda.
+* ■ Sebagai metode generik, ADM dimaksudkan untuk digunakan oleh perusahaan di berbagai geografi yang berbeda dan diterapkan di sektor vertikal/jenis industri yang berbeda.
 
 Dengan demikian, mungkin, tetapi tidak harus, disesuaikan dengan kebutuhan khusus. Misalnya, ini dapat digunakan bersama dengan serangkaian hasil kerja dari kerangka kerja lain, jika hal ini dianggap lebih sesuai untuk organisasi tertentu. (Misalnya, banyak lembaga Federal AS telah mengembangkan kerangka kerja individu yang menentukan kiriman khusus untuk kebutuhan departemen khusus mereka.)
 Masalah-masalah ini dipertimbangkan secara rinci diBagian 4.3.
@@ -747,9 +747,37 @@ Secara khusus, konvensi penomoran keengganan digunakan dalam ADM untuk mengilust
 
 ![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/bd129480-a14b-4c76-8df8-1cfe036833dc)
 
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/5110be24-70e2-4f9a-8eed-dc1b337782e8)
 
+## 4.3 Menyesuaikan ADM
+ADM adalah metode generik untuk pengembangan arsitektur, yang dirancang untuk menangani sebagian besar persyaratan sistem dan organisasi. Namun, seringkali diperlukan untuk memodifikasi atau memperluas ADM agar sesuai dengan kebutuhan khusus. Salah satu tugas sebelum menerapkan ADM adalah meninjau komponen-komponennya agar dapat diterapkan, dan kemudian menyesuaikannya sesuai dengan keadaan masing-masing perusahaan. Kegiatan ini mungkin menghasilkan ADM "spesifik perusahaan".
 
+Salah satu alasan ingin mengadaptasi ADM, yang penting untuk ditekankan, adalah urutan fase dalam ADM sampai batas tertentu bergantung pada kematangan disiplin arsitektur dalam perusahaan. Misalnya, jika kasus bisnis untuk melakukan arsitektur sama sekali tidak dikenali dengan baik, maka membuat Visi Arsitektur hampir selalu penting; dan Arsitektur Bisnis yang mendetail sering kali diperlukan untuk mendukung Visi Arsitektur, merinci kasus bisnis untuk pekerjaan arsitektur yang tersisa, dan mengamankan partisipasi aktif pemangku kepentingan utama dalam pekerjaan tersebut. Dalam kasus lain urutan yang sedikit berbeda mungkin lebih disukai; misalnya, inventarisasi terperinci dari lingkungan dasar dapat dilakukan sebelum menjalankan Arsitektur Bisnis.
 
+Urutan fase juga dapat ditentukan oleh Prinsip Arsitektur dan prinsip bisnis suatu perusahaan. Sebagai contoh, prinsip-prinsip bisnis mungkin mendikte bahwa perusahaan bersiap untuk menyesuaikan proses bisnisnya untuk memenuhi kebutuhan solusi terpaket, sehingga dapat diimplementasikan dengan cepat untuk memungkinkan respons yang cepat terhadap perubahan pasar. Dalam kasus seperti itu, Arsitektur Bisnis (atau setidaknya penyelesaiannya) mungkin mengikuti penyelesaian Arsitektur Sistem Informasi atau Arsitektur Teknologi.
+
+Alasan lain untuk mengadaptasi ADM adalah jika kerangka kerja TOGAF akan diintegrasikan dengan kerangka kerja perusahaan lain (seperti yang dijelaskan pada Bagian I,Bagian 2.10). Misalnya, suatu perusahaan mungkin ingin menggunakan kerangka kerja TOGAF dan ADM generiknya bersama dengan Kerangka Kerja Zachman, atau kerangka kerja Arsitektur Perusahaan lain yang memiliki serangkaian hasil kerja yang spesifik untuk sektor vertikal tertentu: Pemerintah, Pertahanan, e-Bisnis, Telekomunikasi, dll. ADM telah dirancang khusus dengan potensi integrasi ini.
+
+Alasan lain yang memungkinkan untuk mengadaptasi ADM meliputi:
+* ■ ADM adalah salah satu dari banyak proses perusahaan yang membentuk model tata kelola perusahaan
+
+Ini melengkapi, dan mendukung, proses manajemen program standar lainnya, seperti untuk otorisasi, manajemen risiko, perencanaan dan penganggaran bisnis, perencanaan pengembangan, pengembangan sistem, dan pengadaan.
+
+* ■ ADM diamanatkan untuk digunakan oleh kontraktor utama atau utama dalam situasi outsourcing, dan perlu disesuaikan untuk mencapai kompromi yang sesuai antara praktik kontraktor yang ada dan kebutuhan perusahaan kontraktor
+
+* ■ Perusahaan adalah perusahaan kecil-menengah, dan ingin menggunakan metode "cut-down" yang lebih selaras dengan pengurangan tingkat sumber daya dan kompleksitas sistem yang khas dari lingkungan seperti itu.
+
+* ■ Perusahaan sangat besar dan kompleks, terdiri dari banyak "perusahaan" yang terpisah tetapi saling terkait dalam kerangka kerja bisnis kolaboratif secara keseluruhan, dan metode arsitektur perlu diadaptasi untuk mengenali hal ini.
+
+ Pendekatan yang berbeda untuk perencanaan dan integrasi dapat digunakan dalam kasus tersebut, termasuk yang berikut (mungkin dalam kombinasi):
+ 1. Perencanaan dan pengembangan dari atas ke bawah — merancang seluruh perusahaan meta yang saling berhubungan sebagai satu kesatuan (latihan yang 
+ biasanya memperluas batas kepraktisan)
+ 2. Pengembangan arsitektur "generik" atau "referensi", tipikal perusahaan dalam organisasi, tetapi tidak mewakili perusahaan tertentu, yang kemudian 
+ diharapkan dapat diadaptasi oleh masing-masing perusahaan untuk menghasilkan "contoh" arsitektur yang sesuai dengan perusahaan tertentu khawatir
+ 3. Replikasi — mengembangkan arsitektur spesifik untuk satu perusahaan, mengimplementasikannya sebagai pembuktian konsep, dan kemudian menganggapnya 
+ sebagai "arsitektur referensi" untuk digandakan di perusahaan lain
+
+* ■ Dalam vendor atau lingkungan produksi, arsitektur generik untuk keluarga produk terkait sering disebut sebagai "Arsitektur Lini Produk", dan proses analog dengan yang diuraikan di atas disebut "Rekayasa Lini Produk (berbasis Arsitektur)". ADM ditargetkan terutama pada arsitek di perusahaan pengguna TI, tetapi organisasi vendor yang produknya berbasis TI mungkin ingin mengadaptasinya sebagai metode umum untuk pengembangan Arsitektur Lini Produk.
 
 ***
 
