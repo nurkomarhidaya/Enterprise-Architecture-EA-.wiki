@@ -877,7 +877,20 @@ Misalnya, jika tujuan dari upaya arsitektur tertentu adalah untuk mendefinisikan
 Sementara keadaan terkadang menentukan membangun Deskripsi Arsitektur yang tidak mengandung keempat domain arsitektur, harus dipahami bahwa arsitektur seperti itu, menurut definisi, tidak dapat menjadi Arsitektur Perusahaan yang lengkap. Salah satu risikonya adalah kurangnya konsistensi dan karenanya kemampuan untuk berintegrasi. Integrasi harus datang kemudian — dengan biaya dan risikonya sendiri — atau risiko dan pertukaran yang terlibat dalam tidak mengembangkan arsitektur yang lengkap dan terintegrasi perlu diartikulasikan oleh arsitek, dan dikomunikasikan kepada dan dipahami oleh manajemen perusahaan.
 
 ## 4.6 Integrasi Arsitektur (Architecture Integration)
+Arsitektur yang dibuat untuk mengatasi subset masalah dalam suatu perusahaan memerlukan kerangka acuan yang konsisten sehingga dapat dianggap sebagai hasil kelompok dan juga poin. Dimensi yang digunakan untuk menentukan batas ruang lingkup arsitektur tunggal (misalnya, tingkat detail, domain arsitektur, dll.) biasanya merupakan dimensi yang sama yang harus diperhatikan saat mempertimbangkan integrasi banyak arsitektur.Gambar 4-2menggambarkan bagaimana berbagai jenis arsitektur perlu hidup berdampingan.
 
+Saat ini, keadaan seni sedemikian rupa sehingga integrasi arsitektur dapat dicapai hanya pada ujung bawah dari spektrum integrasi. Faktor kunci yang perlu dipertimbangkan adalah perincian dan tingkat detail di setiap artefak, dan kematangan standar untuk pertukaran deskripsi arsitektural.
+
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/5f22f767-60cc-4c1c-8205-1a988f97eec7)
+
+Ketika organisasi menangani tema umum (seperti Service-Oriented Architecture (SOA), dan infrastruktur informasi terintegrasi), dan model data universal dan struktur data standar muncul, integrasi menuju spektrum kelas atas akan difasilitasi. Namun, akan selalu ada kebutuhan akan tata kelola standar yang efektif untuk mengurangi kebutuhan akan koordinasi manual dan penyelesaian konflik.
+
+## 4.7 Ringkasan
+TOGAF ADM mendefinisikan urutan yang direkomendasikan untuk berbagai fase dan langkah yang terlibat dalam pengembangan arsitektur, tetapi tidak dapat merekomendasikan ruang lingkup — hal ini harus ditentukan oleh organisasi itu sendiri, mengingat bahwa urutan pengembangan yang direkomendasikan dalam proses ADM adalah iteratif, dengan kedalaman dan luasnya ruang lingkup dan kiriman meningkat dengan setiap iterasi. Setiap iterasi akan menambahkan sumber daya ke Repositori Arsitektur organisasi.
+
+Sementara kerangka kerja lengkap berguna (memang, penting) untuk diingat sebagai tujuan akhir jangka panjang, dalam praktiknya ada keputusan penting yang harus dibuat untuk ruang lingkup upaya Arsitektur Perusahaan tertentu. Karena itu, sangat penting untuk memahami dasar di mana keputusan pelingkupan dibuat, dan untuk menetapkan ekspektasi yang tepat untuk tujuan upaya tersebut.
+
+Pedoman utama adalah fokus pada apa yang menciptakan nilai bagi perusahaan, dan untuk memilih ruang lingkup horizontal dan vertikal, dan periode waktu yang sesuai. Apakah ini pertama kali atau tidak, pahamilah bahwa latihan ini akan diulangi, dan pengulangan di masa mendatang akan dibangun di atas apa yang sedang dibuat dalam upaya saat ini, menambah lebar dan kedalaman yang lebih besar.
 
 
 ***
