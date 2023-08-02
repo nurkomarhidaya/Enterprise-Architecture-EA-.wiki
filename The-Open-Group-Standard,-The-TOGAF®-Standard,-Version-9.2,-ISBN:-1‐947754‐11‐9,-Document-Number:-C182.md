@@ -697,6 +697,59 @@ Penerapan TOGAF ADM didukung oleh serangkaian sumber yang diperluas — pedoman,
 
 Pedoman dan teknik individu dijelaskan secara terpisah, sehingga dapat dirujuk dari poin-poin yang relevan dalam ADM sebagaimana diperlukan, daripada membuat teks terperinci mengacaukan deskripsi ADM itu sendiri.
 
+## 4.2 Siklus Pengembangan Arsitektur
+### 4.2.1 Poin Utama
+
+Berikut ini adalah poin-poin penting tentang ADM:
+
+* ■ADM bersifat iteratif, atas seluruh proses, antara fase, dan dalam fase (lihat Bagian III,Bab 18) Untuk setiap iterasi ADM, keputusan baru harus diambil untuk:
+1. Luas cakupan perusahaan yang akan didefinisikan
+2. Tingkat detail yang akan ditentukan
+3. Luasnya jangka waktu yang dituju, termasuk jumlah dan luasnya jangka waktu antara
+4. Aset arsitektur yang akan dimanfaatkan, termasuk:
+5. Aset yang dibuat dalam iterasi sebelumnya dari siklus ADM dalam perusahaan
+6. Aset tersedia di tempat lain dalam industri (kerangka kerja lain, model sistem, model industri vertikal, dll.)
+
+* ■Keputusan-keputusan ini harus didasarkan pada penilaian praktis ketersediaan sumber daya dan kompetensi, dan nilai yang secara realistis dapat diharapkan untuk diperoleh perusahaan dari lingkup pekerjaan arsitektur yang dipilih.
+
+* ■Sebagai metode generik, ADM dimaksudkan untuk digunakan oleh perusahaan di berbagai geografi yang berbeda dan diterapkan di sektor vertikal/jenis industri yang berbeda.
+
+Dengan demikian, mungkin, tetapi tidak harus, disesuaikan dengan kebutuhan khusus. Misalnya, ini dapat digunakan bersama dengan serangkaian hasil kerja dari kerangka kerja lain, jika hal ini dianggap lebih sesuai untuk organisasi tertentu. (Misalnya, banyak lembaga Federal AS telah mengembangkan kerangka kerja individu yang menentukan kiriman khusus untuk kebutuhan departemen khusus mereka.)
+Masalah-masalah ini dipertimbangkan secara rinci diBagian 4.3.
+
+
+### 4.2.2 Struktur Dasar
+Struktur dasar ADM ditunjukkan pada Gambar 4-1.
+Sepanjang siklus ADM, perlu sering ada validasi hasil terhadap ekspektasi awal, baik untuk keseluruhan siklus ADM, maupun untuk fase proses tertentu.
+
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/4f2f0d99-2ad6-425a-aa5f-4f928e54bde7)
+
+Fase siklus ADM selanjutnya dibagi menjadi beberapa langkah; misalnya, langkah-langkah dalam fase pengembangan arsitektur (B, C, D) adalah sebagai berikut:
+* Pilih model referensi, sudut pandang, dan alat
+* Mengembangkan Deskripsi Arsitektur Baseline
+* Kembangkan Deskripsi Arsitektur Target
+* Lakukan analisis kesenjangan
+* Tentukan kandidat komponen roadmap
+* Atasi dampak di seluruh Lansekap Arsitektur
+* Melakukan tinjauan pemangku kepentingan formal
+* Finalisasi Arsitektur
+* Buat Dokumen Definisi Arsitektur
+
+Fase Manajemen Persyaratan adalah fase berkelanjutan yang memastikan bahwa setiap perubahan persyaratan ditangani melalui proses tata kelola yang sesuai dan tercermin dalam semua fase lainnya.
+
+Suatu perusahaan dapat memilih untuk mencatat semua persyaratan baru, termasuk persyaratan yang berada dalam lingkup Pernyataan Pekerjaan Arsitektur saat ini melalui Repositori Persyaratan tunggal.
+
+_Fase-fase siklus dijelaskan secara rinci dalam bab-bab berikut dalam Bagian II_.
+
+Perhatikan bahwa keluaran dihasilkan sepanjang proses, dan bahwa keluaran pada fase awal dapat dimodifikasi pada fase selanjutnya. Pembuatan versi output dikelola melalui nomor versi. Dalam semua kasus, skema penomoran ADM diberikan sebagai contoh. Itu harus diadaptasi oleh arsitek untuk memenuhi persyaratan organisasi dan untuk bekerja dengan alat arsitektur dan repositori yang digunakan oleh organisasi.
+
+Secara khusus, konvensi penomoran keengganan digunakan dalam ADM untuk mengilustrasikan evolusi Definisi Arsitektur Baseline dan Target.Tabel 4-1menjelaskan bagaimana konvensi ini digunakan.
+
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/bd129480-a14b-4c76-8df8-1cfe036833dc)
+
+
+
+
 
 ***
 
@@ -713,7 +766,7 @@ The following documents are referenced in the TOGAF standard:
 * ■ Business Motivation Model™ (BMM™), Object Management Group (OMG); refer to www.omg.org/spec/BMM/About-BMM
 * ■ Business Transformation Enablement Program (BTEP), Canadian Government; refer to www.tbssct. gc.ca/btep-pto/index_e.asp
 * ■ Business Process Modeling Notation™ (BPMN™) Specification, Object Management Group (OMG); refer to www.bpmn.org
-* ■ Control Objectives for Information and related Technology (COBIT®), Version 4.0, IT Governance Institute, 2005
+* ■ Control Objectives for Information and Related Technology (COBIT®), Version 4.0, IT Governance Institute, 2005
 * ■ Corporate Governance, Ranami Naidoo, ISBN: 1-919-903-0086, Double Storey, 2002
 * ■ Design Patterns: Elements of Reusable Object-Oriented Software, Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides, ISBN: 0-201-63361-2, Addison-Wesley, October 1994
 * ■ Enterprise Architecture as Strategy, Jeanne Ross, Peter Weill, David C. Robertson, ISBN: 1-59139-839-8, Harvard Business School Press, 2006
