@@ -840,6 +840,45 @@ Kelayakan arsitektur tunggal perusahaan untuk setiap fungsi atau tujuan bisnis d
 
 Teknik publikasi dan berlangganan sedang dikembangkan sebagai bagian dari tata kelola TI umum dan khususnya untuk bidang Pertahanan.
 
+### 4.5.2 Kedalaman (Depth)
+Kehati-hatian harus diambil untuk menilai tingkat detail yang sesuai untuk ditangkap, berdasarkan tujuan penggunaan Arsitektur Perusahaan dan keputusan yang akan dibuat berdasarkan itu. Penting bahwa tingkat kedalaman yang konsisten dan setara diselesaikan di setiap domain arsitektur (bisnis, data, aplikasi, teknologi) yang termasuk dalam upaya arsitektur. Jika detail terkait dihilangkan, arsitektur mungkin tidak berguna. Jika detail yang tidak perlu disertakan, upaya arsitektur dapat melebihi waktu dan sumber daya yang tersedia, dan/atau arsitektur yang dihasilkan mungkin membingungkan atau berantakan. Mengembangkan arsitektur pada berbagai tingkat detail dalam suatu perusahaan dibahas lebih detail diBab 19.
+
+Penting juga untuk memprediksi penggunaan arsitektur di masa depan sehingga, dalam keterbatasan sumber daya, arsitektur dapat disusun untuk mengakomodasi penyesuaian, perluasan, atau penggunaan ulang di masa mendatang. Kedalaman dan detail Enterprise Architecture harus cukup untuk tujuannya, dan tidak lebih.
+
+Iterasi ADM akan membangun artefak dan kapabilitas yang dibuat selama iterasi sebelumnya.
+
+Perlu mendokumentasikan semua model di perusahaan, hingga ke tingkat detail yang sesuai dengan kebutuhan siklus ADM saat ini. Kuncinya adalah memahami status pekerjaan arsitektur perusahaan, dan apa yang secara realistis dapat dicapai dengan sumber daya dan kompetensi yang tersedia, lalu berfokus pada mengidentifikasi dan memberikan nilai yang dapat dicapai. Nilai pemangku kepentingan adalah fokus utama: cakupan yang terlalu luas dapat menghalangi beberapa pemangku kepentingan (tidak ada laba atas investasi).
+
+### 4.5.3 Jangka Waktu (Time Period)
+ADM dijelaskan dalam satu siklus Visi Arsitektur, dan satu set Arsitektur Target (Bisnis, Data, Aplikasi, Teknologi) yang memungkinkan implementasi visi.
+
+Dalam kasus seperti itu, pandangan yang lebih luas dapat diambil, di mana suatu perusahaan diwakili oleh beberapa contoh arsitektur yang berbeda (misalnya, strategis, segmen, kemampuan), masing-masing mewakili perusahaan pada titik waktu tertentu. Satu instance arsitektur akan mewakili status perusahaan saat ini ("sebagaimana adanya", atau garis dasar). Instance arsitektur lain, mungkin hanya didefinisikan sebagian, akan mewakili kondisi akhir target akhir ("visi"). In-between, perantara atau "Arsitektur Transisi" dapat ditentukan, masing-masing terdiri dari rangkaian Deskripsi Arsitektur Targetnya sendiri. Contoh bagaimana hal ini dapat dicapai diberikan di Bagian III,Bab 19.
+
+Dengan pendekatan ini, pekerjaan Arsitektur Target dibagi menjadi dua atau lebih tahapan terpisah:
+1. Pertama, kembangkan Deskripsi Arsitektur Target untuk keseluruhan sistem (skala besar), yang menunjukkan respons terhadap tujuan dan perhatian pemangku kepentingan untuk jangka waktu yang relatif jauh (misalnya, periode enam tahun).
+2. Kemudian kembangkan satu atau lebih deskripsi "Arsitektur Transisi", sebagai inkremen atau dataran tinggi, masing-masing sejalan dan menyatu dengan Deskripsi Arsitektur Target, dan menjelaskan spesifikasi inkremen yang bersangkutan.
+
+Dalam pendekatan seperti itu, Arsitektur Target bersifat evolusioner, dan memerlukan peninjauan dan pembaruan berkala sesuai dengan kebutuhan bisnis yang berkembang dan perkembangan teknologi, sedangkan Arsitektur Transisi (menurut desain) bersifat inkremental, dan pada prinsipnya tidak boleh berkembang selama fase implementasi kenaikan, untuk menghindari sindrom "target bergerak". Ini, tentu saja, hanya mungkin jika jadwal pelaksanaannya dikontrol dengan ketat dan relatif singkat (biasanya kurang dari dua tahun).
+
+Arsitektur Target tetap relatif umum, dan karena itu kurang rentan terhadap keusangan dibandingkan Arsitektur Transisi. Mereka hanya mewujudkan keputusan arsitektur strategis utama, yang harus disetujui oleh para pemangku kepentingan sejak awal, sedangkan keputusan arsitektur terperinci dalam Arsitektur Transisi sengaja ditunda sejauh mungkin (yaitu sebelum implementasi) untuk meningkatkan daya tanggap.tatap mukateknologi dan produk baru.
+
+Perusahaan berkembang dengan bermigrasi ke masing-masing Arsitektur Transisi ini secara bergantian. Saat setiap Arsitektur Transisi diimplementasikan, perusahaan mencapai kondisi operasional yang konsisten menuju visi akhir. Namun, visi ini sendiri diperbarui secara berkala untuk mencerminkan perubahan dalam lingkungan bisnis dan teknologi, dan efeknya mungkin tidak pernah benar-benar tercapai, seperti yang dijelaskan di awal. Seluruh proses berlanjut selama perusahaan ada dan terus berubah.
+
+Perincian Deskripsi Arsitektur ke dalam keluarga produk arsitektur terkait tentu saja membutuhkan manajemen yang efektif dari himpunan dan hubungan mereka.
+
+### 4.5.4 Arsitektur Domain (Architecture Domains)
+
+Arsitektur Perusahaan yang lengkap harus menangani keempat domain arsitektur (bisnis, data, aplikasi, teknologi), tetapi realitas kendala sumber daya dan waktu sering kali berarti tidak ada cukup waktu, dana, atau sumber daya untuk membangun sistem top-down, all-inclusive. Deskripsi Arsitektur yang mencakup keempat domain arsitektur.
+
+Deskripsi arsitektur biasanya akan dibangun dengan tujuan khusus — serangkaian penggerak bisnis tertentu yang mendorong pengembangan arsitektur — dan mengklarifikasi masalah spesifik yang ingin dieksplorasi oleh Deskripsi Arsitektur, dan pertanyaan yang diharapkan untuk help answer, merupakan bagian penting dari fase awal ADM.
+
+Misalnya, jika tujuan dari upaya arsitektur tertentu adalah untuk mendefinisikan dan memeriksa pilihan teknologi untuk mencapai kemampuan tertentu, dan proses bisnis fundamental tidak terbuka untuk modifikasi, maka Arsitektur Bisnis lengkap mungkin tidak diperlukan. Namun, karena Arsitektur Data, Aplikasi, dan Teknologi dibangun di atas Arsitektur Bisnis, Arsitektur Bisnis masih perlu dipikirkan dan dipahami.
+
+Sementara keadaan terkadang menentukan membangun Deskripsi Arsitektur yang tidak mengandung keempat domain arsitektur, harus dipahami bahwa arsitektur seperti itu, menurut definisi, tidak dapat menjadi Arsitektur Perusahaan yang lengkap. Salah satu risikonya adalah kurangnya konsistensi dan karenanya kemampuan untuk berintegrasi. Integrasi harus datang kemudian — dengan biaya dan risikonya sendiri — atau risiko dan pertukaran yang terlibat dalam tidak mengembangkan arsitektur yang lengkap dan terintegrasi perlu diartikulasikan oleh arsitek, dan dikomunikasikan kepada dan dipahami oleh manajemen perusahaan.
+
+## 4.6 Integrasi Arsitektur (Architecture Integration)
+
+
 
 ***
 
