@@ -990,7 +990,39 @@ Setelah menyelesaikan langkah ini, titik sentuh arsitektur dan kemungkinan dampa
 * Tinjau dan setujui dengan sponsor dan dewan
 * Menilai kebutuhan anggaran
 
+### 5.3.4 Mengidentifikasi dan Menetapkan Prinsip Arsitektur
+Prinsip Arsitektur (lihat Bagian III,Bab 20) didasarkan pada prinsip-prinsip bisnis dan sangat penting dalam menetapkan fondasi Tata Kelola Arsitektur. Setelah konteks organisasi dipahami, tentukan seperangkat Prinsip Arsitektur yang sesuai untuk perusahaan.
 
+### 5.3.5 Menyesuaikan Kerangka TOGAF dan, jika ada, Kerangka Arsitektur Terpilih Lainnya
+Pada langkah ini, tentukan apa yang diperlukan untuk menyesuaikan kerangka TOGAF. Pertimbangkan kebutuhan untuk:
+* Menjahit Terminologi  (Terminology Tailoring): praktisi arsitektur harus menggunakan terminologi yang umumnya dipahami di seluruh perusahaan
+
+Penjahit harus menghasilkan seperangkat terminologi yang disepakati untuk deskripsi konten arsitektur. Pertimbangan harus diberikan pada pembuatan Glosarium Perusahaan, untuk diperbarui selama proses arsitektur.
+
+* Penjahit Proses (Process Tailoring:): TOGAF ADM menyediakan proses generik untuk menjalankan arsitektur
+
+Penyesuaian proses memberikan peluang untuk menghapus tugas yang sudah dilakukan di tempat lain dalam organisasi, menambahkan tugas khusus organisasi (seperti pos pemeriksaan khusus), dan menyelaraskan proses ADM dengan kerangka kerja proses eksternal dan titik kontak. Titik sentuh utama yang harus ditangani akan mencakup:
+1. — Tautan ke proses manajemen portofolio (proyek dan layanan).
+1. — Tautan ke siklus hidup proyek
+1. — Tautan ke proses serah terima operasi
+1. — Tautan ke proses manajemen operasional (termasuk manajemen konfigurasi, manajemen perubahan, dan manajemen layanan)
+1. — Kaitan dengan proses pengadaan
+
+* Penjahit Konten(Content Tailoring): menggunakan TOGAF Architecture Content Framework dan Enterprise Continuum sebagai dasar, menyesuaikan struktur konten dan pendekatan klasifikasi memungkinkan pengadopsian kerangka kerja konten pihak ketiga dan juga memungkinkan penyesuaian kerangka kerja untuk mendukung persyaratan khusus organisasi
+
+### 5.3.6 Menyusun Strategi dan Rencana Implementasi Alat dan Teknik
+
+Ada banyak alat dan teknik yang dapat digunakan untuk mengembangkan Arsitektur Perusahaan di banyak domain. Pengembangan strategi alat direkomendasikan yang mencerminkan pemahaman dan tingkat formalitas yang dibutuhkan oleh pemangku kepentingan perusahaan. Konten arsitektur akan sangat bergantung pada skala, kecanggihan, dan budaya pemangku kepentingan dan Kemampuan Arsitektur dalam organisasi. Strategi alat yang mengakui persyaratan artikulasi pemangku kepentingan akan memungkinkan pengambilan keputusan yang lebih efektif dan cepat oleh pemangku kepentingan dan kepemilikan mereka atas artefak.
+
+Strategi tersebut harus mencakup teknik manajemen, manajemen keputusan, teknik bengkel, pemodelan bisnis, pemodelan infrastruktur terperinci, produk kantor, bahasa, dan manajemen penyimpanan serta alat arsitektur yang lebih formal. Misalnya, teknik Balanced Scorecard adalah alat pengukuran kinerja praktik terbaik yang digunakan oleh sekolah bisnis dan banyak organisasi yang dapat digunakan dengan sukses dalam proyek arsitektur.
+
+Implementasi strategi alat mungkin didasarkan pada desktop umum dan alat kantor atau mungkin didasarkan pada penyebaran yang disesuaikan dari alat manajemen dan arsitektur khusus. Manajemen perubahan dari hasil artefak adalah pertimbangan utama dan tingkat kontrol manajemen dan tata kelola artefak perlu dipertimbangkan. Akses ke keputusan perlu dikelola dengan hati-hati karena banyak artefak mungkin berisi informasi sensitif. Oleh karena itu implementasi alat, akses, dan keamanan konten perlu mencerminkan persyaratan sensitivitas.
+
+Isu standardisasi alat dibahas pada Bagian V,Bab 38.
+
+## 5.4 Keluaran
+
+## 5.5 Pendekatan
 
 ***
 
