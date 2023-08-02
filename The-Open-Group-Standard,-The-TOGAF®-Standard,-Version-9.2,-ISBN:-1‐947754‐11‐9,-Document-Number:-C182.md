@@ -779,6 +779,68 @@ Ini melengkapi, dan mendukung, proses manajemen program standar lainnya, seperti
 
 * ■ Dalam vendor atau lingkungan produksi, arsitektur generik untuk keluarga produk terkait sering disebut sebagai "Arsitektur Lini Produk", dan proses analog dengan yang diuraikan di atas disebut "Rekayasa Lini Produk (berbasis Arsitektur)". ADM ditargetkan terutama pada arsitek di perusahaan pengguna TI, tetapi organisasi vendor yang produknya berbasis TI mungkin ingin mengadaptasinya sebagai metode umum untuk pengembangan Arsitektur Lini Produk.
 
+
+## 4.4 Tata Kelola Arsitektur
+ADM, apakah diadaptasi oleh organisasi atau digunakan seperti yang didokumentasikan di sini, adalah proses kunci untuk dikelola dengan cara yang sama seperti artefak arsitektur lainnya yang diklasifikasikan melalui Enterprise Continuum dan disimpan di Architecture Repository. Dewan Arsitektur harus puas bahwa metode ini diterapkan dengan benar di semua fase iterasi pengembangan arsitektur. Kepatuhan terhadap ADM merupakan dasar tata kelola arsitektur, untuk memastikan bahwa semua pertimbangan dibuat dan semua hasil yang diperlukan dihasilkan.
+
+Pengelolaan semua artefak arsitektur, tata kelola, dan proses terkait harus didukung oleh lingkungan yang terkendali. Biasanya, ini akan didasarkan pada satu atau lebih repositori yang mendukung objek berversi, kontrol proses, dan status.
+
+Area informasi utama yang dikelola oleh repositori tata kelola harus berisi jenis informasi berikut:
+* ■ **Data referensi** (jaminan dari repositori milik organisasi/Enterprise Continuum, termasuk data eksternal; misalnya, COBIT, Arsitektur Referensi 
+    IT4IT): digunakan untuk panduan dan instruksi selama implementasi proyek
+
+    Ini termasuk rincian informasi yang diuraikan di atas. Data acuan tersebut mencakup uraian tentang prosedur tata kelola itu sendiri.
+* ■ **Status Proses** : semua informasi mengenai keadaan proses tata kelola akan dikelola
+     Contohnya termasuk permintaan kepatuhan yang luar biasa, permintaan dispensasi, dan investigasi penilaian kepatuhan.
+* ■ **Informasi Pemeriksaan** : ini akan mencatat semua tindakan proses tata kelola yang telah selesai dan akan digunakan untuk mendukung:
+1. — Keputusan kunci dan personel yang bertanggung jawab untuk setiap proyek arsitektur yang telah disetujui oleh proses tata kelola
+2. — Referensi untuk pengembangan, panduan, dan prioritas proses arsitektural dan pendukung di masa mendatang
+
+Artefak tata kelola dan proses itu sendiri merupakan bagian dari isi Repositori Arsitektur.
+
+
+## 4.5 Lingkup Arsitektur
+Ada banyak alasan untuk membatasi (atau membatasi) ruang lingkup kegiatan arsitektur yang akan dilakukan, sebagian besar terkait dengan batasan dalam:
+* ■Otoritas organisasi tim yang memproduksi arsitektur
+* ■Tujuan dan keprihatinan pemangku kepentingan untuk ditangani dalam arsitektur
+* ■Ketersediaan orang, keuangan, dan sumber daya lainnya
+
+Lingkup yang dipilih untuk aktivitas arsitektur idealnya memungkinkan pekerjaan semua arsitek dalam perusahaan diatur dan diintegrasikan secara efektif. Ini memerlukan satu set "partisi arsitektur" yang selaras yang memastikan arsitek tidak mengerjakan aktivitas duplikat atau konflik. Ini juga membutuhkan definisi penggunaan kembali dan hubungan kepatuhan antara partisi arsitektur.
+
+Pembagian perusahaan dan aktivitas terkait arsitekturnya dibahas lebih detail di Bab 36.
+
+Empat dimensi biasanya digunakan untuk mendefinisikan dan membatasi ruang lingkup arsitektur:
+1. Luasnya: apa jangkauan penuh perusahaan, dan bagian apa dari jangkauan itu yang akan ditangani oleh upaya arsitek ini?
+* — Banyak perusahaan berukuran sangat besar, secara efektif terdiri dari federasi unit-unit organisasi yang secara sah dapat dianggap sebagai perusahaan dengan hak mereka sendiri
+* — Perusahaan modern semakin melampaui batas tradisionalnya, untuk merangkul kombinasi kabur dari perusahaan bisnis tradisional yang digabungkan dengan pemasok, pelanggan, dan mitra
+2. Kedalaman: sampai tingkat detail apa upaya arsitek harus dilakukan?
+Berapa banyak arsitektur yang "cukup"? Apa demarkasi yang tepat antara upaya arsitektur dan aktivitas terkait lainnya (desain sistem, rekayasa sistem, pengembangan sistem)?
+3. Jangka waktu: periode waktu apa yang perlu diartikulasikan untuk Visi Arsitektur, dan apakah masuk akal (dalam hal kepraktisan dan sumber daya) untuk periode yang sama untuk dicakup dalam Deskripsi Arsitektur terperinci?
+Jika tidak, berapa banyak Arsitektur Transisi yang akan ditentukan, dan berapa periode waktunya?
+4. Domain ArsitekturDeskripsi Enterprise Architecture yang lengkap harus berisi keempat domain arsitektur (bisnis, data, aplikasi, teknologi), tetapi realitas kendala sumber daya dan waktu sering kali berarti tidak ada cukup waktu, dana, atau sumber daya untuk membangun top-down, all- Arsitektur inklusif Deskripsi mencakup keempat domain arsitektur, bahkan jika ruang lingkup perusahaan dipilih kurang dari keseluruhan perusahaan secara keseluruhan
+
+Biasanya, ruang lingkup arsitektur pertama kali dinyatakan dalam hal keluasan, kedalaman, dan waktu. Setelah dimensi ini dipahami, kombinasi domain arsitektur yang sesuai dapat dipilih yang sesuai dengan masalah yang sedang ditangani. Teknik untuk menggunakan ADM untuk mengembangkan sejumlah arsitektur terkait dibahas dalam Bab 19.
+
+Empat dimensi ruang lingkup arsitektur dieksplorasi secara rinci di bawah ini. Dalam setiap kasus, khususnya di lingkungan berskala besar di mana arsitektur harus dikembangkan secara federasi, ada bahaya arsitek mengoptimalkan dalam ruang lingkup aktivitas mereka sendiri, bukan di tingkat perusahaan secara keseluruhan. Seringkali sub-optimalisasi diperlukan di area tertentu, untuk mengoptimalkan di tingkat perusahaan. Tujuannya harus selalu untuk mencari kesamaan tingkat tertinggi dan fokus pada modul yang dapat diskalakan dan dapat digunakan kembali untuk memaksimalkan penggunaan kembali di tingkat perusahaan.
+
+
+### 4.5.1 Luas (Breadth)
+Salah satu keputusan kunci adalah fokus dari upaya arsitektur, dalam hal luasnya keseluruhan aktivitas perusahaan yang akan dicakup (sektor bisnis tertentu, fungsi, organisasi, wilayah geografis, dll.).
+
+Seringkali diperlukan untuk memiliki sejumlah arsitektur berbeda yang ada di seluruh perusahaan, yang berfokus pada kerangka waktu, fungsi bisnis, atau persyaratan bisnis tertentu.
+
+Untuk perusahaan besar yang kompleks, arsitektur federasi — arsitektur yang dikembangkan, dipelihara, dan dikelola secara independen yang selanjutnya diintegrasikan dalam kerangka kerja integrasi — adalah tipikal. Kerangka seperti itu menetapkan prinsip-prinsip untuk interoperabilitas, migrasi, dan kesesuaian. Hal ini memungkinkan unit bisnis tertentu memiliki arsitektur yang dikembangkan dan diatur sebagai proyek arsitektur yang berdiri sendiri. Detail dan panduan lebih lanjut tentang menentukan persyaratan interoperabilitas untuk berbagai solusi dapat ditemukan di Bagian III,Bab 25.
+
+Kelayakan arsitektur tunggal perusahaan untuk setiap fungsi atau tujuan bisnis dapat ditolak karena terlalu rumit dan berat. Dalam keadaan ini disarankan agar sejumlah Arsitektur Perusahaan yang berbeda ada di seluruh perusahaan. Arsitektur Perusahaan ini berfokus pada kerangka waktu tertentu, segmen atau fungsi bisnis, dan persyaratan organisasi tertentu. Dalam kasus seperti itu kita perlu membuat Arsitektur Perusahaan menyeluruh sebagai "federasi" dari Arsitektur Perusahaan ini. Cara yang efektif untuk mengelola dan mengeksploitasi Arsitektur Perusahaan ini adalah dengan mengadopsi model terbitkan dan berlangganan yang memungkinkan arsitektur dibawa di bawah kerangka tata kelola. Dalam model seperti itu, pengembang arsitektur dan konsumen arsitektur dalam proyek (sisi penawaran dan permintaan pekerjaan arsitektur) menandatangani kerangka tata kelola yang saling menguntungkan yang memastikan bahwa:
+
+* ■ Material arsitektur berkualitas baik, up-to-date, fit-for-purpose, dan dipublikasikan (ditelaah dan disetujui untuk dipublikasikan)
+* ■ Penggunaan material arsitektur dapat dipantau, dan kepatuhan terhadap standar, model, dan prinsip dapat diperlihatkan, melalui:
+1. — Proses Penilaian Kepatuhan yang menjelaskan langganan pengguna, dan menilai tingkat kepatuhan mereka
+2. — Proses dispensasi yang dapat memberikan dispensasi dari kepatuhan terhadap standar arsitektur dan pedoman dalam kasus tertentu (biasanya dengan keharusan bisnis yang kuat)
+
+Teknik publikasi dan berlangganan sedang dikembangkan sebagai bagian dari tata kelola TI umum dan khususnya untuk bidang Pertahanan.
+
+
 ***
 
 
