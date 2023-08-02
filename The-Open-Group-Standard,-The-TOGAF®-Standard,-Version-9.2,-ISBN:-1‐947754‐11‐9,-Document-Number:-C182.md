@@ -892,6 +892,44 @@ Sementara kerangka kerja lengkap berguna (memang, penting) untuk diingat sebagai
 
 Pedoman utama adalah fokus pada apa yang menciptakan nilai bagi perusahaan, dan untuk memilih ruang lingkup horizontal dan vertikal, dan periode waktu yang sesuai. Apakah ini pertama kali atau tidak, pahamilah bahwa latihan ini akan diulangi, dan pengulangan di masa mendatang akan dibangun di atas apa yang sedang dibuat dalam upaya saat ini, menambah lebar dan kedalaman yang lebih besar.
 
+***
+# Bab 5 Fase Pendahuluan (Preliminary Phase)
+Bab ini menjelaskan kegiatan persiapan dan inisiasi yang diperlukan untuk memenuhi arahan bisnis untuk Arsitektur Perusahaan baru, termasuk definisi kerangka kerja Arsitektur Khusus Organisasi dan definisi prinsip.
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/0c6696ec-6359-4016-882d-e1eb3e186352)
+
+## 5.1 Tujuan (Objectives)
+Tujuan dari Tahap Pendahuluan adalah untuk:
+1. Tentukan Kemampuan Arsitektur yang diinginkan oleh organisasi:
+* Tinjau konteks organisasi untuk melakukan Enterprise Architecture
+* Identifikasi dan ruang lingkup elemen organisasi perusahaan yang dipengaruhi oleh Kemampuan Arsitektur
+* Identifikasi kerangka kerja, metode, dan proses yang ditetapkan yang bersinggungan dengan Kemampuan Arsitektur
+* Menetapkan target Capability Maturity
+
+2. Menetapkan Kemampuan Arsitektur:
+* Mendefinisikan dan menetapkan Model Organisasi untuk Arsitektur Perusahaan
+* Tetapkan dan tetapkan proses dan sumber daya terperinci untuk Tata Kelola Arsitektur
+* Pilih dan terapkan alat yang mendukung Kemampuan Arsitektur
+* Tentukan Prinsip Arsitektur
+
+
+## 5.2 Masukan (Inputs)
+Bagian ini mendefinisikan input ke Tahap Pendahuluan.
+
+### 5.2.1 Bahan Referensi di Luar Perusahaan (Reference Materials External to the Enterprise)
+* Perpustakaan TOGAF
+* Kerangka kerja arsitektur lainnya, jika diperlukan
+
+### 5.2.2 Input Non-Arsitektural (Non-Architectural Inputs)
+* Dewan strategi dan rencana bisnis dewan, strategi bisnis, strategi TI, prinsip bisnis, tujuan bisnis, dan penggerak bisnis, jika sudah ada sebelumnya
+* Kerangka kerja utama yang beroperasi dalam bisnis; misalnya, manajemen proyek/portofolio
+* Tata kelola dan kerangka hukum, termasuk strategi Tata Kelola Arsitektur, jika sudah ada sebelumnya
+* Kemampuan arsitektur
+* Kemitraan dan perjanjian kontrak
+
+
+
+
+
 
 ***
 
