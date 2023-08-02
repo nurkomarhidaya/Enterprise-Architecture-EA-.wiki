@@ -926,8 +926,69 @@ Bagian ini mendefinisikan input ke Tahap Pendahuluan.
 * Kemampuan arsitektur
 * Kemitraan dan perjanjian kontrak
 
+### 5.2.3 Input Arsitektur
+Model yang sudah ada sebelumnya untuk mengoperasikan Enterprise Architecture Capability dapat digunakan sebagai dasar untuk Tahap Awal. Input akan mencakup:
 
+* Model Organisasi untuk Arsitektur Perusahaan (lihat Bagian IV,Bagian 32.2.16), termasuk: 
+1. —  Lingkup organisasi yang terkena dampak
+1. — Penilaian kematangan, kesenjangan, dan pendekatan resolusi
+1. — Peran dan tanggung jawab untuk tim arsitektur
+1. — Kebutuhan anggaran
+1. — Strategi tata kelola dan dukungan
 
+* Kerangka Arsitektur yang ada, jika ada, termasuk:
+1. — Metode arsitektur
+1. — Konten arsitektur
+1. — Alat yang dikonfigurasi dan digunakan
+1. — Prinsip Arsitektur
+1. — Repositori Arsitektur
+
+## 5.3 Langkah
+TOGAF ADM adalah metode generik, dimaksudkan untuk digunakan oleh berbagai perusahaan yang berbeda, dan dalam hubungannya dengan berbagai kerangka kerja arsitektur lainnya, jika diperlukan. Oleh karena itu, Fase Pendahuluan melibatkan melakukan pekerjaan yang diperlukan untuk memulai dan mengadaptasi ADM untuk menentukan kerangka kerja khusus organisasi. Masalah yang terkait dengan mengadaptasi ADM ke konteks organisasi tertentu dibahas secara rinci di Bagian 4.3.
+
+Tingkat detail yang dibahas dalam Fase Awal akan tergantung pada ruang lingkup dan tujuan dari upaya arsitektur secara keseluruhan.
+
+Urutan langkah-langkah dalam Fase Pendahuluan serta waktu dimulai dan diselesaikannya secara formal harus disesuaikan dengan situasi yang dihadapi sesuai dengan Tata Kelola Arsitektur yang ditetapkan.
+
+Langkah-langkah dalam Tahap Pendahuluan adalah sebagai berikut:
+* Cakupan organisasi perusahaan yang terkena dampak (lihat Bagian 5.3.1)
+* Konfirmasi tata kelola dan kerangka dukungan (lihat Bagian 5.3.2)
+* Mendefinisikan dan membentuk tim dan organisasi Enterprise Architecture (lihat Bagian 5.3.3)
+* Identifikasi dan tetapkan Prinsip Arsitektur (lihat Bagian 5.3.4)
+* Sesuaikan kerangka kerja TOGAF dan, jika ada, kerangka kerja arsitektur lain yang dipilih (lihat Bagian 5.3.5)
+* Kembangkan strategi dan rencana implementasi untuk alat dan teknik (lihatBagian 5.3.6)
+
+### 5.3.1 Cakupan Organisasi Perusahaan yang Terkena Dampak
+* Identifikasi perusahaan inti (unit) — mereka yang paling terpengaruh dan mencapai nilai tertinggi dari pekerjaan
+* Identifikasi perusahaan lunak (unit) — mereka yang akan melihat perubahan pada kemampuan mereka dan bekerja dengan unit inti tetapi sebaliknya tidak terpengaruh secara langsung
+* Identifikasi perusahaan yang diperluas (unit) — unit-unit di luar perusahaan lingkup yang akan terpengaruh dalam Arsitektur Perusahaan mereka sendiri
+* Identifikasi masyarakat yang terlibat (perusahaan) — para pemangku kepentingan yang akan terkena dampak dan yang berada dalam kelompok masyarakat
+* Identifikasi tata kelola yang terlibat, termasuk kerangka hukum dan geografi (perusahaan)
+
+### 5.3.2 Konfirmasi Tata Kelola dan Kerangka Dukungan
+Kerangka arsitektur akan membentuk batu kunci untuk rasa (terpusat atau federasi, ringan atau berat, dll.) Organisasi dan pedoman Tata Kelola Arsitektur yang perlu dikembangkan. Bagian dari keluaran utama dari fase ini adalah kerangka kerja untuk Tata Kelola Arsitektur. Kita perlu memahami bagaimana materi arsitektural (standar, pedoman, model, laporan kepatuhan, dll.) dibawa ke bawah tata kelola; yaitu, jenis karakteristik repositori tata kelola apa yang akan diperlukan, hubungan dan pencatatan status apa yang diperlukan untuk memastikan proses tata kelola mana (dispensasi, kepatuhan, pengambilan, pensiun, dll.) yang memiliki kepemilikan artefak arsitektural.
+
+Sepertinya model tata kelola dan dukungan organisasi yang ada perlu diubah untuk mendukung kerangka arsitektur yang baru diadopsi.
+
+Untuk mengelola perubahan organisasi yang diperlukan untuk mengadopsi kerangka kerja arsitektur baru, model tata kelola dan dukungan perusahaan saat ini perlu dinilai untuk memahami keseluruhan bentuk dan kontennya. Selain itu, sponsor dan pemangku kepentingan untuk arsitektur perlu dikonsultasikan tentang dampak potensial yang dapat terjadi.
+
+Setelah menyelesaikan langkah ini, titik sentuh arsitektur dan kemungkinan dampaknya harus dipahami dan disetujui oleh pemangku kepentingan terkait.
+
+### 5.3.3 Menentukan dan Menetapkan Tim dan Organisasi Arsitektur Perusahaan
+* Tentukan perusahaan yang ada dan kemampuan bisnis
+* Lakukan penilaian kematangan Enterprise Architecture/perubahan bisnis, jika diperlukan
+* Mengidentifikasi kesenjangan di area kerja yang ada
+* Alokasikan peran dan tanggung jawab utama untuk manajemen dan tata kelola Enterprise Architecture Capability
+* Tetapkan permintaan untuk perubahan pada program dan proyek bisnis yang ada:
+1. Menginformasikan Arsitektur Perusahaan yang ada dan pekerjaan arsitektur TI tentang persyaratan pemangku kepentingan
+1. Meminta penilaian dampak pada rencana dan pekerjaan mereka
+1. Mengidentifikasi bidang minat umum
+1. Mengidentifikasi perbedaan kritis dan konflik kepentingan
+1. Menghasilkan permintaan untuk perubahan pada aktivitas pemangku kepentingan
+
+* Menentukan kendala pada pekerjaan Enterprise Architecture
+* Tinjau dan setujui dengan sponsor dan dewan
+* Menilai kebutuhan anggaran
 
 
 
