@@ -118,7 +118,7 @@ Tanpa Arsitektur Perusahaan, sangat tidak mungkin semua perhatian dan persyarata
 
 ##  Apa itu framework arsitektur?
 
-Kerangka kerja arsitektur adalah struktur dasar, atau kumpulan struktur, yang dapat digunakan untuk mengembangkan berbagai arsitektur yang berbeda. Itu harus menjelaskan metode untuk merancang keadaan target perusahaan dalam hal satu set blok bangunan, dan untuk menunjukkan bagaimana blok bangunan cocok satu sama lain. Itu harus berisi seperangkat alat dan menyediakan kosakata umum. Itu juga harus mencakup daftar standar yang direkomendasikan dan produk yang sesuai yang dapat digunakan untuk mengimplementasikan blok bangunan
+Kerangka kerja arsitektur adalah struktur dasar, atau kumpulan struktur, yang dapat digunakan untuk mengembangkan berbagai arsitektur yang berbeda. Itu harus menjelaskan metode untuk merancang keadaan target perusahaan dalam hal satu set blok bangunan (set of building blocks), dan untuk menunjukkan bagaimana blok bangunan cocok satu sama lain. Itu harus berisi seperangkat alat dan menyediakan kosakata umum. Itu juga harus mencakup daftar standar yang direkomendasikan dan produk yang sesuai yang dapat digunakan untuk mengimplementasikan blok bangunan
 
 ##  Mengapa menggunakan standar TOGAF sebagai framework untuk Enterprise Architecture?
 
