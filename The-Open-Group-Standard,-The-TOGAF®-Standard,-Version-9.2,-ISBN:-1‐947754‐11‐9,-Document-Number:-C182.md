@@ -79,33 +79,33 @@ Arsitektur Perusahaan yang efektif dapat membawa manfaat penting bagi organisasi
 Manfaat khusus dari Arsitektur Perusahaan meliputi:
 
 **1. Operasional bisnis yang lebih efektif dan efisien:**
-* — Biaya operasi bisnis lebih rendah
-* — Organisasi yang lebih gesit
-* — Kemampuan bisnis yang dibagikan di seluruh organisasi
-* — Biaya manajemen perubahan yang lebih rendah
-* — Tenaga kerja yang lebih fleksibel
-* — Peningkatan produktivitas bisnis
+* Biaya operasi bisnis lebih rendah
+* Organisasi yang lebih gesit
+* Kemampuan bisnis yang dibagikan di seluruh organisasi
+* Biaya manajemen perubahan yang lebih rendah
+* Tenaga kerja yang lebih fleksibel
+* Peningkatan produktivitas bisnis
 
 **2. Operasional Transformasi Digital dan TI yang lebih efektif dan efisien:**
-* — Memperluas jangkauan efektif perusahaan melalui kemampuan digital
-* — Membawa semua komponen perusahaan ke dalam lingkungan yang harmonis
-* — Biaya pengembangan, dukungan, dan pemeliharaan perangkat lunak yang lebih rendah
-* — Peningkatan portabilitas aplikasi
-* — Peningkatan interoperabilitas dan manajemen sistem dan jaringan yang lebih mudah
-* — Peningkatan kemampuan untuk mengatasi masalah penting di seluruh perusahaan seperti keamanan
-* — Peningkatan dan pertukaran komponen sistem yang lebih mudah
+* Memperluas jangkauan efektif perusahaan melalui kemampuan digital
+* Membawa semua komponen perusahaan ke dalam lingkungan yang harmonis
+* Biaya pengembangan, dukungan, dan pemeliharaan perangkat lunak yang lebih rendah
+* Peningkatan portabilitas aplikasi
+* Peningkatan interoperabilitas dan manajemen sistem dan jaringan yang lebih mudah
+* Peningkatan kemampuan untuk mengatasi masalah penting di seluruh perusahaan seperti keamanan
+* Peningkatan dan pertukaran komponen sistem yang lebih mudah
 
 **3. Pengembalian yang lebih baik atas investasi yang ada, pengurangan risiko untuk investasi masa depan:**
-* — Mengurangi kompleksitas dalam bisnis dan TI
-* — Pengembalian investasi maksimum dalam bisnis yang ada dan infrastruktur TI
-* — Fleksibilitas untuk membuat, membeli, atau mengalihdayakan bisnis dan solusi TI
-* — Mengurangi risiko secara keseluruhan dalam investasi baru dan biaya kepemilikannya
+* Mengurangi kompleksitas dalam bisnis dan TI
+* Pengembalian investasi maksimum dalam bisnis yang ada dan infrastruktur TI
+* Fleksibilitas untuk membuat, membeli, atau mengalihdayakan bisnis dan solusi TI
+* Mengurangi risiko secara keseluruhan dalam investasi baru dan biaya kepemilikannya
 
 **4. Pengadaan yang lebih cepat, sederhana, dan lebih murah:**
-* — Keputusan pembelian lebih sederhana, karena informasi yang mengatur pengadaan sudah tersedia dalam rencana yang koheren
-* — Proses pengadaan lebih cepat — memaksimalkan kecepatan dan fleksibilitas pengadaan tanpa mengorbankan koherensi arsitektural
-* — Kemampuan untuk mendapatkan sistem terbuka multi-vendor yang heterogen
-* — Kemampuan untuk mengamankan lebih banyak kemampuan ekonomi
+* Keputusan pembelian lebih sederhana, karena informasi yang mengatur pengadaan sudah tersedia dalam rencana yang koheren
+* Proses pengadaan lebih cepat — memaksimalkan kecepatan dan fleksibilitas pengadaan tanpa mengorbankan koherensi arsitektural
+* Kemampuan untuk mendapatkan sistem terbuka multi-vendor yang heterogen
+* Kemampuan untuk mengamankan lebih banyak kemampuan ekonomi
 
 ##  Apa yang secara khusus mendorong pengembangan Arsitektur Perusahaan?
 Biasanya, persiapan untuk kebutuhan transformasi bisnis atau untuk perubahan infrastruktur radikal memulai tinjauan atau pengembangan Arsitektur Perusahaan. Seringkali orang kunci mengidentifikasi bidang perubahan yang diperlukan agar tujuan bisnis baru dapat dipenuhi. Orang-orang seperti itu biasanya disebut sebagai "pemangku kepentingan" dalam perubahan. Peran arsitek adalah untuk mengatasi masalah mereka dengan:
