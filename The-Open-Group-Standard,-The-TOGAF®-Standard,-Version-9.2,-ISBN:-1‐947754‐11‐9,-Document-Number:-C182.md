@@ -67,10 +67,12 @@ Konsep model operasi perusahaan berguna untuk menentukan sifat dan ruang lingkup
 
 ##  Mengapa Enterprise Architecture dibutuhkan?
 
-Tujuan dari Arsitektur Perusahaan adalah untuk mengoptimalkan di seluruh perusahaan warisan proses yang sering terfragmentasi (baik manual maupun otomatis) ke dalam lingkungan terintegrasi yang responsif terhadap perubahan dan mendukung penyampaian strategi bisnis.
+Tujuan dari Arsitektur Perusahaan adalah untuk mengoptimalkan seluruh proses pada perusahaan yang sering terfragmentasi (baik manual maupun otomatis) ke dalam lingkungan dan terintegrasi serta responsif terhadap perubahan dan mendukung penyampaian strategi bisnis perusahaan.
+
 CEO masa kini mengetahui bahwa pengelolaan dan eksploitasi informasi dan Transformasi Digital yang efektif adalah faktor kunci keberhasilan bisnis, dan sarana yang sangat diperlukan untuk mencapai keunggulan kompetitif. Arsitektur Perusahaan menjawab kebutuhan ini, dengan menyediakan konteks strategis untuk evolusi dan jangkauan kapabilitas digital dalam menanggapi kebutuhan lingkungan bisnis yang terus berubah.
 
-Misalnya, perkembangan pesat media sosial, Internet of Things, dan komputasi awan telah secara radikal memperluas kapasitas perusahaan untuk menciptakan peluang pasar baru. Selain itu, Arsitektur Perusahaan yang baik memungkinkan Anda mencapai keseimbangan yang tepat antara transformasi bisnis dan efisiensi operasional yang berkelanjutan. Ini memungkinkan unit bisnis individu untuk berinovasi dengan aman dalam mengejar tujuan bisnis yang berkembang dan keunggulan kompetitif. Pada saat yang sama, Arsitektur Perusahaan memungkinkan kebutuhan organisasi dipenuhi dengan strategi terintegrasi yang memungkinkan sinergi terdekat di seluruh perusahaan dan seterusnya.
+Misalnya, perkembangan pesat media sosial, Internet of Things, dan Cloud Computing telah secara radikal memperluas kapasitas perusahaan untuk menciptakan peluang pasar baru. Selain itu, Arsitektur Perusahaan yang baik memungkinkan Anda mencapai keseimbangan yang tepat antara transformasi bisnis dan efisiensi operasional yang berkelanjutan. Ini memungkinkan unit bisnis individu untuk berinovasi dengan aman dalam mengejar tujuan bisnis yang berkembang dan keunggulan kompetitif.
+Pada saat yang sama, Arsitektur Perusahaan memungkinkan kebutuhan organisasi dipenuhi dengan strategi terintegrasi yang memungkinkan sinergi terdekat di seluruh komponen perusahaan.
 
 ##  Apa manfaat dari Arsitektur Perusahaan?
 Arsitektur Perusahaan yang efektif dapat membawa manfaat penting bagi organisasi. Manfaat khusus dari Arsitektur Perusahaan meliputi:
