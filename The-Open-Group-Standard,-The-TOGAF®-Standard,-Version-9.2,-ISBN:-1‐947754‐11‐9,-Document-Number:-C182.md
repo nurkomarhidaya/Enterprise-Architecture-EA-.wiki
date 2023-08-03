@@ -108,11 +108,11 @@ Manfaat khusus dari Arsitektur Perusahaan meliputi:
 * Kemampuan untuk mengamankan lebih banyak kemampuan ekonomi
 
 ##  Apa yang secara khusus mendorong pengembangan Arsitektur Perusahaan?
-Biasanya, persiapan untuk kebutuhan transformasi bisnis atau untuk perubahan infrastruktur radikal memulai tinjauan atau pengembangan Arsitektur Perusahaan. Seringkali orang kunci mengidentifikasi bidang perubahan yang diperlukan agar tujuan bisnis baru dapat dipenuhi. Orang-orang seperti itu biasanya disebut sebagai "pemangku kepentingan" dalam perubahan. Peran arsitek adalah untuk mengatasi masalah mereka dengan:
+Persiapan untuk pemenuhan kebutuhan transformasi bisnis , tinjauan perubahan infrastruktur dan pengembangan Arsitektur Perusahaan. Seringkali orang kunci  mengidentifikasi bidang-bidang perubahan yang diperlukan agar tujuan bisnis baru dapat dipenuhi. Orang-orang seperti itu biasanya disebut sebagai "pemangku kepentingan" dalam perubahan. Peran arsitek adalah untuk mengatasi masalah mereka dengan:
 
-* ■Mengidentifikasi dan menyempurnakan persyaratan yang dimiliki pemangku kepentingan
-* ■Mengembangkan pandangan arsitektur yang menunjukkan bagaimana perhatian dan persyaratan akan ditangani
-* ■Menampilkan trade-off yang akan dilakukan dalam merekonsiliasi masalah yang berpotensi menimbulkan konflik dari berbagai pemangku kepentingan
+* Mengidentifikasi dan menyempurnakan persyaratan yang dimiliki pemangku kepentingan
+* Mengembangkan pandangan arsitektur yang menunjukkan bagaimana perhatian dan persyaratan akan ditangani
+* Menampilkan trade-off yang akan dilakukan dalam merekonsiliasi masalah yang berpotensi menimbulkan konflik dari berbagai pemangku kepentingan
 
 Tanpa Arsitektur Perusahaan, sangat tidak mungkin semua perhatian dan persyaratan akan dipertimbangkan dan dipenuhi.
 
