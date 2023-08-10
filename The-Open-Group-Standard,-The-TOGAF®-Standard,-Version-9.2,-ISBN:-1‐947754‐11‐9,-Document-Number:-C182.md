@@ -1025,7 +1025,128 @@ Isu standardisasi alat dibahas pada Bagian V,Bab 38.
 
 ## 5.4 Keluaran
 
+Output dari Tahap Pendahuluan dapat mencakup, tetapi tidak terbatas pada:
+1. Model Organisasi untuk Arsitektur Perusahaan (lihat Bagian IV,Bagian 32.2.16), termasuk: 
+* Lingkup organisasi yang terkena dampak
+* Penilaian kematangan, kesenjangan, dan pendekatan resolusi
+* Peran dan tanggung jawab untuk tim arsitektur
+* Kendala pada pekerjaan arsitektur
+* Kebutuhan anggaran
+* Strategi tata kelola dan dukungan
+2. Kerangka Kerja Arsitektur yang Disesuaikan (lihat Bagian IV,Bagian 32.2.21), termasuk:
+* Metode arsitektur yang disesuaikan
+* Konten arsitektur yang disesuaikan (kiriman dan artefak)
+* Prinsip Arsitektur (lihat Bagian IV,Bagian 32.2.4)
+* Alat yang dikonfigurasi dan digunakan
+3. Repositori Arsitektur Awal (lihat Bagian IV,Bagian 32.2.5), diisi dengan konten framework
+4. Penyajian kembali, atau referensi ke, prinsip bisnis, tujuan bisnis, dan penggerak bisnis (lihat Bagian IV,Bagian 32.2.9)
+5. Permintaan Pekerjaan Arsitektur (opsional) (lihat Bagian IV,Bagian 32.2.17)
+6. Kerangka Tata Kelola Arsitektur (lihat (Bagian VI,Bagian 44.2)
+
+Output dapat mencakup beberapa atau semua hal berikut:
+1. Katalog:
+* Katalog prinsip
+
+
+
 ## 5.5 Pendekatan
+Fase Pendahuluan ini adalah tentang mendefinisikan "di mana, apa, mengapa, siapa, dan bagaimana kami melakukan arsitektur" di perusahaan yang bersangkutan. Aspek utamanya adalah sebagai berikut:
+
+* Mendefinisikan perusahaan
+* Mengidentifikasi pendorong dan elemen kunci dalam konteks organisasi
+* Mendefinisikan persyaratan untuk pekerjaan arsitektur
+* Mendefinisikan Prinsip Arsitektur yang akan menginformasikan setiap pekerjaan arsitektur
+* Menentukan framework yang akan digunakan
+* Mendefinisikan hubungan antara kerangka kerja manajemen
+* Mengevaluasi kematangan Enterprise Architecture
+
+Enterprise Architecture memberikan pandangan strategis dari atas ke bawah dari suatu organisasi untuk memungkinkan para eksekutif, perencana, arsitek, dan insinyur untuk mengkoordinasikan, mengintegrasikan, dan melakukan aktivitas mereka secara koheren. Kerangka Arsitektur Perusahaan menyediakan konteks strategis di mana tim ini dapat beroperasi.
+
+Oleh karena itu, mengembangkan Arsitektur Perusahaan bukanlah kegiatan tersendiri dan Arsitek Perusahaan perlu mengenali interoperabilitas antara kerangka kerja mereka dan bagian bisnis lainnya.
+
+Tujuan dan aspirasi bisnis yang strategis, sementara, dan taktis perlu dipenuhi. Demikian pula, Arsitektur Perusahaan perlu mencerminkan persyaratan ini dan memungkinkan pengoperasian disiplin arsitektur pada berbagai tingkatan dalam organisasi.
+
+Bergantung pada skala perusahaan dan tingkat komitmen anggaran untuk disiplin Arsitektur Perusahaan, sejumlah pendekatan dapat diadopsi untuk membagi atau mempartisi tim arsitektur, proses, dan penyampaian. Pendekatan untuk partisi arsitektur dibahas di Bagian V,Bab 36. Fase Pendahuluan harus digunakan untuk menentukan pendekatan yang diinginkan untuk mempartisi dan untuk menetapkan landasan bagi pendekatan yang dipilih untuk dipraktikkan
+
+Fase Pendahuluan dapat ditinjau kembali, dari fase Visi Arsitektur (lihat Bagian III,Bab 18), untuk memastikan bahwa Kemampuan Arsitektur organisasi cocok untuk mengatasi masalah arsitektur tertentu.
+
+### 5.5.1 Perusahaan
+Salah satu tantangan utama Enterprise Architecture adalah lingkup perusahaan.
+
+Cakupan perusahaan, dan apakah itu federasi, akan menentukan pemangku kepentingan yang akan memperoleh manfaat paling banyak dari Kemampuan Arsitektur Perusahaan. Sangat penting bahwa sponsor ditunjuk pada tahap ini untuk memastikan bahwa kegiatan yang dihasilkan memiliki sumber daya untuk dilanjutkan dan dukungan yang jelas dari manajemen bisnis. Perusahaan dapat mencakup banyak organisasi dan tugas sponsor adalah untuk memastikan bahwa semua pemangku kepentingan disertakan dalam mendefinisikan, membangun, dan menggunakan Kemampuan Arsitektur.
+
+### 5.5.2 Konteks Organisasi
+Untuk membuat keputusan yang efektif dan terinformasi tentang kerangka arsitektur yang akan digunakan dalam perusahaan tertentu, perlu untuk memahami konteks seputar kerangka arsitektur. Area khusus yang perlu dipertimbangkan meliputi:
+
+1. Model komersial untuk Arsitektur Perusahaan dan rencana anggaran untuk kegiatan Arsitektur Perusahaan; di mana tidak ada rencana seperti itu, Tahap Pendahuluan harus digunakan untuk mengembangkan rencana anggaran
+2.  Para pemangku kepentingan untuk arsitektur di perusahaan; masalah dan perhatian utama mereka
+3. Niat dan budaya organisasi, sebagaimana ditangkap dalam arahan bisnis dewan, keharusan bisnis, strategi bisnis, prinsip bisnis, tujuan bisnis, dan penggerak bisnis
+4. Proses terkini yang mendukung pelaksanaan perubahan dan operasi perusahaan, termasuk struktur proses dan juga tingkat ketelitian dan formalitas yang diterapkan dalam organisasi
+
+Area untuk fokus harus mencakup:
+ * — Metode saat ini untuk deskripsi arsitektur
+ * — Kerangka kerja dan metode manajemen proyek saat ini
+ * — Kerangka kerja dan metode manajemen sistem saat ini
+ * — Proses dan metode manajemen portofolio proyek saat ini
+ * — Proses dan metode manajemen portofolio aplikasi saat ini
+ * — Proses dan metode manajemen portofolio teknologi saat ini
+ * — Proses dan metode manajemen portofolio informasi terkini
+ * — Kerangka kerja dan metode desain dan pengembangan sistem saat ini
+
+5. Lanskap Arsitektur Baseline, termasuk keadaan perusahaan dan juga bagaimana lanskap saat ini direpresentasikan dalam bentuk dokumentasi
+6. Keterampilan dan kemampuan perusahaan dan organisasi tertentu yang akan mengadopsi kerangka kerja
+
+Tinjauan konteks organisasi harus memberikan persyaratan berharga tentang cara menyesuaikan kerangka arsitektur dalam hal:
+*  Tingkat formalitas dan ketelitian yang akan diterapkan
+*  Tingkat kecanggihan dan biaya yang dibutuhkan
+*  Titik sentuh dengan organisasi, proses, peran, dan tanggung jawab lain
+*  Fokus cakupan konten
+
+### 5.5.3 Persyaratan Pekerjaan Arsitektur
+
+Keharusan bisnis di balik pekerjaan Arsitektur Perusahaan mendorong persyaratan dan metrik kinerja untuk pekerjaan arsitektur. Mereka harus cukup jelas sehingga fase ini dapat mencakup hasil bisnis dan persyaratan sumber daya, dan menentukan garis besar persyaratan informasi bisnis perusahaan dan strategi terkait dari pekerjaan Arsitektur Perusahaan yang harus dilakukan. Misalnya, ini mungkin termasuk:
+
+* Persyaratan bisnis
+* Aspirasi budaya
+* Maksud organisasi
+* Niat strategis
+* Prakiraan persyaratan keuangan
+
+Elemen penting dari kebutuhan ini harus diartikulasikan sehingga sponsor dapat mengidentifikasi semua pembuat keputusan utama dan pemangku kepentingan yang terlibat dalam mendefinisikan dan menetapkan Kemampuan Arsitektur.
+
+### 5.5.4 Prinsip
+
+Fase Pendahuluan mendefinisikan Prinsip Arsitektur yang akan menjadi bagian dari kendala pada setiap pekerjaan arsitektur yang dilakukan di perusahaan. Isu-isu yang terlibat dalam hal ini dijelaskan dalam Bagian III,Bab 20.
+
+Definisi Prinsip Arsitektur adalah dasar untuk pengembangan Arsitektur Perusahaan. Pekerjaan arsitektur diinformasikan oleh prinsip bisnis serta Prinsip Arsitektur. Prinsip Arsitektur itu sendiri biasanya juga sebagian didasarkan pada prinsip bisnis. Mendefinisikan prinsip bisnis biasanya terletak di luar lingkup fungsi arsitektur. Namun, tergantung pada bagaimana prinsip-prinsip tersebut didefinisikan dan disebarluaskan di dalam perusahaan, kumpulan Prinsip Arsitektur mungkin juga menyatakan kembali, atau merujuk silang ke kumpulan prinsip bisnis, tujuan bisnis, dan penggerak bisnis strategis yang didefinisikan di tempat lain dalam perusahaan. Dalam proyek arsitektur, arsitek biasanya perlu memastikan bahwa definisi prinsip bisnis, tujuan, dan pendorong strategis ini terkini, dan untuk mengklarifikasi area ambiguitas.
+
+Masalah Tata Kelola Arsitektur terkait erat dengan Prinsip Arsitektur. Badan yang bertanggung jawab atas tata kelola biasanya juga bertanggung jawab untuk menyetujui Prinsip Arsitektur, dan untuk menyelesaikan masalah arsitektur. Isu-isu yang terlibat dalam tata kelola dijelaskan di Bagian VI,Bab 44.
+
+### 5.5.5 Kerangka Manajemen
+
+Metode Pengembangan Arsitektur TOGAF (ADM) adalah metode generik, dimaksudkan untuk digunakan oleh perusahaan di berbagai jenis industri dan geografi. Ini juga dirancang untuk digunakan dengan berbagai kerangka kerja Arsitektur Perusahaan lainnya, jika diperlukan (walaupun dapat digunakan dengan baik dengan sendirinya, tanpa adaptasi).
+
+Kerangka TOGAF harus hidup berdampingan dengan dan meningkatkan kemampuan operasional kerangka kerja manajemen lain yang ada dalam organisasi mana pun baik secara formal maupun informal. Selain kerangka kerja ini, sebagian besar organisasi memiliki metode pengembangan solusi, yang sebagian besar memiliki komponen TI. Signifikansi sistem adalah bahwa mereka menyatukan berbagai domain (juga dikenal sebagai Orang, Proses, dan Material/Teknologi) untuk menghasilkan kemampuan bisnis.
+
+Kerangka utama yang disarankan untuk dikoordinasikan dengan kerangka TOGAF adalah:
+* Manajemen Kemampuan Bisnis Yang menentukan kapabilitas bisnis apa yang diperlukan untuk memberikan nilai bisnis termasuk definisi laba atas investasi dan ukuran kontrol/kinerja yang diperlukan
+* Metode Manajemen Proyek/Portofolio Yang menentukan bagaimana perusahaan mengelola inisiatif perubahannya
+* Metode Manajemen Operasi Yang menggambarkan bagaimana perusahaan menjalankan operasinya sehari-hari, termasuk TI
+* Metode Pengembangan Solusi Yang memformalkan cara penyampaian sistem bisnis sesuai dengan struktur yang dikembangkan dalam arsitektur TI
+
+Seperti yang diilustrasikan di Gambar 5-2, kerangka kerja ini tidak terpisah dan ada tumpang tindih yang signifikan antara mereka dan Manajemen Kemampuan Bisnis. Yang terakhir ini mencakup penyampaian nilai bisnis yang diukur dengan kinerja.
+
+Signifikansi keseluruhan adalah bahwa Arsitek Perusahaan yang menerapkan kerangka TOGAF tidak dapat secara sempit berfokus pada implementasi TI, tetapi harus menyadari dampak arsitektur terhadap keseluruhan perusahaan.
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/1ef2d06c-b656-4e5a-878e-66334bb34346)
+(_Management Frameworks to Co-ordinate with the TOGAF Framework_)
+
+Oleh karena itu, Fase Awal melibatkan melakukan pekerjaan yang diperlukan untuk mengadaptasi ADM untuk menentukan kerangka kerja khusus organisasi, menggunakan hasil TOGAF atau hasil kerja dari kerangka lain. Isu-isu yang terlibat dalam hal ini dibahas dalam Bagian 4.3.
+
+### 5.5.6 Terkait Kerangka Manajemen
+
+
+
+
 
 ***
 
