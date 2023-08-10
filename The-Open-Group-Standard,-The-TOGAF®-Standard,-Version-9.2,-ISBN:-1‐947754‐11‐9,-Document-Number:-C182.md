@@ -1137,12 +1137,46 @@ Kerangka utama yang disarankan untuk dikoordinasikan dengan kerangka TOGAF adala
 Seperti yang diilustrasikan di Gambar 5-2, kerangka kerja ini tidak terpisah dan ada tumpang tindih yang signifikan antara mereka dan Manajemen Kemampuan Bisnis. Yang terakhir ini mencakup penyampaian nilai bisnis yang diukur dengan kinerja.
 
 Signifikansi keseluruhan adalah bahwa Arsitek Perusahaan yang menerapkan kerangka TOGAF tidak dapat secara sempit berfokus pada implementasi TI, tetapi harus menyadari dampak arsitektur terhadap keseluruhan perusahaan.
+
 ![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/1ef2d06c-b656-4e5a-878e-66334bb34346)
+
 (_Management Frameworks to Co-ordinate with the TOGAF Framework_)
 
 Oleh karena itu, Fase Awal melibatkan melakukan pekerjaan yang diperlukan untuk mengadaptasi ADM untuk menentukan kerangka kerja khusus organisasi, menggunakan hasil TOGAF atau hasil kerja dari kerangka lain. Isu-isu yang terlibat dalam hal ini dibahas dalam Bagian 4.3.
 
 ### 5.5.6 Terkait Kerangka Manajemen
+
+Gambar 5-3mengilustrasikan rangkaian ketergantungan yang lebih rinci antara berbagai kerangka kerja dan aktivitas perencanaan bisnis yang menggabungkan rencana dan arah strategis perusahaan. Arsitektur Perusahaan dapat digunakan untuk menyediakan struktur untuk semua inisiatif perusahaan, Kerangka Manajemen Portofolio dapat digunakan untuk memberikan komponen arsitektur, dan Kerangka Kerja Manajemen Operasi mendukung penggabungan komponen baru ini dalam infrastruktur perusahaan.
+
+Perencana bisnis hadir sepanjang proses dan tidak mampu mendukung dan menegakkan arsitektur dengan mempertahankan persetujuan untuk sumber daya pada berbagai tahap perencanaan dan pengembangan.
+
+Metodologi pengembangan solusi digunakan dalam Kerangka Kerja Manajemen Portofolio untuk merencanakan, membuat, dan mengirimkan komponen arsitektur yang ditentukan dalam piagam proyek dan portofolio. Kiriman ini termasuk, tetapi tidak secara eksklusif, TI; misalnya, gedung baru, keahlian baru, peralatan produksi, perekrutan, pemasaran, dan sebagainya. Enterprise Architecture berpotensi menyediakan konteks untuk semua aktivitas perusahaan.
+
+Kerangka manajemen diperlukan untuk saling melengkapi dan bekerja dalam harmoni yang erat untuk kebaikan perusahaan.
+
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/cf9cd5e5-4f66-4910-899a-99c5d52dd357)
+
+Perencanaan bisnis di tingkat strategi memberikan arahan awal untuk Arsitektur Perusahaan. Pembaruan pada tingkat perencanaan tahunan memberikan tingkat panduan berkelanjutan yang lebih baik. Perencanaan berbasis kemampuan adalah salah satu dari banyak teknik populer untuk perencanaan bisnis.
+
+Arsitektur Enterprise menyusun perencanaan bisnis ke dalam kerangka kerja terintegrasi yang menganggap perusahaan sebagai sistem atau sistem dari sistem. Pendekatan terpadu ini akan memvalidasi rencana bisnis dan dapat memberikan umpan balik yang berharga bagi para perencana perusahaan. Di beberapa organisasi, Arsitek Perusahaan telah dipindahkan atau bekerja sangat dekat dengan kelompok pengarah strategis. Pendekatan TOGAF memberikan kerangka kerja untuk Arsitektur Perusahaan.
+
+Manajemen proyek/portofolio adalah kerangka pengiriman yang menerima arahan terstruktur dan terperinci yang memungkinkan mereka untuk merencanakan dan membangun apa yang diperlukan, mengetahui bahwa setiap pengiriman yang ditugaskan akan berada dalam konteks (yaitu, potongan teka-teki yang mereka berikan akan sesuai dengan teka-teki perusahaan yaitu Enterprise Architecture). Seringkali kerangka kerja ini didasarkan pada metodologi manajemen proyek Project Management Institute atau UK Office of Government Commerce (PRINCE2). Arsitektur proyek dan desain out-of-context yang terperinci seringkali didasarkan pada metodologi desain sistem.
+
+Manajemen operasi menerima kiriman dan kemudian mengintegrasikan dan mempertahankannya dalam infrastruktur perusahaan. Seringkali layanan manajemen layanan TI didasarkan pada ISO/IEC 20000: 2011 atau BS15000 (ITIL).
+
+### 5.5.7 Perencanaan Enterprise Architecture / Business Change Maturity Evaluation
+
+Model Kematangan Kemampuan (dirinci dalam Bagian VI,Bab 45) adalah cara yang berguna untuk menilai kemampuan suatu perusahaan untuk menggunakan kemampuan yang berbeda.
+
+Model Kematangan Kemampuan biasanya mengidentifikasi faktor-faktor terpilih yang diperlukan untuk melatih kemampuan. Kemampuan organisasi untuk mengeksekusi faktor-faktor tertentu memberikan ukuran kematangan dan dapat digunakan untuk merekomendasikan serangkaian langkah berurutan untuk meningkatkan kemampuan. Ini adalah penilaian yang memberi para eksekutif wawasan untuk meningkatkan kemampuan secara pragmatis.
+
+Model kematangan Arsitektur Perusahaan yang baik mencakup karakteristik yang diperlukan untuk mengembangkan dan menggunakan Arsitektur Perusahaan. Organisasi dapat menentukan faktor mereka sendiri dan memperoleh model maturitas yang sesuai, tetapi disarankan untuk menggunakan model yang ada dan menyesuaikannya sesuai kebutuhan.
+
+Ada beberapa model bagus, termasuk NASCIO, dan Model Kematangan Kemampuan Arsitektur Departemen Perdagangan AS.
+
+Penggunaan Model Kematangan Kemampuan dirinci dalam Bagian VI,Bab 45.
+
+Contoh lain termasuk Model Kematangan Arsitektur Perusahaan Federal AS. Meskipun model-model tersebut berasal dari pemerintah, namun model-model tersebut juga berlaku untuk industr
 
 
 
