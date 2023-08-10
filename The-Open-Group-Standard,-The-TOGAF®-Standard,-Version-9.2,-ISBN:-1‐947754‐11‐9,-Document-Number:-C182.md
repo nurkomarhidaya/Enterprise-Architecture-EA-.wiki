@@ -138,43 +138,51 @@ Organisasi yang merancang dan mengimplementasikan Arsitektur Perusahaan mengguna
 
 # BAB 2. Konsep
 ##  2.1 Apa itu Standar TOGAF?
+_What is the TOGAF Standard?_
 
 Standar TOGAF adalah kerangka kerja arsitektur. menyediakan metode dan alat untuk membantu dalam penerimaan, produksi, penggunaan, dan pemeliharaan Arsitektur Perusahaan, dan didasarkan pada model proses berulang yang didukung oleh praktik terbaik dan kumpulan aset arsitektur yang ada yang dapat digunakan kembali.
 
 ## 2.2 Apa itu Arsitektur dalam Konteks Standar TOGAF? 
-###  ISO/IEC/IEEE 42010: 2011 mendefinisikan "arsitektur" sebagai:
+_What is Architecture in the Context of the TOGAF Standard?_
+
+**ISO/IEC/IEEE 42010:2011** mendefinisikan "arsitektur" sebagai:
 "Konsep dasar atau sifat dari suatu sistem di lingkungannya diwujudkan dalam unsur-unsurnya, hubungan, dan prinsip-prinsip desain dan evolusi."
 
-Standar TOGAF mencakup tetapi tidak secara ketat mematuhi terminologi ISO/IEC/IEEE 42010: 2011. Selain definisi "arsitektur" ISO/IEC/IEEE 42010: 2011, standar TOGAF mendefinisikan arti kedua tergantung pada konteksnya:
+Standar TOGAF mencakup tetapi tidak secara ketat mematuhi terminologi **ISO/IEC/IEEE 42010:2011**. Selain definisi "arsitektur" ISO/IEC/IEEE 42010: 2011, standar TOGAF mendefinisikan arti kedua tergantung pada konteksnya:
 
 "Struktur komponen, keterkaitannya, dan prinsip serta pedoman yang mengatur desain dan evolusinya dari waktu ke waktu."
 
-Standar TOGAF menganggap perusahaan sebagai suatu sistem dan berupaya mencapai keseimbangan antara mempromosikan konsep dan terminologi yang diambil dari standar yang relevan, dan terminologi yang diterima secara umum yang akrab bagi mayoritas pembaca TOGAF. Untuk lebih lanjut tentang terminologi, lihat bagian 3 dan Bagian IV,Bab 31.
+Standar TOGAF menganggap perusahaan sebagai suatu sistem dan berupaya mencapai keseimbangan antara mempromosikan konsep dan terminologi yang diambil dari standar yang relevan, dan terminologi yang diterima secara umum yang akrab bagi mayoritas pembaca TOGAF. 
+
+Untuk lebih lanjut tentang terminologi, lihat bagian 3 dan Bagian IV,Bab 31.
 
 ##  2.3 Jenis Arsitektur Apa yang Dihadapi Standar TOGAF?
+_What Kind of Architecture Does the TOGAF Standard Deal With?_
+
 Ada empat domain arsitektur yang secara umum diterima sebagai himpunan bagian dari keseluruhan Arsitektur Perusahaan, yang kesemuanya dirancang untuk didukung oleh standar TOGAF:
 
-* ■ **Arsitektur Bisnis** mendefinisikan strategi bisnis, tata kelola, organisasi, dan proses bisnis utama
-* ■ **Arsitektur Data** menggambarkan struktur aset data logis dan fisik organisasi dan sumber daya manajemen data
-* ■ **Arsitektur Aplikasi** menyediakan cetak biru untuk aplikasi individual yang akan digunakan, interaksinya, dan hubungannya dengan proses bisnis organisasi
-* ■ **Arsitektur Teknologi** menjelaskan kemampuan perangkat lunak dan perangkat keras logis yang diperlukan untuk mendukung penerapan layanan bisnis, data, dan aplikasi; ini termasuk infrastruktur TI, middleware, jaringan, komunikasi, pemrosesan, standar, dll.
+* **Arsitektur Bisnis** mendefinisikan strategi bisnis, tata kelola, organisasi, dan proses bisnis utama
+* **Arsitektur Data** menggambarkan struktur aset data logis dan fisik organisasi dan sumber daya manajemen data
+* **Arsitektur Aplikasi** menyediakan cetak biru (_blueprint_) untuk aplikasi individual yang akan digunakan, interaksinya, dan hubungannya dengan proses bisnis organisasi
+* **Arsitektur Teknologi** menjelaskan kemampuan perangkat lunak dan perangkat keras logis yang diperlukan untuk mendukung penerapan layanan bisnis, data, dan aplikasi; termasuk infrastruktur TI, middleware, jaringan, komunikasi, pemrosesan, standar, dll.
  
-##  2.4 Metode Pengembangan Arsitektur
-Metode Pengembangan Arsitektur TOGAF (ADM) menyediakan proses yang teruji dan dapat diulang untuk mengembangkan arsitektur. ADM termasuk membangun kerangka kerja arsitektur, mengembangkan konten arsitektur, transisi, dan mengatur realisasi arsitektur.
+##  2.4 Metode Pengembangan Arsitektur (_Architecture Development Method_)
+
+Metode Pengembangan Arsitektur  TOGAF (ADM) menyediakan proses yang teruji dan dapat diulang untuk mengembangkan arsitektur. ADM termasuk membangun kerangka kerja arsitektur, mengembangkan konten arsitektur, transisi, dan mengatur realisasi arsitektur.
 
 Semua aktivitas ini dilakukan dalam siklus iteratif dari definisi dan realisasi arsitektur berkelanjutan yang memungkinkan organisasi mengubah perusahaan mereka dengan cara yang terkendali sebagai respons terhadap tujuan dan peluang bisnis
 
 ###  Tahapan dalam ADM adalah sebagai berikut:
-* ■ **Fase Pendahuluan** (_Preliminary Phase_) menjelaskan kegiatan persiapan dan inisiasi yang diperlukan untuk membuat Kemampuan Arsitektur termasuk penyesuaian kerangka kerja TOGAF dan definisi Prinsip Arsitektur
-* ■ **Fase A: Visi Arsitektur** (_Architecture Vision_) menggambarkan fase awal dari siklus pengembangan arsitektur Ini mencakup informasi tentang menentukan ruang lingkup inisiatif pengembangan arsitektur, mengidentifikasi pemangku kepentingan, membuat Visi Arsitektur, dan mendapatkan persetujuan untuk melanjutkan pengembangan arsitektur.
-* ■ **Fase B: Arsitektur Bisnis** (_Business Architecture_) menjelaskan tentang pengembangan Arsitektur Bisnis untuk mendukung Architecture Vision yang telah disepakati
-* ■ **Fase C: Arsitektur Sistem Informasi** (_Information Systems Architectures_) menjelaskan tentang pengembangan Arsitektur Sistem Informasi untuk mendukung Architecture Vision yang telah disepakati
-* ■ **Fase D: Arsitektur Teknologi** (_Technology Architecture_) menjelaskan perkembangan Arsitektur Teknologi untuk mendukung Architecture Vision yang telah disepakati
-* ■ **Fase E: Peluang & Solusi** ( _Opportunities & Solutions_ ) melakukan perencanaan implementasi awal dan identifikasi kendaraan pengiriman untuk arsitektur yang ditentukan pada fase sebelumnya
-* ■ **Fase F: Perencanaan Migrasi** ( _Migration Planning_ ) membahas cara berpindah dari Baseline ke Arsitektur Target dengan menyelesaikan Rencana Implementasi dan Migrasi yang terperinci
-* ■ **Fase G: Tata Kelola Implementasi** (_Implementation Governance_) memberikan pengawasan arsitektur implementasi
-* ■ **Fase H: Manajemen Perubahan Arsitektur** (_Architecture Change Management_) menetapkan prosedur untuk mengelola perubahan ke arsitektur baru
-* ■ **Manajemen Persyaratan** (_Requirements Management_) memeriksa proses mengelola persyaratan arsitektur di seluruh ADM
+1. **Fase Pendahuluan** (_Preliminary Phase_) menjelaskan kegiatan persiapan dan inisiasi yang diperlukan untuk membuat Kemampuan Arsitektur termasuk penyesuaian kerangka kerja TOGAF dan definisi Prinsip Arsitektur
+2. **Fase A: Visi Arsitektur** (_Architecture Vision_) menggambarkan fase awal dari siklus pengembangan arsitektur Ini mencakup informasi tentang menentukan ruang lingkup inisiatif pengembangan arsitektur, mengidentifikasi pemangku kepentingan, membuat Visi Arsitektur, dan mendapatkan persetujuan untuk melanjutkan pengembangan arsitektur.
+3. **Fase B: Arsitektur Bisnis** (_Business Architecture_) menjelaskan tentang pengembangan Arsitektur Bisnis untuk mendukung Architecture Vision yang telah disepakati
+4. **Fase C: Arsitektur Sistem Informasi** (_Information Systems Architectures_) menjelaskan tentang pengembangan Arsitektur Sistem Informasi untuk mendukung Architecture Vision yang telah disepakati
+5. **Fase D: Arsitektur Teknologi** (_Technology Architecture_) menjelaskan perkembangan Arsitektur Teknologi untuk mendukung Architecture Vision yang telah disepakati
+6. **Fase E: Peluang & Solusi** ( _Opportunities & Solutions_ ) melakukan perencanaan implementasi awal dan identifikasi kendaraan pengiriman untuk arsitektur yang ditentukan pada fase sebelumnya
+7. **Fase F: Perencanaan Migrasi** ( _Migration Planning_ ) membahas cara berpindah dari Baseline ke Arsitektur Target dengan menyelesaikan Rencana Implementasi dan Migrasi yang terperinci
+8. **Fase G: Tata Kelola Implementasi** (_Implementation Governance_) memberikan pengawasan arsitektur implementasi
+9. **Fase H: Manajemen Perubahan Arsitektur** (_Architecture Change Management_) menetapkan prosedur untuk mengelola perubahan ke arsitektur baru
+10. **Manajemen Persyaratan** (_Requirements Management_) memeriksa proses mengelola persyaratan arsitektur di seluruh ADM
 
 ## 2.5 Kiriman, Artefak, dan Blok Bangunan
 Arsitek yang melaksanakan ADM akan menghasilkan sejumlah keluaran sebagai hasil dari upaya mereka, seperti alur proses, persyaratan arsitektur, rencana proyek, penilaian kepatuhan proyek, dll. Kerangka Konten Arsitektur TOGAF (lihat Bagian IV,Bab 29) menyediakan model struktural untuk konten arsitektural yang memungkinkan produk kerja utama didefinisikan, disusun, dan disajikan secara konsisten.
