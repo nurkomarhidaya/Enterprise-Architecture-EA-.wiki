@@ -1253,14 +1253,71 @@ Identifikasi pemangku kepentingan utama dan perhatian/tujuan mereka, dan tentuka
 
 Produk utama yang dihasilkan dari langkah ini adalah peta pemangku kepentingan untuk keterlibatan, yang menunjukkan pemangku kepentingan mana yang terlibat dalam keterlibatan, tingkat keterlibatan mereka, dan perhatian utama mereka (lihat Bagian III,Bagian 21.3DanBagian 21.4). Peta pemangku kepentingan digunakan untuk mendukung berbagai keluaran fase Architecture Vision, dan untuk mengidentifikasi:
 
+* Perhatian dan sudut pandang yang relevan dengan proyek ini; ini ditangkap dalam Architecture Vision (lihat Bagian IV,Bagian 32.2.8)
+* Pemangku kepentingan yang terlibat dalam proyek dan sebagai hasilnya membentuk titik awal Rencana Komunikasi (lihat Bagian IV,Bagian 32.2.12)
+* Peran dan tanggung jawab utama dalam proyek, yang harus dimasukkan dalam Pernyataan Karya Arsitektur (lihat Bagian VI,Bagian 32.2.20)
+
+Tugas kunci lainnya adalah mempertimbangkan pandangan dan sudut pandang arsitektur mana yang perlu dikembangkan untuk memenuhi berbagai persyaratan pemangku kepentingan. Seperti dijelaskan dalam Bagian III,Bab 21, pemahaman pada tahap ini pemangku kepentingan mana dan pandangan mana yang perlu dikembangkan adalah penting dalam menetapkan ruang lingkup keterlibatan.
+
+Selama fase Architecture Vision, persyaratan baru yang dihasilkan untuk pekerjaan arsitektur masa depan dalam ruang lingkup persyaratan yang dipilih perlu didokumentasikan dalam Spesifikasi Persyaratan Arsitektur, dan persyaratan baru yang berada di luar ruang lingkup persyaratan yang dipilih harus dimasukkan ke Repositori Persyaratan untuk manajemen melalui proses Manajemen Persyaratan.
 
 
 ### 6.3.3 Mengkonfirmasi dan Menguraikan Sasaran Bisnis, Pendorong Bisnis, dan Kendala
+Mengidentifikasi tujuan bisnis dan penggerak strategis organisasi.
+
+Jika ini telah didefinisikan di tempat lain dalam perusahaan, pastikan bahwa definisi yang ada saat ini, dan klarifikasi area ambiguitas apa pun. Jika tidak, kembalilah ke pencetus Pernyataan Karya Arsitektur dan bekerjalah bersama mereka untuk menentukan hal-hal penting ini dan dapatkan pengesahan mereka oleh manajemen perusahaan.
+
+Tetapkan kendala yang harus ditangani, termasuk kendala di seluruh perusahaan dan kendala khusus proyek (waktu, jadwal, sumber daya, dll.). Kendala seluruh perusahaan dapat diinformasikan oleh bisnis dan Prinsip Arsitektur yang dikembangkan pada Fase Awal atau diklarifikasi sebagai bagian dari Fase A.
+
+
 ### 6.3.4 Mengevaluasi Kemampuan
+Penting untuk memahami kumpulan kemampuan dalam perusahaan. Satu bagian mengacu pada kemampuan perusahaan untuk mengembangkan dan mengkonsumsi arsitektur. Bagian kedua mengacu pada tingkat kemampuan dasar dan target perusahaan. Kesenjangan yang teridentifikasi dalam Kemampuan Arsitektur memerlukan iterasi antara Visi Arsitektur dan Fase Awal untuk memastikan bahwa Kemampuan Arsitektur cocok untuk mengatasi ruang lingkup proyek arsitektur (lihat Bagian III,Bab 18).
+
+Langkah kunci setelah evaluasi model bisnis, atau artefak yang memperjelas prioritas strategi bisnis, adalah mengidentifikasi kemampuan bisnis yang diperlukan yang harus dimiliki perusahaan untuk bertindak berdasarkan prioritas strategis.
+
+Penilaian rinci kesenjangan kemampuan bisnis termasuk dalam Fase B sebagai aspek inti dari Arsitektur Bisnis, di mana arsitek dapat membantu perusahaan memahami kesenjangan di seluruh bisnis, dari berbagai jenis, yang perlu ditangani dalam fase arsitektur selanjutnya.
+
+Namun, dalam fase Architecture Vision, arsitek harus mempertimbangkan kemampuan perusahaan untuk mengembangkan Arsitektur Perusahaan itu sendiri, sebagaimana diperlukan dalam inisiatif khusus atau proyek yang sedang berjalan. Kesenjangan dalam kemampuan untuk maju melalui ADM, apakah berasal dari kekurangan keterampilan, informasi yang diperlukan, kelemahan proses, atau sistem dan alat, merupakan pertimbangan serius dalam visi apakah upaya arsitektur harus dilanjutkan. Arsitek dapat menemukan panduan diBagian 6.5untuk mengumpulkan kerangka kerja kemampuan bisnis yang ada untuk perusahaan dalam penilaian awal ini.
+
+Kesenjangan, atau batasan, yang diidentifikasi dalam kemampuan perusahaan untuk mengeksekusi perubahan akan menginformasikan arsitek tentang deskripsi Arsitektur Target dan Rencana Implementasi dan Migrasi (lihat Bagian IV,Bagian 32.2.14) yang dibuat di Fase E dan Fase F. Langkah ini berupaya memahami kemampuan dan keinginan perusahaan pada tingkat abstraksi yang sesuai (lihatBab 19). Pertimbangan kesenjangan antara baseline dan kemampuan target perusahaan sangat penting. Menampilkan kapabilitas dasar dan target dalam konteks perusahaan secara keseluruhan dapat didukung dengan membuat diagram Rantai Nilai yang menunjukkan keterkaitan kapabilitas terkait. Hasil asesmen didokumentasikan dalam Asesmen Kemampuan (lihat (lihat Bagian IV,Bagian 32.2.10).
+
+
 ### 6.3.5 Menilai Kesiapan untuk Transformasi Bisnis
+Penilaian Kesiapan Transformasi Bisnis dapat digunakan untuk mengevaluasi dan mengukur kesiapan organisasi untuk menjalani perubahan. Penilaian ini didasarkan pada penentuan dan analisis/penilaian terhadap serangkaian faktor kesiapan, sebagaimana diuraikan dalamBab 26.
+
+Hasil penilaian kesiapan harus ditambahkan ke Penilaian Kemampuan (lihat Bagian IV,Bagian 32.2.10). Hasil ini kemudian digunakan untuk membentuk ruang lingkup arsitektur, untuk mengidentifikasi aktivitas yang diperlukan dalam proyek arsitektur, dan untuk mengidentifikasi area risiko yang harus ditangani.
+
 ### 6.3.6 Menentukan Ruang Lingkup
+Tetapkan apa yang ada di dalam dan apa yang berada di luar lingkup upaya Arsitektur Baseline dan Arsitektur Target, memahami bahwa baseline dan target tidak perlu dijelaskan pada tingkat detail yang sama. Dalam banyak kasus, baseline dijelaskan pada tingkat abstraksi yang lebih tinggi, sehingga tersedia lebih banyak waktu untuk menentukan target dengan detail yang memadai. Isu-isu yang terlibat dalam hal ini dibahas dalamBagian 4.5. Secara khusus, tentukan:
+
+1. Luasnya cakupan perusahaan
+1. Tingkat detail yang diperlukan
+1. Karakteristik partisi arsitektur (lihat Bagian V,Bab 36untuk lebih jelasnya)
+1. Domain arsitektur spesifik yang akan dicakup (bisnis, data, aplikasi, teknologi)
+1. Jangka waktu jangka waktu yang dituju, ditambah jumlah dan luas jangka waktu antara
+1. Aset arsitektur yang akan dimanfaatkan, atau dipertimbangkan untuk digunakan, dari Enterprise Continuum organisasi:
+* Aset yang dibuat dalam iterasi sebelumnya dari siklus ADM dalam perusahaan
+* Aset tersedia di tempat lain dalam industri (kerangka kerja lain, model sistem, model industri vertikal, dll.)
+
+
+
 ### 6.3.7 Menegaskan dan Menguraikan Prinsip Arsitektur, termasuk Prinsip Bisnis
+Tinjau prinsip-prinsip di mana arsitektur akan dikembangkan. Prinsip Arsitektur biasanya didasarkan pada prinsip-prinsip yang dikembangkan sebagai bagian dari Fase Pendahuluan. Mereka dijelaskan, dan contoh yang diberikan, di Bagian III,Bab 20. Pastikan bahwa definisi yang ada saat ini, dan klarifikasi area ambiguitas apa pun. Jika tidak, kembalilah ke badan yang bertanggung jawab atas Tata Kelola Arsitektur dan bekerjalah bersama mereka untuk menentukan hal-hal penting ini untuk pertama kalinya dan dapatkan pengesahannya oleh manajemen perusahaan.
+
 ### 6.3.8 Mengembangkan Visi Arsitektur
+Pemahaman tentang artefak yang diperlukan akan memungkinkan para pemangku kepentingan untuk mulai memperluas pengambilan keputusan mereka yang akan memandu fase selanjutnya. Keputusan ini perlu tercermin dalam peta pemangku kepentingan.
+
+Pengembangan kebijakan dan keputusan strategis perlu ditangkap dalam fase ini agar pekerjaan selanjutnya dapat diukur; misalnya, keputusan dan metrik rasionalisasi, perolehan pendapatan, dan target yang memenuhi strategi bisnis. Ada juga area lain yang perlu ditangani; misalnya, Transformasi Digital dan strategi TI di mana keputusan tentang Visi Arsitektur akan memberikan kepemimpinan dan arahan bagi organisasi di fase selanjutnya.
+
+Untuk Architecture Vision, direkomendasikan bahwa pertama-tama arsitektur keseluruhan diputuskan setelah menunjukkan bagaimana semua penyampaian domain arsitektur yang berbeda akan cocok bersama (berdasarkan tindakan yang dipilih).
+
+Berdasarkan perhatian pemangku kepentingan, persyaratan kemampuan bisnis, ruang lingkup, kendala, dan prinsip, buat tampilan tingkat tinggi dari Arsitektur Baseline dan Target. Visi Arsitektur biasanya mencakup luasnya ruang lingkup yang diidentifikasi untuk proyek, pada tingkat tinggi. Teknik informal sering digunakan. Praktik umum adalah menggambar diagram konsep solusi sederhana yang mengilustrasikan secara ringkas komponen utama solusi dan bagaimana solusi tersebut akan menghasilkan manfaat bagi perusahaan.
+
+Skenario bisnis adalah teknik yang tepat dan berguna untuk menemukan dan mendokumentasikan persyaratan bisnis, dan untuk mengartikulasikan Visi Arsitektur yang merespons persyaratan tersebut. Skenario bisnis juga dapat digunakan pada tingkat pekerjaan arsitektur yang lebih rinci (misalnya, dalam Fase B) dan dijelaskan dalam TOGAF.®Panduan Seri: Skenario Bisnis.
+
+Langkah ini menghasilkan definisi awal dan tingkat yang sangat tinggi dari lingkungan dasar dan target, dari perspektif bisnis, sistem informasi, dan teknologi, seperti yang dijelaskan dalamBagian 6.4.
+
+
 ### 6.3.9 Menentukan Proposisi Nilai Arsitektur Target dan KPI
 ### 6.3.10 Identifikasi Risiko Transformasi Bisnis dan Aktivitas Mitigasi
 ### 6.3.11 Menyusun Pernyataan Karya Arsitektur; Persetujuan Aman
