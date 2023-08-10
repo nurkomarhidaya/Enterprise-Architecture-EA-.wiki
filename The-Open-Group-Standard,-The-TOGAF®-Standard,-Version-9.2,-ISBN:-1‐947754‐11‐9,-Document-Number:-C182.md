@@ -19,12 +19,13 @@ Struktur dokumen ini mencerminkan struktur dan isi Kemampuan Arsitektur dalam su
 Gambar 1-1 Struktur Standar TOGAF
 
 ## Ada enam bagian dari dokumen ini:
-* **BAGIAN I** (Pengantar (_Introduction_)) Bagian ini memberikan pengantar tingkat tinggi untuk konsep kunci Arsitektur Perusahaan dan khususnya pendekatan TOGAF. Ini berisi definisi istilah yang digunakan di seluruh standar ini.
-* **BAGIAN II** (Metode Pengembangan Arsitektur (_Architecture Development Method_))) Bagian ini merupakan inti dari framework TOGAF. Ini menjelaskan Metode Pengembangan Arsitektur TOGAF (ADM) — pendekatan langkah demi langkah untuk mengembangkan Arsitektur Perusahaan.
-* **BAGIAN III** (Panduan & Teknik ADM (_ADM Guidelines & Techniques_))) Bagian ini berisi kumpulan pedoman dan teknik yang tersedia untuk digunakan dalam menerapkan pendekatan TOGAF dan TOGAF ADM. Panduan dan teknik tambahan tersedia di Perpustakaan TOGAF.
-* **BAGIAN IV** (Kerangka Konten Arsitektur(_Architecture Content Framework_))) Bagian ini menjelaskan kerangka konten TOGAF, termasuk metamodel terstruktur untuk artefak arsitektural, penggunaan Architecture Building Blocks (ABBs) yang dapat digunakan kembali, dan ikhtisar tentang penyampaian arsitektur tipikal.
-* **BAGIAN V** (Enterprise Continuum & Tools _(Enterprise Continuum & Tools_))) Bagian ini membahas taksonomi yang tepat dan alat untuk mengkategorikan dan menyimpan output dari aktivitas arsitektur dalam suatu perusahaan.
-* **BAGIAN VI** (Kerangka Kemampuan Arsitektur (_Architecture Capability Framework_)) Bagian ini membahas organisasi, proses, keterampilan, peran, dan tanggung jawab yang diperlukan untuk membangun dan mengoperasikan fungsi arsitektur dalam suatu perusahaan.
+
+1. **BAGIAN I** (Pengantar (_Introduction_)) Bagian ini memberikan pengantar tingkat tinggi untuk konsep kunci Arsitektur Perusahaan dan khususnya pendekatan TOGAF. Ini berisi definisi istilah yang digunakan di seluruh standar ini.
+2. **BAGIAN II** (Metode Pengembangan Arsitektur (_Architecture Development Method_))) Bagian ini merupakan inti dari framework TOGAF. Ini menjelaskan Metode Pengembangan Arsitektur TOGAF (ADM) — pendekatan langkah demi langkah untuk mengembangkan Arsitektur Perusahaan.
+3. **BAGIAN III** (Panduan & Teknik ADM (_ADM Guidelines & Techniques_))) Bagian ini berisi kumpulan pedoman dan teknik yang tersedia untuk digunakan dalam menerapkan pendekatan TOGAF dan TOGAF ADM. Panduan dan teknik tambahan tersedia di Perpustakaan TOGAF.
+4. **BAGIAN IV** (Kerangka Konten Arsitektur(_Architecture Content Framework_))) Bagian ini menjelaskan kerangka konten TOGAF, termasuk metamodel terstruktur untuk artefak arsitektural, penggunaan Architecture Building Blocks (ABBs) yang dapat digunakan kembali, dan ikhtisar tentang penyampaian arsitektur tipikal.
+5. **BAGIAN V** (Enterprise Continuum & Tools _(Enterprise Continuum & Tools_))) Bagian ini membahas taksonomi yang tepat dan alat untuk mengkategorikan dan menyimpan output dari aktivitas arsitektur dalam suatu perusahaan.
+6. **BAGIAN VI** (Kerangka Kemampuan Arsitektur (_Architecture Capability Framework_)) Bagian ini membahas organisasi, proses, keterampilan, peran, dan tanggung jawab yang diperlukan untuk membangun dan mengoperasikan fungsi arsitektur dalam suatu perusahaan.
 ***
 
 # 1.2 Struktur Perpustakaan TOGAF
@@ -73,6 +74,9 @@ CEO masa kini mengetahui bahwa pengelolaan dan eksploitasi informasi dan Transfo
 
 Misalnya, perkembangan pesat media sosial, Internet of Things, dan Cloud Computing telah secara radikal memperluas kapasitas perusahaan untuk menciptakan peluang pasar baru. Selain itu, Arsitektur Perusahaan yang baik memungkinkan Anda mencapai keseimbangan yang tepat antara transformasi bisnis dan efisiensi operasional yang berkelanjutan. Ini memungkinkan unit bisnis individu untuk berinovasi dengan aman dalam mengejar tujuan bisnis yang berkembang dan keunggulan kompetitif.
 Pada saat yang sama, Arsitektur Perusahaan memungkinkan kebutuhan organisasi dipenuhi dengan strategi terintegrasi yang memungkinkan sinergi terdekat di seluruh komponen perusahaan.
+
+
+**>>>>>> 4 Manfaat dari Enterprise Arsitektur ?**
 
 ##  Apa manfaat dari Arsitektur Perusahaan?
 Arsitektur Perusahaan yang efektif dapat membawa manfaat penting bagi organisasi. 
