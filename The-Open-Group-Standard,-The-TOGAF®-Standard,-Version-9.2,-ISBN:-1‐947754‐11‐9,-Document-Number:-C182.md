@@ -66,15 +66,14 @@ Tujuan dari Enterprise Architecture adalah untuk mengoptimalkan seluruh proses p
 
 CEO masa kini mengetahui bahwa pengelolaan dan eksploitasi informasi dan Transformasi Digital yang efektif adalah faktor kunci keberhasilan bisnis, dan sarana yang sangat diperlukan untuk mencapai keunggulan kompetitif. Arsitektur Perusahaan menjawab kebutuhan ini, dengan menyediakan konteks strategis untuk evolusi dan jangkauan kapabilitas digital dalam menanggapi kebutuhan lingkungan bisnis yang terus berubah.
 
-Misalnya, perkembangan pesat media sosial, Internet of Things, dan Cloud Computing telah secara radikal memperluas kapasitas perusahaan untuk menciptakan peluang pasar baru. Selain itu, Arsitektur Perusahaan yang baik memungkinkan Anda mencapai keseimbangan yang tepat antara transformasi bisnis dan efisiensi operasional yang berkelanjutan. Ini memungkinkan unit bisnis individu untuk berinovasi dengan aman dalam mengejar tujuan bisnis yang berkembang dan keunggulan kompetitif.
-Pada saat yang sama, Arsitektur Perusahaan memungkinkan kebutuhan organisasi dipenuhi dengan strategi terintegrasi yang memungkinkan sinergi terdekat di seluruh komponen perusahaan.
+Misalnya, perkembangan pesat media sosial, Internet of Things, dan Cloud Computing telah secara radikal memperluas kapasitas perusahaan untuk menciptakan peluang pasar baru. Selain itu, Enterprise Architecture yang baik memungkinkan untuk mencapai keseimbangan yang tepat antara transformasi bisnis dan efisiensi operasional yang berkelanjutan. sehingga memungkinkan unit bisnis individu dapat berinovasi dengan aman dalam mengejar tujuan bisnis yang berkembang dan keunggulan yang kompetitif.
+Pada saat yang sama, Enterprise Architecture memungkinkan kebutuhan organisasi dipenuhi dengan strategi terintegrasi yang memungkinkan sinergi terdekat di seluruh komponen perusahaan.
 
 
 **>>>>>> 4 Manfaat dari Enterprise Arsitektur ?**
 
 ##  Apa manfaat dari Arsitektur Perusahaan?
-Arsitektur Perusahaan yang efektif dapat membawa manfaat penting bagi organisasi. 
-Manfaat khusus dari Arsitektur Perusahaan meliputi:
+Arsitektur Perusahaan yang efektif dapat membawa manfaat penting bagi organisasi. Manfaat khusus dari Enterprise Architecture meliputi:
 
 **1. Operasional bisnis yang lebih efektif dan efisien:**
 * Biaya operasi bisnis lebih rendah
@@ -105,7 +104,8 @@ Manfaat khusus dari Arsitektur Perusahaan meliputi:
 * Kemampuan untuk mendapatkan sistem terbuka multi-vendor yang heterogen
 * Kemampuan untuk mengamankan lebih banyak kemampuan ekonomi
 
-##  Apa yang secara khusus mendorong pengembangan Arsitektur Perusahaan?
+##  Apa yang secara khusus mendorong pengembangan Enterprise Architecture ?
+
 Persiapan untuk pemenuhan kebutuhan transformasi bisnis , tinjauan perubahan infrastruktur dan pengembangan Arsitektur Perusahaan. Seringkali orang kunci  mengidentifikasi bidang-bidang perubahan yang diperlukan agar tujuan bisnis baru dapat dipenuhi. Orang-orang seperti itu biasanya disebut sebagai "pemangku kepentingan" dalam perubahan. Peran arsitek adalah untuk mengatasi masalah mereka dengan:
 
 * Mengidentifikasi dan menyempurnakan persyaratan yang dimiliki pemangku kepentingan
@@ -115,14 +115,13 @@ Persiapan untuk pemenuhan kebutuhan transformasi bisnis , tinjauan perubahan inf
 Tanpa Arsitektur Perusahaan, sangat tidak mungkin semua perhatian dan persyaratan akan dipertimbangkan dan dipenuhi.
 
 ##  Apa itu framework arsitektur?
-
 Kerangka kerja arsitektur adalah struktur dasar, atau kumpulan struktur, yang dapat digunakan untuk mengembangkan berbagai arsitektur yang berbeda. Itu harus menjelaskan metode untuk merancang keadaan target perusahaan dalam hal satu set blok bangunan (set of building blocks), dan untuk menunjukkan bagaimana blok bangunan cocok satu sama lain. Itu harus berisi seperangkat alat dan menyediakan kosakata umum. Itu juga harus mencakup daftar standar yang direkomendasikan dan produk yang sesuai yang dapat digunakan untuk mengimplementasikan blok bangunan
 
 ##  Mengapa menggunakan standar TOGAF sebagai framework untuk Enterprise Architecture?
 
-Standar TOGAF telah dikembangkan melalui upaya kolaboratif seluruh komunitas. Menggunakan hasil standar TOGAF dalam Arsitektur Perusahaan yang konsisten, mencerminkan kebutuhan pemangku kepentingan, menggunakan praktik terbaik, dan memberikan pertimbangan baik untuk persyaratan saat ini maupun kebutuhan bisnis yang dirasakan di masa mendatang.
+Standar TOGAF telah dikembangkan melalui upaya kolaboratif seluruh komunitas. Menggunakan hasil standar TOGAF dalam Enterprise Architecture yang konsisten, mencerminkan kebutuhan pemangku kepentingan, menggunakan praktik terbaik, dan memberikan pertimbangan baik untuk persyaratan saat ini maupun kebutuhan bisnis yang dirasakan di masa mendatang.
 
-Mengembangkan dan mempertahankan Arsitektur Perusahaan adalah proses yang kompleks secara teknis yang melibatkan banyak pemangku kepentingan dan proses pengambilan keputusan dalam organisasi. Standar TOGAF memainkan peran penting dalam menstandarkan dan mengurangi risiko proses pengembangan arsitektur. Standar TOGAF memberikan kerangka praktik terbaik untuk menambah nilai, dan memungkinkan organisasi membangun solusi yang dapat diterapkan dan ekonomis yang menangani masalah dan kebutuhan bisnis mereka.
+Mengembangkan dan mempertahankan Enterprise Architecture adalah proses yang kompleks secara teknis yang melibatkan banyak pemangku kepentingan dan proses pengambilan keputusan dalam organisasi. Standar TOGAF memainkan peran penting dalam menstandarkan dan mengurangi risiko proses pengembangan arsitektur. Standar TOGAF memberikan kerangka praktik terbaik untuk menambah nilai, dan memungkinkan organisasi membangun solusi yang dapat diterapkan dan ekonomis yang menangani masalah dan kebutuhan bisnis mereka.
 
 ##  Siapa yang akan mendapat manfaat dari penggunaan standar TOGAF?
 
@@ -130,7 +129,6 @@ Setiap organisasi yang melakukan, atau berencana untuk melakukan, pengembangan d
 Organisasi yang mencari Arus Informasi Tanpa Batas™dapat menggunakan standar TOGAF untuk mendefinisikan dan mengimplementasikan struktur dan proses untuk memungkinkan akses ke informasi terintegrasi di dalam dan di antara perusahaan.
 Organisasi yang merancang dan mengimplementasikan Arsitektur Perusahaan menggunakan standar TOGAF dijamin akan memiliki desain dan spesifikasi pengadaan yang dapat memfasilitasi penerapan sistem terbuka, sehingga memungkinkan manfaat sistem terbuka dengan risiko yang lebih rendah.
 ***
-
 
 # BAB 2. Konsep
 ##  2.1 Apa itu Standar TOGAF?
