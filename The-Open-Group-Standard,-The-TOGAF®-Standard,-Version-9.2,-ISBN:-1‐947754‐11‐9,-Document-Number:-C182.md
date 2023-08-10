@@ -72,7 +72,7 @@ Pada saat yang sama, Enterprise Architecture memungkinkan kebutuhan organisasi d
 
 **>>>>>> 4 Manfaat dari Enterprise Arsitektur ?**
 
-##  Apa manfaat dari Arsitektur Perusahaan?
+##  Apa manfaat dari Arsitektur Perusahaan? (What are the benefits of an Enterprise Architecture?)
 Arsitektur Perusahaan yang efektif dapat membawa manfaat penting bagi organisasi. Manfaat khusus dari Enterprise Architecture meliputi:
 
 **1. Operasional bisnis yang lebih efektif dan efisien:**
@@ -105,6 +105,7 @@ Arsitektur Perusahaan yang efektif dapat membawa manfaat penting bagi organisasi
 * Kemampuan untuk mengamankan lebih banyak kemampuan ekonomi
 
 ##  Apa yang secara khusus mendorong pengembangan Enterprise Architecture ?
+_What specifically would prompt the development of an Enterprise Architecture_?
 
 Persiapan untuk pemenuhan kebutuhan transformasi bisnis , tinjauan perubahan infrastruktur dan pengembangan Arsitektur Perusahaan. Seringkali orang kunci  mengidentifikasi bidang-bidang perubahan yang diperlukan agar tujuan bisnis baru dapat dipenuhi. Orang-orang seperti itu biasanya disebut sebagai "pemangku kepentingan" dalam perubahan. Peran arsitek adalah untuk mengatasi masalah mereka dengan:
 
@@ -115,18 +116,23 @@ Persiapan untuk pemenuhan kebutuhan transformasi bisnis , tinjauan perubahan inf
 Tanpa Arsitektur Perusahaan, sangat tidak mungkin semua perhatian dan persyaratan akan dipertimbangkan dan dipenuhi.
 
 ##  Apa itu framework arsitektur?
+_What is an architecture framework?_
+
 Kerangka kerja arsitektur adalah struktur dasar, atau kumpulan struktur, yang dapat digunakan untuk mengembangkan berbagai arsitektur yang berbeda. Itu harus menjelaskan metode untuk merancang keadaan target perusahaan dalam hal satu set blok bangunan (set of building blocks), dan untuk menunjukkan bagaimana blok bangunan cocok satu sama lain. Itu harus berisi seperangkat alat dan menyediakan kosakata umum. Itu juga harus mencakup daftar standar yang direkomendasikan dan produk yang sesuai yang dapat digunakan untuk mengimplementasikan blok bangunan
 
 ##  Mengapa menggunakan standar TOGAF sebagai framework untuk Enterprise Architecture?
+_Why use the TOGAF standard as a framework for Enterprise Architecture?_
 
 Standar TOGAF telah dikembangkan melalui upaya kolaboratif seluruh komunitas. Menggunakan hasil standar TOGAF dalam Enterprise Architecture yang konsisten, mencerminkan kebutuhan pemangku kepentingan, menggunakan praktik terbaik, dan memberikan pertimbangan baik untuk persyaratan saat ini maupun kebutuhan bisnis yang dirasakan di masa mendatang.
 
 Mengembangkan dan mempertahankan Enterprise Architecture adalah proses yang kompleks secara teknis yang melibatkan banyak pemangku kepentingan dan proses pengambilan keputusan dalam organisasi. Standar TOGAF memainkan peran penting dalam menstandarkan dan mengurangi risiko proses pengembangan arsitektur. Standar TOGAF memberikan kerangka praktik terbaik untuk menambah nilai, dan memungkinkan organisasi membangun solusi yang dapat diterapkan dan ekonomis yang menangani masalah dan kebutuhan bisnis mereka.
 
 ##  Siapa yang akan mendapat manfaat dari penggunaan standar TOGAF?
+_Who would benefit from using the TOGAF standard?_
 
 Setiap organisasi yang melakukan, atau berencana untuk melakukan, pengembangan dan penerapan Arsitektur Perusahaan untuk mendukung transformasi bisnis akan mendapat manfaat dari penggunaan standar TOGAF.
-Organisasi yang mencari Arus Informasi Tanpa Batas™dapat menggunakan standar TOGAF untuk mendefinisikan dan mengimplementasikan struktur dan proses untuk memungkinkan akses ke informasi terintegrasi di dalam dan di antara perusahaan.
+
+Organisasi yang mencari Arus Informasi Tanpa Batas™ dapat menggunakan standar TOGAF untuk mendefinisikan dan mengimplementasikan struktur dan proses untuk memungkinkan akses ke informasi terintegrasi di dalam dan di antara perusahaan.
 Organisasi yang merancang dan mengimplementasikan Arsitektur Perusahaan menggunakan standar TOGAF dijamin akan memiliki desain dan spesifikasi pengadaan yang dapat memfasilitasi penerapan sistem terbuka, sehingga memungkinkan manfaat sistem terbuka dengan risiko yang lebih rendah.
 ***
 
