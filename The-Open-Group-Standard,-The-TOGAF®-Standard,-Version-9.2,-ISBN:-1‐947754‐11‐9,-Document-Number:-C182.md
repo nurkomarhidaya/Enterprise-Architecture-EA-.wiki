@@ -1317,12 +1317,96 @@ Skenario bisnis adalah teknik yang tepat dan berguna untuk menemukan dan mendoku
 
 Langkah ini menghasilkan definisi awal dan tingkat yang sangat tinggi dari lingkungan dasar dan target, dari perspektif bisnis, sistem informasi, dan teknologi, seperti yang dijelaskan dalamBagian 6.4.
 
+Versi awal arsitektur ini harus disimpan dalam Architecture Repository, diatur menurut standar dan pedoman yang ditetapkan dalam kerangka arsitektur.
 
 ### 6.3.9 Menentukan Proposisi Nilai Arsitektur Target dan KPI
+* Kembangkan kasus bisnis untuk arsitektur dan perubahan yang diperlukan
+* Menghasilkan proposisi nilai untuk masing-masing kelompok pemangku kepentingan
+* Menilai dan menentukan persyaratan pengadaan
+* Tinjau dan setujui proposisi nilai dengan sponsor dan pemangku kepentingan terkait
+* Tentukan metrik dan ukuran kinerja yang akan dibangun ke dalam Arsitektur Perusahaan untuk memenuhi kebutuhan bisnis
+* Menilai risiko bisnis (lihat Bagian III,Bab 27)
+
+Keluaran dari kegiatan ini harus dimasukkan ke dalam Pernyataan Karya Arsitektur agar kinerja dapat dilacak dengan tepat.
+
 ### 6.3.10 Identifikasi Risiko Transformasi Bisnis dan Aktivitas Mitigasi
+Identifikasi risiko yang terkait dengan Visi Arsitektur dan nilai tingkat risiko awal (misalnya bencana, kritis, marjinal, atau dapat diabaikan) dan potensi frekuensi yang terkait dengannya. Tetapkan strategi mitigasi untuk setiap risiko. Kerangka manajemen risiko dijelaskan dalam Bagian III,Bab 27
+
+Ada dua tingkat risiko yang harus diperhatikan, yaitu:
+* Tingkat Risiko Awal: kategorisasi risiko sebelum menentukan dan menerapkan tindakan mitigasi
+* Tingkat Residu Risiko: kategorisasi risiko setelah implementasi tindakan mitigasi (jika ada)
+
+Kegiatan mitigasi risiko harus dipertimbangkan untuk dimasukkan dalam Pernyataan Pekerjaan Arsitektur.
+
 ### 6.3.11 Menyusun Pernyataan Karya Arsitektur; Persetujuan Aman
+Menilai produk kerja yang harus diproduksi (dan kapan) terhadap serangkaian persyaratan kinerja bisnis. Ini akan melibatkan memastikan bahwa:
+
+* Metrik kinerja dibangun ke dalam produk kerja
+* Tersedia produk kerja terkait kinerja khusus
+
+Kemudian, kegiatan akan meliputi:
+1. Mengidentifikasi produk kerja baru yang perlu diubah
+1. Memberikan arahan tentang produk kerja yang ada, termasuk blok penyusun, yang perlu diubah dan memastikan bahwa semua aktivitas dan ketergantungan pada hal ini terkoordinasi
+1. Identifikasi dampak perubahan pada produk kerja lain dan ketergantungan pada aktivitas mereka
+1. Berdasarkan tujuan, fokus, ruang lingkup, dan kendala, tentukan domain arsitektur mana yang harus dikembangkan, sampai tingkat detail apa, dan tampilan arsitektur mana yang harus dibangun
+1. Menilai persyaratan dan ketersediaan sumber daya untuk melakukan pekerjaan dalam skala waktu yang diperlukan; ini akan mencakup mengikuti metode perencanaan organisasi dan produk kerja untuk menghasilkan rencana pelaksanaan siklus ADM
+1. Perkirakan sumber daya yang dibutuhkan, kembangkan peta jalan dan jadwal untuk pengembangan yang diusulkan, dan dokumentasikan semua ini dalam Pernyataan Karya Arsitektur
+1. Tentukan metrik kinerja yang harus dipenuhi selama siklus ADM ini oleh tim Arsitektur Perusahaan
+1. Kembangkan Rencana Komunikasi Arsitektur Perusahaan spesifik dan tunjukkan di mana, bagaimana, dan kapan Arsitek Perusahaan akan berkomunikasi dengan pemangku kepentingan, termasuk kelompok afinitas dan komunitas, tentang kemajuan pengembangan Arsitektur Perusahaan
+1. Tinjau dan setujui rencana dengan sponsor, dan dapatkan persetujuan resmi Pernyataan Pekerjaan Arsitektur di bawah prosedur tata kelola yang sesuai
+1. Dapatkan persetujuan sponsor untuk melanjutkan
+
 
 ## 6.4 Keluaran
+Keluaran Fase A dapat mencakup, tetapi tidak terbatas pada:
+1. Pernyataan Pekerjaan Arsitektur yang Disetujui (lihat Bagian IV,Bagian 32.2.20), termasuk khususnya:
+* — Deskripsi dan ruang lingkup proyek arsitektur
+* — Tinjauan Visi Arsitektur
+* — Rencana dan jadwal proyek arsitektur
+
+2. Pernyataan prinsip bisnis, tujuan bisnis, dan pendorong bisnis yang disempurnakan (lihat Bagian IV,Bagian 32.2.9)
+3. Prinsip Arsitektur (lihat Bagian IV,Bab 20)
+4. Penilaian Kemampuan (lihat Bagian IV,Bagian 32.2.10)
+5. Kerangka Kerja Arsitektur yang Disesuaikan (lihat Bagian IV,Bagian 32.2.21) (untuk perikatan), termasuk:
+* — Metode arsitektur yang disesuaikan
+* — Konten arsitektur yang disesuaikan (kiriman dan artefak)
+* — Alat yang dikonfigurasi dan digunakan
+
+6. Visi Arsitektur (lihat Bagian IV,Bagian 32.2.8), termasuk:
+* — Deskripsi masalah
+* — Tujuan Pernyataan Karya Arsitektur
+* — Tampilan ringkasan
+* — Skenario Bisnis (opsional)
+* — Menyempurnakan persyaratan pemangku kepentingan tingkat tinggi utama
+
+7. Draf Dokumen Definisi Arsitektur, termasuk (bila dalam ruang lingkup):
+* — Arsitektur Bisnis Dasar, Versi 0.1
+* — Arsitektur Teknologi Dasar, Versi 0.1
+* — Arsitektur Data Dasar, Versi 0.1
+* — Arsitektur Aplikasi Baseline, Versi 0.1
+* — Arsitektur Bisnis Target, Versi 0.1
+* — Arsitektur Teknologi Target, Versi 0.1
+* — Arsitektur Data Target, Versi 0.1
+* — Arsitektur Aplikasi Target, Versi 0.1
+
+8. Rencana Komunikasi (lihat Bagian IV,Bagian 32.2.12)
+9. Konten tambahan yang mengisi Repositori Arsitektur (lihat Bagian IV,Bagian 32.2.5)
+_* Catatan:Beberapa skenario bisnis dapat digunakan untuk menghasilkan satu Architecture Vision._
+
+Output dapat mencakup beberapa atau semua hal berikut:
+1. Matriks:
+* — Matriks Peta Pemangku Kepentingan
+
+2. Diagram:
+* — Diagram Model Bisnis
+* — Peta Kemampuan Bisnis
+* — Peta Aliran Nilai
+* — Diagram Rantai Nilai
+* — Diagram Konsep Solusi
+
+
+
+
 
 ## 6.5 Pendekatan
 ## 6.5.1 Umum
