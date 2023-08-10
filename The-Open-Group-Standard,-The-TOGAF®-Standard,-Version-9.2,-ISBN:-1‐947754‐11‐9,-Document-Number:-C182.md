@@ -1405,12 +1405,68 @@ Output dapat mencakup beberapa atau semua hal berikut:
 * — Diagram Konsep Solusi
 
 
-
-
-
 ## 6.5 Pendekatan
 ## 6.5.1 Umum
+Fase A dimulai dengan penerimaan Permintaan Karya Arsitektur dari organisasi sponsor ke organisasi arsitektur.
+
+Isu-isu yang terlibat dalam memastikan pengakuan dan dukungan yang tepat dari manajemen perusahaan, serta dukungan dan komitmen manajemen lini, dibahas di Bagian VI,Bagian 44.1.4.
+
+Fase A juga mendefinisikan apa yang ada di dalam dan di luar lingkup upaya arsitektur dan kendala yang harus ditangani. Keputusan pelingkupan perlu dibuat berdasarkan penilaian praktis ketersediaan sumber daya dan kompetensi, dan nilai yang secara realistis dapat diharapkan untuk diperoleh perusahaan dari lingkup pekerjaan arsitektur yang dipilih. Isu-isu yang terlibat dalam hal ini dibahas dalamBagian 4.5. Masalah pelingkupan yang dibahas dalam fase Visi Arsitektur akan dibatasi pada tujuan khusus untuk siklus ADM ini dan akan dibatasi dalam definisi ruang lingkup keseluruhan untuk aktivitas arsitektur sebagaimana ditetapkan dalam Fase Awal dan diwujudkan dalam kerangka arsitektur.
+
+Dalam situasi di mana kerangka kerja arsitektur yang ada tidak sesuai untuk mencapai Visi Arsitektur yang diinginkan, tinjau kembali Tahap Awal dan perluas keseluruhan kerangka kerja arsitektur untuk perusahaan.
+
+Kendala biasanya akan diinformasikan oleh prinsip bisnis dan Prinsip Arsitektur, yang dikembangkan sebagai bagian dari Fase Awal (lihatBab 5).
+
+Biasanya, prinsip bisnis, tujuan bisnis, dan pendorong strategis organisasi sudah ditentukan di tempat lain dalam perusahaan. Jika demikian, kegiatan di Fase A melibatkan memastikan bahwa definisi yang ada saat ini, dan mengklarifikasi area ambiguitas apa pun. Kalau tidak, ini melibatkan pendefinisian barang-barang penting ini untuk pertama kalinya.
+
+Demikian pula, Prinsip-Prinsip Arsitektur yang membentuk bagian dari kendala pada pekerjaan arsitektur biasanya telah didefinisikan pada Tahap Awal (lihatBab 5). Kegiatan di Fase A berkaitan dengan memastikan bahwa definisi prinsip yang ada saat ini, dan mengklarifikasi setiap bidang ambiguitas. Jika tidak, ini memerlukan pendefinisian Prinsip Arsitektur untuk pertama kalinya, seperti yang dijelaskan pada Bagian III,Bab 20.
+
+
 ### 6.5.2 Membuat Visi Arsitektur
+Visi Arsitektur memberi sponsor alat utama untuk menjual manfaat dari kemampuan yang diusulkan kepada pemangku kepentingan dan pembuat keputusan dalam perusahaan. Architecture Vision menjelaskan bagaimana kapabilitas baru akan memenuhi tujuan bisnis dan tujuan strategis dan mengatasi masalah pemangku kepentingan saat diimplementasikan.
+
+Integral ke Architecture Vision adalah pemahaman tentang teknologi yang muncul dan potensi dampaknya terhadap industri dan perusahaan, yang tanpanya banyak peluang bisnis yang mungkin terlewatkan.
+
+Mengklarifikasi dan menyepakati tujuan dari upaya arsitektur adalah salah satu bagian kunci dari kegiatan ini, dan tujuan tersebut perlu tercermin secara jelas dalam visi yang dibuat. Proyek arsitektur sering dilakukan dengan tujuan tertentu — serangkaian penggerak bisnis tertentu yang mewakili pengembalian investasi bagi pemangku kepentingan dalam pengembangan arsitektur. Mengklarifikasi tujuan itu, dan mendemonstrasikan bagaimana hal itu akan dicapai oleh pengembangan arsitektur yang diusulkan, adalah inti dari Architecture Vision
+
+Biasanya, elemen kunci dari Architecture Vision — seperti misi, visi, strategi, dan tujuan perusahaan — telah didokumentasikan sebagai bagian dari beberapa strategi bisnis yang lebih luas atau aktivitas perencanaan perusahaan yang memiliki siklus hidupnya sendiri di dalam perusahaan. Dalam kasus seperti itu, aktivitas di Fase A berkaitan dengan memverifikasi dan memahami strategi dan tujuan bisnis yang terdokumentasi, dan mungkin menjembatani antara strategi dan tujuan perusahaan di satu sisi, dan strategi dan tujuan yang tersirat dalam realitas arsitektur saat ini.
+
+Model bisnis adalah artefak strategi utama yang dapat memberikan perspektif seperti itu, dengan menunjukkan bagaimana organisasi bermaksud memberikan nilai kepada pelanggan dan pemangku kepentingannya.Bagian 6.3.4memperkenalkan penerapan model bisnis sebagai langkah dalam mengembangkan Architecture Vision.
+
+Dalam kasus lain, sedikit atau tidak ada pekerjaan Arsitektur Bisnis yang mungkin telah dilakukan hingga saat ini. Dalam kasus seperti itu, akan ada kebutuhan bagi tim arsitektur untuk meneliti, memverifikasi, dan mendapatkan dukungan untuk tujuan dan proses bisnis utama yang didukung oleh arsitektur. Ini dapat dilakukan sebagai latihan berdiri bebas, baik sebelum pengembangan arsitektur, atau sebagai bagian dari fase inisiasi ADM (Tahap Pendahuluan).
+
+Latihan ini harus memeriksa dan mencari materi yang ada pada konsep dasar Arsitektur Bisnis seperti:
+1. **Kemampuan Bisnis** , yang mewakili kemampuan atau kapasitas tertentu yang mungkin dimiliki atau ditukar oleh bisnis untuk mencapai tujuan atau hasil tertentu
+
+Pada fase ini, arsitek harus menentukan apakah ada kerangka kerja dalam organisasi untuk mewakili kemampuan bisnis. Jika tidak ada, arsitek harus mempertimbangkan apakah mengembangkan kerangka kerja berada dalam lingkup proyek. Untuk pengenalan kapabilitas bisnis, lihat The Open Group Guide to Business Capabilities.
+
+1. **Aliran Nilai** , yang mewakili kumpulan aktivitas penambahan nilai ujung ke ujung yang menciptakan hasil keseluruhan untuk pelanggan, pemangku kepentingan, atau pengguna akhir
+
+Untuk pengantar value stream, lihat TOGAF®Panduan Serial: Value Streams.
+
+1. **Peta Organisasi** , yang menggambarkan hubungan antara entitas utama yang membentuk perusahaan, mitranya, dan pemangku kepentingan
+
+Karena bagan organisasi tradisional seringkali tidak memiliki detail yang diperlukan untuk mencerminkan cakupan penuh aktivitas perusahaan, arsitek dapat membantu mengidentifikasi dan memahami jaringan hubungan yang kompleks antara entitas bisnis serta di mana kapabilitas bisnis digunakan dan koneksi ke tahap aliran nilai. Ini disempurnakan dan diperluas dalam fase berikutnya.
+
+Selain itu, Architecture Vision mengeksplorasi domain lain yang sesuai untuk Enterprise Architecture yang ada. Domain-domain ini dapat mencakup elemen-elemen dari domain dasar, namun melayani tujuan tambahan bagi para pemangku kepentingan. Contoh domain dapat mencakup:
+* Informasi
+* Keamanan
+* Digital
+* Manajemen Jaringan
+* Pengetahuan
+* Khusus industri
+* Jasa
+* Kemitraan
+* Keamanan cyber
+
+Domain-domain ini dapat berdiri sendiri atau terhubung dengan domain lain untuk memberikan pandangan visi dan struktur organisasi di seluruh perusahaan
+
+Fase Architecture Vision mencakup pelaksanaan penilaian bisnis (menggunakan, misalnya, skenario bisnis) di mana faktor-faktor kritis didokumentasikan dan berbagai tindakan dinilai. Keuntungan dan kerugian tingkat tinggi, termasuk risiko dan peluang, didokumentasikan dan tindakan terbaik dipilih untuk menjadi dasar Visi Arsitektur.
+
+Architecture Vision memberikan gambaran tingkat tinggi dari Baseline dan Target Architectures, yang mencakup domain bisnis, data, aplikasi, dan teknologi. Deskripsi garis besar ini dikembangkan dalam fase berikutnya
+
+Setelah Visi Arsitektur didefinisikan dan didokumentasikan dalam Pernyataan Pekerjaan Arsitektur, sangat penting untuk menggunakannya untuk membangun konsensus, seperti yang dijelaskan dalam Bagian VI,Bagian 44.1.4. Tanpa konsensus ini sangat tidak mungkin arsitektur final akan diterima oleh organisasi secara keseluruhan. Konsensus diwakili oleh organisasi sponsor yang menandatangani Pernyataan Karya Arsitektur
+
 
 ***
 
