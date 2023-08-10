@@ -229,7 +229,7 @@ Tinjauan tentang struktur dan konteks untuk Kesinambungan Perusahaan ditampilkan
 **Gambar 2-3 Kesinambungan Perusahaan** (Enterprise Continuum)
 ***
 
-## 2.7 Repositori Arsitektur
+## 2.7 Repositori Arsitektur (Architecture Repository)
 
 Mendukung Enterprise Continuum adalah konsep Repositori Arsitektur yang dapat digunakan untuk menyimpan berbagai kelas keluaran arsitektur pada berbagai tingkat abstraksi, yang dibuat oleh ADM. Dengan cara ini, standar TOGAF memfasilitasi pemahaman dan kerja sama antara pemangku kepentingan dan praktisi di berbagai tingkatan.
 
