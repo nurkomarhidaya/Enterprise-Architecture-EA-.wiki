@@ -11,7 +11,7 @@ Standar TOGAF dikembangkan dan dikelola oleh anggota The Open Group, yang bekerj
 
 
 
-# 1.1 Struktur Dokumen TOGAF
+# 1.1 Struktur Dokumen TOGAF (Structure of this Document)
 Struktur dokumen ini mencerminkan struktur dan isi Kemampuan Arsitektur dalam suatu perusahaan, 
 
 ![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/814e2380-4bc0-4d87-bcbc-135e110f12bc)
@@ -21,52 +21,48 @@ Gambar 1-1 Struktur Standar TOGAF
 ## Ada enam bagian dari dokumen ini:
 
 1. **BAGIAN I** (Pengantar (_Introduction_)) Bagian ini memberikan pengantar tingkat tinggi untuk konsep kunci Arsitektur Perusahaan dan khususnya pendekatan TOGAF. Ini berisi definisi istilah yang digunakan di seluruh standar ini.
-2. **BAGIAN II** (Metode Pengembangan Arsitektur (_Architecture Development Method_))) Bagian ini merupakan inti dari framework TOGAF. Ini menjelaskan Metode Pengembangan Arsitektur TOGAF (ADM) — pendekatan langkah demi langkah untuk mengembangkan Arsitektur Perusahaan.
+2. **BAGIAN II** (Metode Pengembangan Arsitektur (_Architecture Development Method_)) Bagian ini merupakan inti dari framework TOGAF. Ini menjelaskan Metode Pengembangan Arsitektur TOGAF (ADM) — pendekatan langkah demi langkah untuk mengembangkan Arsitektur Perusahaan.
 3. **BAGIAN III** (Panduan & Teknik ADM (_ADM Guidelines & Techniques_))) Bagian ini berisi kumpulan pedoman dan teknik yang tersedia untuk digunakan dalam menerapkan pendekatan TOGAF dan TOGAF ADM. Panduan dan teknik tambahan tersedia di Perpustakaan TOGAF.
 4. **BAGIAN IV** (Kerangka Konten Arsitektur(_Architecture Content Framework_))) Bagian ini menjelaskan kerangka konten TOGAF, termasuk metamodel terstruktur untuk artefak arsitektural, penggunaan Architecture Building Blocks (ABBs) yang dapat digunakan kembali, dan ikhtisar tentang penyampaian arsitektur tipikal.
 5. **BAGIAN V** (Enterprise Continuum & Tools _(Enterprise Continuum & Tools_))) Bagian ini membahas taksonomi yang tepat dan alat untuk mengkategorikan dan menyimpan output dari aktivitas arsitektur dalam suatu perusahaan.
 6. **BAGIAN VI** (Kerangka Kemampuan Arsitektur (_Architecture Capability Framework_)) Bagian ini membahas organisasi, proses, keterampilan, peran, dan tanggung jawab yang diperlukan untuk membangun dan mengoperasikan fungsi arsitektur dalam suatu perusahaan.
 ***
 
-# 1.2 Struktur Perpustakaan TOGAF
+# 1.2 Struktur Perpustakaan TOGAF (Structure of the TOGAF Library)
 
 Standar ini dilengkapi dengan portofolio bahan panduan, yang dikenal sebagai Perpustakaan TOGAF, untuk mendukung aplikasi praktis dari pendekatan TOGAF. Perpustakaan TOGAF adalah perpustakaan referensi yang berisi pedoman, template, pola, dan bentuk bahan referensi lainnya untuk mempercepat pembuatan arsitektur baru untuk perusahaan. Perpustakaan TOGAF dikelola di bawah tata kelola The Open Group Architecture Forum.
 
 Sumber daya perpustakaan disusun menjadi empat bagian:
-* Bagian 1. Dokumen Yayasan
-* Bagian 2. Pedoman dan Teknik Umum
-* Bagian 3. Pedoman dan Teknik Khusus Industri
-* Bagian 4. Pedoman dan Teknik Khusus Organisasi
+* Bagian 1. Dokumen Yayasan (Foundation Documents)
+* Bagian 2. Pedoman dan Teknik Umum (Generic Guidance and Techniques)
+* Bagian 3. Pedoman dan Teknik Khusus Industri (Industry-Specific Guidance and Techniques)
+* Bagian 4. Pedoman dan Teknik Khusus Organisasi (Organization-Specific Guidance and Techniques)
 
-Di mana sumber daya di dalam Perpustakaan berlaku untuk penerapan TOGAF Metode Pengembangan Arsitektur (ADM) dan membuat referensi eksplisit ke "titik jangkar" dalam standar TOGAF, mereka diklasifikasikan di dalam Perpustakaan sebagai dokumen yang Bergantungan. Sumber daya yang memberikan panduan tentang cara menggunakan fitur yang dijelaskan dalam standar diklasifikasikan sebagai Dokumen Pendukung. Sumber daya yang terkait dengan Arsitektur Perusahaan secara umum, dan yang tidak membuat referensi khusus ke standar TOGAF, diklasifikasikan sebagai dokumen Umum EA.
+Di mana sumber daya di dalam Perpustakaan berlaku untuk penerapan Metode Pengembangan Arsitektur TOGAF (Architecture Development Method)(ADM) dan membuat referensi eksplisit ke "anchor points" dalam standar TOGAF, mereka diklasifikasikan di dalam Perpustakaan sebagai dokumen yang Bergantungan. Sumber daya yang memberikan panduan tentang cara menggunakan fitur yang dijelaskan dalam standar diklasifikasikan sebagai Dokumen Pendukung. Sumber daya yang terkait dengan Arsitektur Perusahaan secara umum, dan yang tidak membuat referensi khusus ke standar TOGAF, diklasifikasikan sebagai dokumen Umum EA.
 
 ***
 
-# 1.3  Tinjauan Eksekutif
-Bagian ini memberikan tinjauan eksekutif tentang Arsitektur Perusahaan, konsep dasar tentang apa itu (bukan hanya nama lain untuk Arsitektur TI), dan mengapa diperlukan. dan memberikan ringkasan manfaat membangun Arsitektur Perusahaan dan mengadopsi pendekatan TOGAF untuk mencapainya.
+# 1.3  Tinjauan Eksekutif (Executive Overview)
+Bagian ini memberikan tinjauan eksekutif tentang Enterprise Architecture, konsep dasar tentang apa itu (bukan hanya nama lain untuk Arsitektur TI), dan mengapa diperlukan. dan memberikan ringkasan manfaat membangun Enterprise Architecture dan mengadopsi pendekatan TOGAF untuk mencapainya.
 
-##  Apa itu perusahaan?
+##  Apa itu perusahaan (enterprise)?
 Standar TOGAF menganggap "perusahaan" sebagai kumpulan organisasi yang memiliki tujuan bersama.
 Misalnya, suatu perusahaan dapat berupa:
-* ■Seluruh perusahaan atau divisi dari perusahaan
-* ■Instansi pemerintah atau satu departemen pemerintah
-* ■Rantai organisasi yang jauh secara geografis dihubungkan bersama oleh kepemilikan bersama
-* ■Sekelompok negara atau pemerintah bekerja sama untuk menciptakan pengiriman atau infrastruktur yang umum atau dapat dibagikan
-* ■Kemitraan dan aliansi bisnis yang bekerja sama, seperti konsorsium atau rantai pasokan
+* Seluruh perusahaan atau divisi dari perusahaan
+* Instansi pemerintah atau satu departemen pemerintah
+* Rantai organisasi yang jauh secara geografis dihubungkan bersama oleh kepemilikan bersama
+* Sekelompok negara atau pemerintah bekerja sama untuk menciptakan pengiriman atau infrastruktur yang umum atau dapat dibagikan
+* Kemitraan dan aliansi bisnis yang bekerja sama, seperti konsorsium atau rantai pasokan
 
-Istilah "Perusahaan" dalam konteks "Arsitektur Perusahaan" dapat diterapkan baik untuk seluruh perusahaan, yang mencakup semua aktivitas dan kemampuan bisnisnya, informasi, dan teknologi yang membentuk seluruh infrastruktur dan tata kelola perusahaan, atau untuk satu atau area kepentingan yang lebih spesifik dalam perusahaan. Dalam kedua kasus, arsitektur melintasi banyak sistem, dan beberapa grup fungsional di dalam perusahaan.
+Istilah "Perusahaan" dalam konteks "Enterprise Architecture" dapat diterapkan baik untuk seluruh perusahaan, yang mencakup semua aktivitas dan kemampuan bisnisnya, informasi, dan teknologi yang membentuk seluruh infrastruktur dan tata kelola perusahaan, atau untuk satu atau area kepentingan yang lebih spesifik dalam perusahaan. Dalam beberapa case, arsitektur melintasi banyak sistem, dan beberapa grup fungsional di dalam perusahaan.
+
 Kebingungan sering muncul dari sifat istilah "perusahaan" yang berkembang. Perusahaan yang diperluas saat ini sering kali mencakup mitra, pemasok, dan pelanggan. Jika tujuannya adalah untuk mengintegrasikan perusahaan yang diperluas, maka perusahaan tersebut terdiri dari mitra, pemasok, dan pelanggan, serta unit bisnis internal.
 
 Konsep model operasi perusahaan berguna untuk menentukan sifat dan ruang lingkup Arsitektur Perusahaan dalam suatu organisasi. Banyak organisasi dapat terdiri dari beberapa perusahaan, dan dapat mengembangkan dan memelihara sejumlah Arsitektur Perusahaan independen untuk mengatasi masing-masing. Perusahaan-perusahaan ini sering memiliki banyak kesamaan satu sama lain termasuk proses, fungsi, dan sistem informasinya, dan seringkali terdapat potensi besar untuk keuntungan yang lebih luas dalam penggunaan kerangka kerja arsitektur umum. Misalnya, kerangka kerja umum dapat memberikan dasar untuk pengembangan blok bangunan dan solusi umum, dan Repositori Arsitektur yang dapat dibagikan untuk integrasi dan penggunaan kembali model bisnis, desain, informasi, dan data.
 
-Istilah "Perusahaan" dalam konteks "Arsitektur Perusahaan" dapat diterapkan baik untuk seluruh perusahaan, yang mencakup semua aktivitas dan kemampuan bisnisnya, informasi, dan teknologi yang membentuk seluruh infrastruktur dan tata kelola perusahaan, atau untuk satu atau area kepentingan yang lebih spesifik dalam perusahaan. Dalam kedua kasus, arsitektur melintasi banyak sistem, dan beberapa grup fungsional di dalam perusahaan.
-Kebingungan sering muncul dari sifat istilah "perusahaan" yang berkembang. Perusahaan yang diperluas saat ini sering kali mencakup mitra, pemasok, dan pelanggan. Jika tujuannya adalah untuk mengintegrasikan perusahaan yang diperluas, maka perusahaan tersebut terdiri dari mitra, pemasok, dan pelanggan, serta unit bisnis internal.
+##  Mengapa Enterprise Architecture dibutuhkan? ( Why is an Enterprise Architecture needed? )
 
-Konsep model operasi perusahaan berguna untuk menentukan sifat dan ruang lingkup Arsitektur Perusahaan dalam suatu organisasi. Banyak organisasi dapat terdiri dari beberapa perusahaan, dan dapat mengembangkan dan memelihara sejumlah Arsitektur Perusahaan independen untuk mengatasi masing-masing. Perusahaan-perusahaan ini sering memiliki banyak kesamaan satu sama lain termasuk proses, fungsi, dan sistem informasinya, dan seringkali terdapat potensi besar untuk keuntungan yang lebih luas dalam penggunaan kerangka kerja arsitektur umum. Misalnya, kerangka kerja umum dapat memberikan dasar untuk pengembangan blok bangunan dan solusi umum, dan Repositori Arsitektur yang dapat dibagikan untuk integrasi dan penggunaan kembali model bisnis, desain, informasi, dan data.
-
-##  Mengapa Enterprise Architecture dibutuhkan?
-
-Tujuan dari Arsitektur Perusahaan adalah untuk mengoptimalkan seluruh proses pada perusahaan yang sering terfragmentasi (baik manual maupun otomatis) ke dalam lingkungan dan terintegrasi serta responsif terhadap perubahan dan mendukung penyampaian strategi bisnis perusahaan.
+Tujuan dari Enterprise Architecture adalah untuk mengoptimalkan seluruh proses pada perusahaan yang sering terfragmentasi (baik manual maupun otomatis) ke dalam lingkungan dan terintegrasi serta responsif terhadap perubahan dan mendukung penyampaian strategi bisnis perusahaan.
 
 CEO masa kini mengetahui bahwa pengelolaan dan eksploitasi informasi dan Transformasi Digital yang efektif adalah faktor kunci keberhasilan bisnis, dan sarana yang sangat diperlukan untuk mencapai keunggulan kompetitif. Arsitektur Perusahaan menjawab kebutuhan ini, dengan menyediakan konteks strategis untuk evolusi dan jangkauan kapabilitas digital dalam menanggapi kebutuhan lingkungan bisnis yang terus berubah.
 
