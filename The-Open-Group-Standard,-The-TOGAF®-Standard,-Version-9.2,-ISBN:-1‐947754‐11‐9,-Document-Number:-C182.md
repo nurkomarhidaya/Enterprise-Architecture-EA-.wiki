@@ -30,8 +30,7 @@ Gambar 1-1 Struktur Standar TOGAF
 
 # 1.2 Struktur Perpustakaan TOGAF
 
-Standar ini dilengkapi dengan portofolio bahan panduan, yang dikenal sebagai Perpustakaan TOGAF, untuk mendukung aplikasi praktis dari pendekatan TOGAF. Perpustakaan TOGAF adalah perpustakaan referensi yang berisi pedoman, template, pola, dan bentuk bahan referensi lainnya untuk mempercepat pembuatan arsitektur baru untuk perusahaan.
-Perpustakaan TOGAF dikelola di bawah tata kelola The Open Group Architecture Forum.
+Standar ini dilengkapi dengan portofolio bahan panduan, yang dikenal sebagai Perpustakaan TOGAF, untuk mendukung aplikasi praktis dari pendekatan TOGAF. Perpustakaan TOGAF adalah perpustakaan referensi yang berisi pedoman, template, pola, dan bentuk bahan referensi lainnya untuk mempercepat pembuatan arsitektur baru untuk perusahaan. Perpustakaan TOGAF dikelola di bawah tata kelola The Open Group Architecture Forum.
 
 Sumber daya perpustakaan disusun menjadi empat bagian:
 * Bagian 1. Dokumen Yayasan
@@ -39,13 +38,12 @@ Sumber daya perpustakaan disusun menjadi empat bagian:
 * Bagian 3. Pedoman dan Teknik Khusus Industri
 * Bagian 4. Pedoman dan Teknik Khusus Organisasi
 
-Di mana sumber daya di dalam Perpustakaan berlaku untuk penerapan TOGAF ADM dan membuat referensi eksplisit ke "titik jangkar" dalam standar TOGAF, mereka diklasifikasikan di dalam Perpustakaan sebagai dokumen yang Bergantungan. Sumber daya yang memberikan panduan tentang cara menggunakan fitur yang dijelaskan dalam standar diklasifikasikan sebagai Dokumen Pendukung. Sumber daya yang terkait dengan Arsitektur Perusahaan secara umum, dan yang tidak membuat referensi khusus ke standar TOGAF, diklasifikasikan sebagai dokumen Umum EA.
+Di mana sumber daya di dalam Perpustakaan berlaku untuk penerapan TOGAF Metode Pengembangan Arsitektur (ADM) dan membuat referensi eksplisit ke "titik jangkar" dalam standar TOGAF, mereka diklasifikasikan di dalam Perpustakaan sebagai dokumen yang Bergantungan. Sumber daya yang memberikan panduan tentang cara menggunakan fitur yang dijelaskan dalam standar diklasifikasikan sebagai Dokumen Pendukung. Sumber daya yang terkait dengan Arsitektur Perusahaan secara umum, dan yang tidak membuat referensi khusus ke standar TOGAF, diklasifikasikan sebagai dokumen Umum EA.
 
 ***
 
-
 # 1.3  Tinjauan Eksekutif
-Bagian ini memberikan tinjauan eksekutif tentang Arsitektur Perusahaan, konsep dasar tentang apa itu (bukan hanya nama lain untuk Arsitektur TI), dan mengapa diperlukan. Ini memberikan ringkasan manfaat membangun Arsitektur Perusahaan dan mengadopsi pendekatan TOGAF untuk mencapainya
+Bagian ini memberikan tinjauan eksekutif tentang Arsitektur Perusahaan, konsep dasar tentang apa itu (bukan hanya nama lain untuk Arsitektur TI), dan mengapa diperlukan. dan memberikan ringkasan manfaat membangun Arsitektur Perusahaan dan mengadopsi pendekatan TOGAF untuk mencapainya.
 
 ##  Apa itu perusahaan?
 Standar TOGAF menganggap "perusahaan" sebagai kumpulan organisasi yang memiliki tujuan bersama.
