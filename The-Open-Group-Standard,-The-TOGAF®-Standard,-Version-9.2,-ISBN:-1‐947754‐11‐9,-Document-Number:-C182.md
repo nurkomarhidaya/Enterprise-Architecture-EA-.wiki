@@ -1179,8 +1179,97 @@ Penggunaan Model Kematangan Kemampuan dirinci dalam Bagian VI,Bab 45.
 Contoh lain termasuk Model Kematangan Arsitektur Perusahaan Federal AS. Meskipun model-model tersebut berasal dari pemerintah, namun model-model tersebut juga berlaku untuk industr
 
 
+# Bab 6
+# Fase A: Visi Arsitektur
+
+Bab ini menjelaskan tahap awal dari Architecture Development Method (ADM). Ini mencakup informasi tentang menentukan ruang lingkup, mengidentifikasi pemangku kepentingan, membuat Visi Arsitektur, dan mendapatkan persetujuan.
+
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/28d00a6f-ccda-49c1-b28a-40ad07763d21)
+
+## 6.1 Tujuan
+Tujuan Fase A adalah untuk:
+* Kembangkan visi aspirasional tingkat tinggi dari kemampuan dan nilai bisnis yang akan disampaikan sebagai hasil dari Arsitektur Perusahaan yang diusulkan
+* Mendapatkan persetujuan untuk Pernyataan Pekerjaan Arsitektur yang mendefinisikan program pekerjaan untuk mengembangkan dan menerapkan arsitektur yang diuraikan dalam Visi Arsitektur
 
 
+## 6.2 Masukan
+Bagian ini mendefinisikan input ke Fase A.
+
+### 6.2.1 Bahan Referensi di Luar Perusahaan
+* Bahan referensi arsitektur (lihat Bagian IV,Bagian 32.2.5)
+
+### 6.2.2 Input Non-Arsitektural
+* Permintaan Pekerjaan Arsitektur (lihat Bagian IV,Bagian 32.2.17)
+* Prinsip bisnis, tujuan bisnis, dan pendorong bisnis (lihat Bagian IV,Bagian 32.2.9)
+
+
+### 6.2.3 Input Arsitektur
+* Model Organisasi untuk Arsitektur Perusahaan (lihat Bagian IV,Bagian 32.2.16), termasuk: 
+1. Lingkup organisasi yang terkena dampak
+1. Penilaian kematangan, kesenjangan, dan pendekatan resolusi
+1. Peran dan tanggung jawab untuk tim arsitektur
+1. Kendala pada pekerjaan arsitektur
+1. persyaratan penggunaan kembali
+1. Kebutuhan anggaran
+1. Permintaan perubahan
+1. Strategi tata kelola dan dukungan
+
+* Kerangka Kerja Arsitektur yang Disesuaikan (lihat Bagian IV,Bagian 32.2.21), termasuk:
+1. Metode arsitektur yang disesuaikan
+1. Konten arsitektur yang disesuaikan (kiriman dan artefak)
+1. Prinsip Arsitektur (lihat Bagian IV,Bagian 32.2.4), termasuk prinsip bisnis, jika sudah ada sebelumnya
+1. Alat yang dikonfigurasi dan digunakan
+
+* Repositori Arsitektur Terpopulasi (lihat Bagian IV,Bagian 32.2.5)—dokumentasi arsitektur yang ada (deskripsi kerangka kerja, deskripsi arsitektur, deskripsi garis dasar, ABB, dll.)
+
+## 6.3 Langkah
+Tingkat detail yang dibahas dalam Fase A akan bergantung pada ruang lingkup dan tujuan Permintaan Pekerjaan Arsitektur, atau subkumpulan ruang lingkup dan tujuan yang terkait dengan iterasi pengembangan arsitektur ini.
+
+Urutan langkah-langkah dalam Fase A serta waktu dimulai dan diselesaikan secara formal harus disesuaikan dengan situasi yang dihadapi sesuai dengan Tata Kelola Arsitektur yang ditetapkan.
+
+Langkah-langkah dalam Fase A adalah sebagai berikut:
+1. Menetapkan proyek arsitektur (lihatBagian 6.3.1)
+1. Identifikasi pemangku kepentingan, kekhawatiran, dan persyaratan bisnis (lihatBagian 6.3.2)
+1. Konfirmasikan dan uraikan tujuan bisnis, pendorong bisnis, dan kendala (lihatBagian 6.3.3)
+1. Mengevaluasi kemampuan (lihatBagian 6.3.4)
+1. Menilai kesiapan untuk transformasi bisnis (lihatBagian 6.3.5)
+1. Tentukan ruang lingkup (lihatBagian 6.3.6)
+1. Konfirmasikan dan uraikan Prinsip Arsitektur, termasuk prinsip bisnis (lihatBagian 6.3.7)
+1. Mengembangkan Visi Arsitektur (lihatBagian 6.3.8)
+1. Tentukan proposisi nilai Arsitektur Target dan KPI (lihatBagian 6.3.9)
+1. Identifikasi risiko transformasi bisnis dan aktivitas mitigasi (lihatBagian 6.3.10)
+1. Menyusun Pernyataan Karya Arsitektur; persetujuan yang aman (lihatBagian 6.3.11)
+
+### 6.3.1 Menetapkan Proyek Arsitektur
+Enterprise Architecture adalah kemampuan bisnis; setiap siklus ADM biasanya harus ditangani sebagai proyek menggunakan kerangka kerja manajemen proyek perusahaan. Dalam beberapa kasus, proyek arsitektur akan berdiri sendiri. Dalam kasus lain, aktivitas arsitektur akan menjadi bagian dari aktivitas dalam proyek yang lebih besar. Dalam kedua kasus tersebut, aktivitas arsitektur harus direncanakan dan dikelola menggunakan praktik yang diterima untuk perusahaan.
+
+Melakukan prosedur yang diperlukan untuk mengamankan pengakuan proyek, pengesahan manajemen perusahaan, dan dukungan serta komitmen manajemen lini yang diperlukan. Sertakan referensi ke kerangka kerja manajemen lain yang digunakan dalam perusahaan, jelaskan bagaimana proyek ini terkait dengan kerangka kerja tersebut.
+
+### 6.3.2 Identifikasi Pemangku Kepentingan, Kekhawatiran, dan Persyaratan Bisnis
+Identifikasi pemangku kepentingan utama dan perhatian/tujuan mereka, dan tentukan persyaratan bisnis utama yang akan ditangani dalam keterlibatan arsitektur. Keterlibatan pemangku kepentingan pada tahap ini dimaksudkan untuk mencapai tiga tujuan:
+* Untuk mengidentifikasi kandidat komponen visi dan persyaratan yang akan diuji saat Architecture Vision dikembangkan
+* Untuk mengidentifikasi batas ruang lingkup kandidat untuk keterlibatan untuk membatasi tingkat penyelidikan arsitektur yang diperlukan
+* Untuk mengidentifikasi perhatian pemangku kepentingan, masalah, dan faktor budaya yang akan membentuk bagaimana arsitektur disajikan dan dikomunikasikan
+
+Produk utama yang dihasilkan dari langkah ini adalah peta pemangku kepentingan untuk keterlibatan, yang menunjukkan pemangku kepentingan mana yang terlibat dalam keterlibatan, tingkat keterlibatan mereka, dan perhatian utama mereka (lihat Bagian III,Bagian 21.3DanBagian 21.4). Peta pemangku kepentingan digunakan untuk mendukung berbagai keluaran fase Architecture Vision, dan untuk mengidentifikasi:
+
+
+
+### 6.3.3 Mengkonfirmasi dan Menguraikan Sasaran Bisnis, Pendorong Bisnis, dan Kendala
+### 6.3.4 Mengevaluasi Kemampuan
+### 6.3.5 Menilai Kesiapan untuk Transformasi Bisnis
+### 6.3.6 Menentukan Ruang Lingkup
+### 6.3.7 Menegaskan dan Menguraikan Prinsip Arsitektur, termasuk Prinsip Bisnis
+### 6.3.8 Mengembangkan Visi Arsitektur
+### 6.3.9 Menentukan Proposisi Nilai Arsitektur Target dan KPI
+### 6.3.10 Identifikasi Risiko Transformasi Bisnis dan Aktivitas Mitigasi
+### 6.3.11 Menyusun Pernyataan Karya Arsitektur; Persetujuan Aman
+
+## 6.4 Keluaran
+
+## 6.5 Pendekatan
+## 6.5.1 Umum
+### 6.5.2 Membuat Visi Arsitektur
 
 ***
 
