@@ -693,10 +693,10 @@ Serangkaian tindakan yang diidentifikasi untuk mencapai satu atau lebih tujuan u
 
 Bab ini menjelaskan siklus Metode Pengembangan Arsitektur (ADM), mengadaptasi ADM, ruang lingkup arsitektur, dan integrasi arsitektur.
 
-## 4.1 Ikhtisar ADM
-TOGAF ADM merupakan hasil kontribusi berkelanjutan dari sejumlah besar praktisi arsitektur. Ini menjelaskan metode untuk mengembangkan dan mengelola siklus hidup Enterprise Architecture, dan membentuk inti dari standar TOGAF. Ini mengintegrasikan elemen standar TOGAF yang dijelaskan dalam dokumen ini serta aset arsitektur lain yang tersedia, untuk memenuhi kebutuhan bisnis dan TI organisasi.
+## 4.1 Ikhtisar ADM (_ADM Overview_)
+TOGAF ADM merupakan hasil kontribusi berkelanjutan dari sejumlah besar praktisi arsitektur. Menjelaskan metode untuk mengembangkan dan mengelola siklus hidup Enterprise Architecture, dan membentuk inti dari standar TOGAF. dengan mengintegrasikan elemen standar TOGAF yang dijelaskan dalam dokumen ini serta aset arsitektur lain yang tersedia, untuk memenuhi kebutuhan bisnis dan TI organisasi.
 
-### 4.1.1 ADM, Enterprise Continuum, dan Architecture Repository
+### 4.1.1 ADM, Enterprise Continuum, dan Architecture Repository (_The ADM, Enterprise Continuum, and Architecture Repository_)
 Enterprise Continuum menyediakan kerangka kerja dan konteks untuk mendukung pemanfaatan aset arsitektur yang relevan dalam menjalankan ADM. Aset ini dapat mencakup Deskripsi Arsitektur, model, dan pola yang diambil dari berbagai sumber, seperti yang dijelaskan di Bagian V: Rangkaian & Alat Perusahaan.
 
 Enterprise Continuum mengkategorikan materi sumber arsitektur — baik konten repositori perusahaan organisasi itu sendiri maupun kumpulan model dan standar referensi yang relevan dan tersedia di industri.
