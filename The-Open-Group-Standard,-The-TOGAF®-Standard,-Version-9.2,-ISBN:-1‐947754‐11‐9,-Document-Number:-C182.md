@@ -2820,16 +2820,217 @@ Sementara Arsitektur Perusahaan dipimpin oleh badan usaha, penggerak perubahan s
 
 Metode pengembangan solusi juga berkembang untuk menantang metode pengembangan tradisional dan memberikan tekanan pada layanan bersama dan manfaat penggunaan umum dari pendekatan Arsitektur Perusahaan tradisional. Namun tanpa pendekatan Arsitektur Perusahaan yang kuat, adopsi cepat dari perubahan teknologi akan menyebabkan diskontinuitas di seluruh perusahaan.
 
+Fleksibilitas TOGAF ADM memungkinkan perubahan teknologi menjadi pendorong dan sumber daya strategis daripada penerima Permintaan Perubahan. Akibatnya, Arsitektur Teknologi dapat mendorong kemampuan bisnis dan menanggapi persyaratan sistem informasi pada saat yang bersamaan.
+
+### 11.5.2 Repositori Arsitektur
+1. Layanan TI yang ada seperti yang didokumentasikan dalam repositori TI atau katalog layanan TI
+2. Model referensi teknis yang diadopsi, jika ada
+3. Model teknologi umum yang relevan dengan sektor "vertikal" industri organisasi; Misalnya:
+* Forum TM —www.tmforum.org— telah mengembangkan model teknologi terperinci yang relevan dengan industri Telekomunikasi
+4. Model teknologi yang relevan dengan Arsitektur Sistem Umum
+* Grup Terbuka memiliki Model Referensi untuk Infrastruktur Informasi Terintegrasi (III-RM) — lihat TOGAF®Panduan Seri: Model Referensi Infrastruktur Informasi Terintegrasi TOGAF (III-RM) — yang berfokus pada komponen tingkat aplikasi dan layanan dasar yang diperlukan untuk menyediakan infrastruktur informasi terintegrasi
+
+***
+# Bab 12
+# Fase E: Peluang & Solusi (Opportunities & Solutions)
+Bab ini menjelaskan proses mengidentifikasi sarana penyampaian (proyek, program, atau portofolio) yang secara efektif menyampaikan Arsitektur Target yang diidentifikasi pada fase sebelumnya.
+
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/1ffc8ac7-90a9-4e62-8be5-320e5ab5c673)
+
+## 12.1 Tujuan
+Tujuan Fase E adalah untuk:
+* Hasilkan versi lengkap awal dari Architecture Roadmap, berdasarkan analisis kesenjangan dan calon komponen Architecture Roadmap dari Fase B, C, dan D
+* Tentukan apakah pendekatan inkremental diperlukan, dan jika demikian identifikasi Arsitektur Transisi yang akan memberikan nilai bisnis berkelanjutan
+* Tentukan blok bangunan solusi keseluruhan untuk menyelesaikan Arsitektur Target berdasarkan pada Blok Bangunan Arsitektur ( Architecture Building Blocks ) (ABBs)
+
+## 12.2 Masukan
+Bagian ini mendefinisikan input ke Fase E.
+
+### 12.2.1 Bahan Referensi Eksternal untuk Perusahaan
+* Bahan referensi arsitektur (lihat Bagian IV,Bagian 32.2.5)
+* Informasi produk
+
+### 12.2.2 Input Non-Arsitektural
+* Permintaan Pekerjaan Arsitektur (lihat Bagian IV,Bagian 32.2.17)
+* Penilaian Kemampuan (lihat Bagian IV,Bagian 32.2.10)
+* Rencana Komunikasi (lihat Bagian IV,Bagian 32.2.12)
+* Metodologi perencanaan
+
+### 12.2.3 Input Arsitektur
+1. Model Organisasi untuk Arsitektur Perusahaan (lihat Bagian IV,Bagian 32.2.16), termasuk:
+* Lingkup organisasi yang terkena dampak
+* Penilaian kematangan, kesenjangan, dan pendekatan resolusi
+* Peran dan tanggung jawab untuk tim arsitektur
+* Kendala pada pekerjaan arsitektur
+* Kebutuhan anggaran
+* Strategi tata kelola dan dukungan
+
+2. Model tata kelola dan kerangka kerja untuk:
+* Perencanaan Bisnis Perusahaan
+* Arsitektur Perusahaan
+* Portofolio, Program, Manajemen Proyek
+* Pengembangan / Rekayasa Sistem
+* Operasi (Layanan)
+
+3. Kerangka Kerja Arsitektur yang Disesuaikan (lihat Bagian IV,Bagian 32.2.21), termasuk:
+* Metode arsitektur yang disesuaikan
+* Konten arsitektur yang disesuaikan (kiriman dan artefak)
+* Alat yang dikonfigurasi dan digunakan
+
+4. Pernyataan Pekerjaan Arsitektur (lihat Bagian IV,Bagian 32.2.20)
+5. Visi Arsitektur (lihat Bagian IV,Bagian 32.2.8)
+6. Repositori Arsitektur (lihat Bagian IV,Bagian 32.2.5), termasuk:
+* Blok bangunan yang dapat digunakan kembali
+* Model referensi yang tersedia untuk umum
+* Model referensi khusus organisasi
+* Standar organisasi
+
+7. Draf Dokumen Definisi Arsitektur (lihat Bagian IV,Bagian 32.2.3), termasuk: 
+* Arsitektur Bisnis Dasar, Versi 1.0 (detail)
+* Arsitektur Bisnis Target, Versi 1.0 (detail)
+* Arsitektur Data Dasar, Versi 1.0 (detail)
+* Arsitektur Data Target, Versi 1.0 (detail)
+* Arsitektur Aplikasi Baseline, Versi 1.0 (detail)
+* Arsitektur Aplikasi Target, Versi 1.0 (detail)
+* Arsitektur Teknologi Dasar, Versi 1.0 (detail)
+* Arsitektur Teknologi Target, Versi 1.0 (detail)
+
+8. Draf Spesifikasi Persyaratan Arsitektur (lihat Bagian IV,Bagian 32.2.6), termasuk: 
+* Persyaratan arsitektur
+* Hasil analisis kesenjangan (dari Bisnis, Data, Aplikasi, dan Arsitektur Teknologi) 
+* Persyaratan Manajemen Layanan TI
+
+9. Ubah Permintaan untuk program dan proyek bisnis yang ada (lihat Bagian IV,Bagian 32.2.11)
+10. Komponen Peta Jalan Arsitektur Kandidat dari Fase B, C, dan D
+
+## 12.3 Langkah
+Tingkat detail yang dibahas dalam Fase E akan bergantung pada ruang lingkup dan tujuan dari upaya arsitektur secara keseluruhan.
+
+Urutan langkah-langkah dalam Fase E serta waktu dimulai dan diselesaikan secara formal harus disesuaikan dengan situasi yang ada sesuai dengan Tata Kelola Arsitektur yang ditetapkan.
+
+Semua aktivitas yang telah dimulai dalam langkah-langkah ini harus ditutup selama langkah Buat Peta Jalan Arsitektur & Implementasi dan Rencana Migrasi (lihatBagian 12.3.11).
+
+Langkah-langkah dalam Fase E adalah sebagai berikut:
+* Tentukan/konfirmasi atribut kunci perubahan perusahaan (lihat Bagian 12.3.1)
+* Tentukan kendala bisnis untuk implementasi (lihat Bagian 12.3.2)
+* Tinjau dan konsolidasi hasil analisis kesenjangan dari Fase B ke D (lihat Bagian 12.3.3)
+* Tinjau persyaratan terkonsolidasi di seluruh fungsi bisnis terkait (lihat Bagian 12.3.4)
+* Mengkonsolidasikan dan merekonsiliasi persyaratan interoperabilitas (lihat Bagian 12.3.5)
+* Perbaiki dan validasikan dependensi (lihat Bagian 12.3.6)
+* Konfirmasikan kesiapan dan risiko untuk transformasi bisnis (lihat Bagian 12.3.7)
+* Merumuskan Implementasi dan Strategi Migrasi (lihat Bagian 12.3.8)
+* Identifikasi dan kelompokkan paket pekerjaan utama (lihat Bagian 12.3.9)
+* Identifikasi Arsitektur Transisi (lihat Bagian 12.3.10)
+* Buat Peta Jalan Arsitektur & Implementasi dan Rencana Migrasi (lihat Bagian 12.3.11)
 
 
+### 12.3.1 Menentukan/Konfirmasi Atribut Utama Perubahan Perusahaan
+Langkah ini menentukan bagaimana Enterprise Architecture dapat diimplementasikan dengan baik untuk memanfaatkan budaya bisnis organisasi. Ini harus mencakup pembuatan matriks Penilai Faktor Implementasi dan Pengurangan (lihat Bagian III,Bagian 24.1) untuk melayani sebagai repositori untuk implementasi arsitektur dan keputusan migrasi. Langkah tersebut juga mencakup penilaian kemampuan transisi unit organisasi yang terlibat (termasuk budaya dan kemampuan), dan penilaian perusahaan (termasuk budaya dan keahlian).
+
+Faktor-faktor yang dihasilkan dari penilaian harus didokumentasikan dalam matriks Penilai Faktor Pelaksanaan dan Pengurangan. Untuk organisasi di mana Enterprise Architecture mapan, langkah ini bisa sederhana, tetapi matriks harus dibentuk sehingga dapat digunakan sebagai arsip dan catatan keputusan yang diambi
+
+### 12.3.2 Menentukan Kendala Bisnis untuk Implementasi
+Identifikasi setiap penggerak bisnis yang akan membatasi urutan implementasi. Ini harus mencakup tinjauan bisnis dan rencana strategis, baik di tingkat perusahaan maupun lini bisnis, dan tinjauan Penilaian Kematangan Arsitektur Perusahaan.
+
+12.3.3 Review dan Konsolidasi Hasil Analisis Kesenjangan dari Fase B ke D
+Mengkonsolidasikan dan mengintegrasikan hasil analisis kesenjangan dari Arsitektur Bisnis, Sistem Informasi, dan Teknologi (dibuat dalam Fase B hingga D) dan menilai implikasinya sehubungan dengan solusi potensial dan saling ketergantungan. Ini harus dilakukan dengan membuat matriks Kesenjangan, Solusi, dan Ketergantungan Terkonsolidasi, seperti yang ditunjukkan pada Bagian III,Bagian 24.2, yang akan memungkinkan identifikasi Solution Building Blocks (SBB) yang berpotensi mengatasi satu atau beberapa celah dan ABB terkait.
+
+Tinjau hasil analisis kesenjangan Fase B, C, dan D dan gabungkan dalam satu daftar. Kesenjangan harus dikonsolidasikan bersama dengan solusi potensial untuk kesenjangan dan ketergantungan. Teknik yang direkomendasikan untuk menentukan dependensi adalah dengan menggunakan kumpulan tampilan seperti
+Matriks Interaksi Bisnis, matriks Entitas Data/Fungsi Bisnis, dan matriks Aplikasi/Fungsi untuk sepenuhnya menghubungkan elemen dari domain arsitektur yang berbeda.
+
+Rasionalkan matriks Kesenjangan, Solusi, dan Ketergantungan Konsolidasi. Setelah semua kesenjangan telah didokumentasikan, atur ulang daftar kesenjangan dan tempatkan item serupa bersama-sama. Saat mengelompokkan kesenjangan, lihat matriks Penilaian dan Pengurangan Faktor Implementasi dan tinjau faktor implementasi. Setiap faktor tambahan harus ditambahkan ke matriks Penilaian Faktor Implementasi dan Pengurangan.
+
+### 12.3.4 Meninjau Persyaratan Konsolidasi di Seluruh Fungsi Bisnis Terkait
+
+Menilai persyaratan, kesenjangan, solusi, dan faktor untuk mengidentifikasi serangkaian persyaratan minimal yang integrasinya ke dalam paket kerja akan mengarah pada implementasi Arsitektur Target yang lebih efisien dan efektif di seluruh fungsi bisnis yang berpartisipasi dalam arsitektur. Perspektif fungsional ini mengarah pada kepuasan berbagai persyaratan melalui penyediaan solusi dan layanan bersama. Implikasi dari konsolidasi persyaratan sehubungan dengan komponen arsitektur dapat menjadi signifikan sehubungan dengan penyediaan sumber daya. Misalnya, beberapa persyaratan yang diajukan oleh beberapa lini bisnis dapat diselesaikan melalui penyediaan seperangkat Layanan Bisnis dan Layanan Sistem Informasi bersama dalam suatu paket pekerjaan atau proyek.
+
+### 12.3.5 Konsolidasi dan Rekonsiliasi Persyaratan Interoperabilitas
+
+Konsolidasikan persyaratan interoperabilitas yang diidentifikasi pada fase sebelumnya. Visi Arsitektur dan Arsitektur Sasaran, serta matriks Penilaian Faktor dan Pengurangan Implementasi dan matriks Kesenjangan, Solusi, dan Ketergantungan Konsolidasi, harus dikonsolidasikan dan ditinjau untuk mengidentifikasi kendala apa pun pada interoperabilitas yang diperlukan oleh rangkaian solusi potensial.
+
+Hasil utama adalah untuk meminimalkan konflik interoperabilitas, atau untuk memastikan konflik tersebut ditangani dalam arsitektur. SBB yang digunakan kembali, produk Commercial Off-The-Shelf (COTS), dan penyedia layanan pihak ketiga biasanya menerapkan persyaratan interoperabilitas yang bertentangan. Setiap konflik tersebut harus ditangani dalam arsitektur, dan konflik harus dipertimbangkan di semua domain arsitektur (Bisnis, Aplikasi, Data, dan Teknologi).
+
+Ada dua pendekatan dasar untuk konflik interoperabilitas; baik membuat blok penyusun yang mentransformasikan atau menerjemahkan antara blok penyusun yang berkonflik, atau membuat perubahan pada spesifikasi blok penyusun yang berkonflik.
+
+### 12.3.6 Memperbaiki dan Memvalidasi Ketergantungan
+
+Perbaiki dependensi awal, pastikan bahwa kendala apa pun pada Implementasi dan Rencana Migrasi teridentifikasi. Ada beberapa dependensi utama yang harus diperhitungkan, seperti dependensi pada implementasi Layanan Bisnis dan Layanan Sistem Informasi yang ada atau perubahannya. Ketergantungan harus digunakan untuk menentukan urutan implementasi dan mengidentifikasi koordinasi yang diperlukan. Sebuah studi tentang ketergantungan harus mengelompokkan kegiatan bersama, menciptakan dasar untuk proyek yang akan didirikan. Periksa proyek yang relevan dan lihat apakah peningkatan logis dari kiriman dapat diidentifikasi. Ketergantungan juga akan membantu mengidentifikasi kapan peningkatan yang teridentifikasi dapat dikirimkan. Setelah selesai, penilaian ketergantungan ini harus didokumentasikan sebagai bagian dari Peta Jalan Arsitektur dan semua Arsitektur Transisi yang diperlukan.
+
+Mengatasi ketergantungan berfungsi sebagai dasar untuk sebagian besar perencanaan migrasi.
+
+### 12.3.7 Konfirmasi Kesiapan dan Risiko untuk Transformasi Bisnis
+
+Tinjau temuan Penilaian Kesiapan Transformasi Bisnis yang sebelumnya dilakukan di Fase A dan tentukan dampaknya terhadap Peta Jalan Arsitektur dan Strategi Implementasi dan Migrasi. Penting untuk mengidentifikasi, mengklasifikasikan, dan memitigasi risiko yang terkait dengan upaya transformasi. Risiko harus didokumentasikan dalam matriks Consolidated Gaps, Solutions, dan Dependencies.
+
+### 12.3.8 Merumuskan Implementasi dan Strategi Migrasi
+
+Membuat Implementasi Keseluruhan dan Strategi Migrasi yang akan memandu implementasi Arsitektur Target, dan menyusun Arsitektur Transisi apa pun. Kegiatan pertama adalah menentukan pendekatan strategis secara keseluruhan untuk mengimplementasikan solusi dan/atau mengeksploitasi peluang. Ada tiga pendekatan dasar sebagai berikut:
+
+* Greenfield: implementasi yang benar-benar baru
+* Revolusioner: perubahan radikal (yaitu, hidupkan, matikan)
+* Evolusioner: strategi konvergensi, seperti berjalan paralel atau pendekatan bertahap untuk memperkenalkan kemampuan baru
+
+Selanjutnya, tentukan pendekatan untuk keseluruhan arah strategis yang akan mengatasi dan memitigasi risiko yang teridentifikasi dalam matriks Kesenjangan, Solusi, dan Ketergantungan Konsolidasi. Metodologi implementasi yang paling umum adalah:
+
+* Kemenangan cepat (snapshot)
+* Target yang dapat dicapai
+* Metode rantai nilai
+
+Pendekatan ini dan dependensi yang teridentifikasi harus menjadi dasar pembuatan paket kerja. Kegiatan ini diakhiri dengan kesepakatan Implementasi dan Strategi Migrasi untuk perusahaan.
+
+### 12.3.9 Mengidentifikasi dan Mengelompokkan Paket Pekerjaan Utama
+
+Pemangku kepentingan utama, perencana, dan Arsitek Perusahaan harus menilai kemampuan bisnis yang hilang yang diidentifikasi dalam Visi Arsitektur dan Arsitektur Target.
+
+Dengan menggunakan matriks Kesenjangan, Solusi, dan Ketergantungan Konsolidasi bersama dengan matriks Penilaian Faktor Implementasi dan Pengurangan, secara logis mengelompokkan berbagai aktivitas ke dalam paket kerja.
+
+Isi kolom "Solusi" pada matriks Consolidated Gaps, Solutions, and Dependencies untuk merekomendasikan mekanisme solusi yang diusulkan. Tunjukkan untuk setiap kesenjangan/aktivitas apakah solusi harus berorientasi pada pengembangan baru, atau berdasarkan produk yang sudah ada, dan/atau menggunakan solusi yang dapat dibeli. Sistem yang ada dapat menyelesaikan persyaratan dengan peningkatan kecil. Untuk pengembangan baru, inilah saat yang tepat untuk menentukan apakah pekerjaan harus dilakukan sendiri atau melalui kontrak.
+
+Klasifikasikan setiap sistem saat ini yang sedang dipertimbangkan sebagai:
+* Mainstream: bagian dari sistem informasi masa depan
+* Mengandung: diperkirakan akan diganti atau dimodifikasi dalam jangka waktu perencanaan (tiga tahun ke depan)
+* Ganti: untuk diganti di cakrawala perencanaan
+
+Mendukung paket kerja tingkat atas kemudian harus didekomposisi menjadi peningkatan untuk memberikan peningkatan kemampuan. Menganalisis dan menyempurnakan paket atau peningkatan pekerjaan ini sehubungan dengan masalah transformasi bisnis mereka dan pendekatan implementasi strategis. Terakhir, kelompokkan paket pekerjaan ke dalam portofolio dan proyek dalam portofolio, dengan mempertimbangkan ketergantungan dan pendekatan implementasi strategis.
+
+### 12.3.10 Identifikasi Arsitektur Transisi
+Jika ruang lingkup perubahan untuk mengimplementasikan Arsitektur Target memerlukan pendekatan inkremental, maka satu atau lebih Arsitektur Transisi mungkin diperlukan. Ini memberikan kemampuan untuk mengidentifikasi target yang jelas di sepanjang peta jalan untuk mewujudkan Arsitektur Target. Arsitektur Transisi harus memberikan nilai bisnis yang terukur. Rentang waktu antara Arsitektur Transisi yang berurutan tidak harus berdurasi seragam.
+
+Pengembangan Arsitektur Transisi harus didasarkan pada pendekatan implementasi yang lebih disukai, matriks Kesenjangan Konsolidasi, Solusi, dan Ketergantungan, daftar proyek dan portofolio, serta kapasitas perusahaan untuk menciptakan dan menyerap perubahan.
+
+Tentukan di mana aktivitas yang sulit, dan kecuali ada alasan kuat, implementasikan setelah aktivitas lain yang paling mudah memberikan kemampuan yang hilang.
 
 
+### 12.3.11 Membuat Peta Jalan Arsitektur & Implementasi dan Rencana Migrasi
 
+Mengkonsolidasikan paket kerja dan Arsitektur Transisi ke dalam Roadmap Arsitektur, Versi 0.1, yang menggambarkan garis waktu perkembangan dari Arsitektur Baseline ke Arsitektur Target. Garis waktu menginformasikan Rencana Implementasi dan Migrasi. Peta Jalan Arsitektur membingkai perencanaan migrasi di Fase F. Arsitektur Transisi yang Diidentifikasi dan paket kerja harus memiliki rangkaian hasil yang jelas. Roadmap Arsitektur harus menunjukkan bagaimana pemilihan dan garis waktu Arsitektur Transisi dan paket kerja mewujudkan Arsitektur Target.
+
+Detail Peta Jalan Arsitektur, Versi 0.1 harus dinyatakan pada tingkat detail yang serupa dengan Dokumen Definisi Arsitektur yang dikembangkan di Fase B, C, dan D. Jika detail tambahan yang signifikan diperlukan sebelum implementasi, arsitektur kemungkinan akan beralih ke level yang berbeda . Lihat Bagian III,Bab 18DanBab 19untuk teknik mengelola iterasi dan berbagai tingkat detail.
+
+Rencana Implementasi dan Migrasi harus menunjukkan aktivitas yang diperlukan untuk mewujudkan Roadmap Arsitektur. Implementasi dan Rencana Migrasi membentuk dasar dari perencanaan migrasi di Fase F. Detail Implementasi dan Rencana Migrasi, Versi 0.1 harus diselaraskan dengan detail Peta Jalan Arsitektur dan cukup untuk mengidentifikasi proyek yang diperlukan dan persyaratan sumber daya untuk diwujudkan peta jalan.
+
+Saat membuat Rencana Implementasi dan Migrasi ada banyak pendekatan untuk dipertimbangkan, seperti urutan berbasis data, di mana sistem aplikasi yang membuat data diimplementasikan terlebih dahulu, kemudian aplikasi yang memproses data. Pemahaman yang jelas tentang dependensi dan siklus hidup SBB di tempat diperlukan untuk Rencana Implementasi dan Migrasi yang efektif.
+
+Terakhir, perbarui Visi Arsitektur, Dokumen Definisi Arsitektur, dan Spesifikasi Persyaratan Arsitektur dengan hasil tambahan yang relevan dari fase ini.
+
+## 12.4 Keluaran
 
 
 
 
 ***
+
+
+
+
+
+
+
+
+
+
+
+
 
 # Referenced Documents
 
