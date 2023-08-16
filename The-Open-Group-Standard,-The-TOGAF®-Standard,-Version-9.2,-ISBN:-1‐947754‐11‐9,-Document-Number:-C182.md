@@ -3014,7 +3014,72 @@ Saat membuat Rencana Implementasi dan Migrasi ada banyak pendekatan untuk dipert
 Terakhir, perbarui Visi Arsitektur, Dokumen Definisi Arsitektur, dan Spesifikasi Persyaratan Arsitektur dengan hasil tambahan yang relevan dari fase ini.
 
 ## 12.4 Keluaran
+Keluaran Fase E dapat mencakup, namun tidak terbatas pada:
 
+1. Versi penyampaian fase Architecture Vision yang disempurnakan dan diperbarui, jika berlaku, termasuk:
+* — Visi Arsitektur, termasuk definisi jenis dan derajat interoperabilitas 
+* — Pernyataan Karya Arsitektur (lihat Bagian IV,Bagian 32.2.20), diperbarui jika perlu
+
+2. Draf Dokumen Definisi Arsitektur (lihat Bagian IV,Bagian 32.2.3), termasuk: 
+* — Arsitektur Bisnis Dasar, Versi 1.0 diperbarui jika perlu
+* — Arsitektur Bisnis Target, Versi 1.0 diperbarui jika perlu
+* — Arsitektur Data Dasar, Versi 1.0 diperbarui jika perlu
+* — Arsitektur Data Target, Versi 1.0 diperbarui jika perlu
+* — Arsitektur Aplikasi Baseline, Versi 1.0 diperbarui jika perlu
+* — Arsitektur Aplikasi Target, Versi 1.0 diperbarui jika perlu
+* — Arsitektur Teknologi Dasar, Versi 1.0 diperbarui jika perlu
+* — Arsitektur Teknologi Target, Versi 1.0 diperbarui jika perlu
+* — Arsitektur Transisi, jumlah dan ruang lingkup yang diperlukan
+* — Tampilan yang sesuai dengan sudut pandang yang dipilih yang menangani masalah pemangku kepentingan utama
+
+
+3. Draf Spesifikasi Persyaratan Arsitektur (lihat Bagian IV,Bagian 32.2.6), termasuk: — Penilaian Kesenjangan, Solusi, dan Ketergantungan Konsolidasi
+4. Penilaian Kemampuan, meliputi:
+* — Penilaian Kemampuan Bisnis
+* — Penilaian Kemampuan TI
+
+5. Roadmap Arsitektur (lihat Bagian IV,Bagian 32.2.7), termasuk:
+* — Portofolio paket kerja:
+> * Deskripsi paket kerja (nama, deskripsi, tujuan)
+> * Persyaratan fungsional
+> * Ketergantungan
+> * Hubungan dengan peluang
+> * Hubungan dengan Dokumen Definisi Arsitektur dan Spesifikasi Persyaratan Arsitektur
+> * Hubungan dengan setiap peningkatan kemampuan
+> * Nilai bisnis
+> * Implementasi Penilaian Faktor dan Matriks Pengurangan
+> * Dampak
+* — Identifikasi Arsitektur Transisi, jika ada, termasuk:
+* > Hubungan dengan Dokumen Definisi Arsitektur
+* — Rekomendasi implementasi:
+> * Kriteria ukuran efektivitas
+> * Risiko dan masalah
+> * Blok Penyusun Solusi (SBB)
+
+6. Rencana Implementasi dan Migrasi, Versi 0.1, termasuk:
+* — Implementasi dan Strategi Migrasi
+7. Diagram:
+* — Diagram Konteks Proyek
+* — Diagram manfaat
+
+## 12.5 Pendekatan (Approach)
+Fase E berkonsentrasi pada bagaimana menyampaikan arsitektur. Ini memperhitungkan kumpulan kesenjangan yang lengkap antara Target dan Arsitektur Dasar di semua domain arsitektur, dan secara logis mengubah kelompok menjadi paket kerja dalam portofolio perusahaan. Ini adalah upaya untuk membangun peta jalan yang paling sesuai yang didasarkan pada persyaratan pemangku kepentingan, kesiapan transformasi bisnis perusahaan, peluang dan solusi yang teridentifikasi, dan kendala implementasi yang teridentifikasi. Kuncinya adalah fokus pada target akhir sambil mewujudkan nilai bisnis tambahan.
+
+Fase E adalah langkah awal dalam pembuatan Rencana Implementasi dan Migrasi yang diselesaikan pada Fase F. Ini memberikan dasar untuk Rencana Implementasi dan Migrasi yang dipertimbangkan dengan baik yang diintegrasikan ke dalam portofolio perusahaan pada Fase F.
+
+Empat konsep berikut adalah kunci untuk beralih dari pengembangan ke penyampaian Arsitektur Target:
+* Peta Jalan Arsitektur
+* Paket kerja
+* Arsitektur Transisi
+* Implementasi dan Rencana Migrasi
+
+Roadmap Arsitektur mencantumkan paket kerja individu dalam garis waktu yang akan mewujudkan Arsitektur Target.
+
+Setiap paket kerja mengidentifikasi kelompok perubahan logis yang diperlukan untuk mewujudkan Arsitektur Target.
+
+Arsitektur Transisi menggambarkan perusahaan pada keadaan arsitektural yang signifikan antara Arsitektur Baseline dan Target. Arsitektur Transisi menyediakan Arsitektur Sasaran sementara di mana organisasi dapat berkumpul.
+
+Rencana Implementasi dan Migrasi memberikan jadwal proyek yang akan mewujudkan Arsitektur Target.
 
 
 
