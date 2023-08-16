@@ -1493,6 +1493,115 @@ Architecture Vision memberikan gambaran tingkat tinggi dari Baseline dan Target 
 
 Setelah Visi Arsitektur didefinisikan dan didokumentasikan dalam Pernyataan Pekerjaan Arsitektur, sangat penting untuk menggunakannya untuk membangun konsensus, seperti yang dijelaskan dalam Bagian VI,Bagian 44.1.4. Tanpa konsensus ini sangat tidak mungkin arsitektur final akan diterima oleh organisasi secara keseluruhan. Konsensus diwakili oleh organisasi sponsor yang menandatangani Pernyataan Karya Arsitektur
 
+# Bab 7
+# Fase B: Arsitektur Bisnis
+
+Bab ini menjelaskan tentang pengembangan Arsitektur Bisnis untuk mendukung Visi Arsitektur yang disepakati.
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/e4fc7f0c-af34-4d5c-adc1-ad28e2c125af)
+
+## 7.1 Tujuan
+Tujuan Fase B adalah untuk:
+* Kembangkan Arsitektur Bisnis Sasaran yang menjelaskan bagaimana perusahaan perlu beroperasi untuk mencapai tujuan bisnis, dan menanggapi penggerak strategis yang ditetapkan dalam Visi Arsitektur, dengan cara yang membahas Pernyataan Kerja Arsitektur dan perhatian pemangku kepentingan
+* Identifikasi calon komponen Roadmap Arsitektur berdasarkan kesenjangan antara Baseline dan Target Arsitektur Bisnis
+
+## 7.2 Masukan
+Bagian ini mendefinisikan input ke Fase B.
+
+### 7.2.1 Bahan Referensi di Luar Perusahaan
+* Bahan referensi arsitektur (lihat Bagian IV,Bagian 32.2.5)
+
+### 7.2.2 Input Non-Arsitektural
+* Permintaan Pekerjaan Arsitektur (lihat Bagian IV,Bagian 32.2.17)
+* Prinsip bisnis, tujuan bisnis, dan pendorong bisnis (lihat Bagian IV,Bagian 32.2.9)
+* Penilaian Kemampuan (lihat Bagian IV,Bagian 32.2.10)
+* Rencana Komunikasi (lihat Bagian IV,Bagian 32.2.12)
+
+### 7.2.3 Input Arsitektur
+1. Model Organisasi untuk Arsitektur Perusahaan (lihat Bagian IV,Bagian 32.2.16), termasuk: 
+* Lingkup organisasi yang terkena dampak
+* Penilaian kematangan, kesenjangan, dan pendekatan resolusi
+* Peran dan tanggung jawab untuk tim arsitektur
+* Kendala pada pekerjaan arsitektur
+* Kebutuhan anggaran
+* Strategi tata kelola dan dukungan
+
+2. Kerangka Kerja Arsitektur yang Disesuaikan (lihat Bagian IV,Bagian 32.2.21), termasuk:
+* Metode arsitektur yang disesuaikan
+* Konten arsitektur yang disesuaikan (kiriman dan artefak)
+* Alat yang dikonfigurasi dan digunakan
+
+3. Pernyataan Pekerjaan Arsitektur yang Disetujui (lihat Bagian IV,Bagian 32.2.20)
+4. Prinsip Arsitektur (lihat Bagian IV,Bagian 32.2.4), termasuk prinsip bisnis, jika sudah ada sebelumnya
+5. Rangkaian Perusahaan (lihat Bagian V,Bab 35)
+
+6. Repositori Arsitektur (lihat Bagian IV,Bagian 32.2.5), termasuk:
+* Blok bangunan yang dapat digunakan kembali
+* Model referensi yang tersedia untuk umum
+* Model referensi khusus organisasi
+* Standar organisasi
+
+7. Visi Arsitektur (lihat Bagian IV,Bagian 32.2.8), termasuk:
+* Deskripsi masalah
+* Tujuan Pernyataan Karya Arsitektur
+* Tampilan ringkasan
+* Skenario Bisnis (opsional)
+* Menyempurnakan persyaratan pemangku kepentingan tingkat tinggi utama
+
+8. Draf Dokumen Definisi Arsitektur, termasuk (bila dalam ruang lingkup):
+* Arsitektur Bisnis Dasar, Versi 0.1
+* Arsitektur Teknologi Dasar, Versi 0.1
+* Arsitektur Data Dasar, Versi 0.1
+* Arsitektur Aplikasi Baseline, Versi 0.1
+* Arsitektur Bisnis Target, Versi 0.1
+* Arsitektur Teknologi Target, Versi 0.1
+* Arsitektur Data Target, Versi 0.1
+* Arsitektur Aplikasi Target, Versi 0.1
+
+## 7.3 Langkah
+
+Tingkat detail yang dibahas dalam Fase B akan bergantung pada ruang lingkup dan tujuan dari upaya arsitektur secara keseluruhan.
+
+Model-model baru yang mencirikan kebutuhan bisnis perlu didefinisikan secara rinci selama Fase B. Artefak bisnis yang ada untuk dibawa dan didukung di lingkungan target mungkin sudah cukup ditentukan dalam pekerjaan arsitektur sebelumnya; tetapi, jika tidak, mereka juga perlu ditentukan di Fase B.
+
+Urutan langkah-langkah dalam Fase B serta waktu dimulai dan diselesaikan secara formal harus disesuaikan dengan situasi yang ada, sesuai dengan Tata Kelola Arsitektur yang ditetapkan. Secara khusus, tentukan apakah dalam situasi ini tepat untuk melakukan pengembangan Baseline atau Target Architecture terlebih dahulu, seperti yang dijelaskan pada Bagian III,Bab 18.
+
+Semua aktivitas yang telah dimulai dalam langkah-langkah ini harus ditutup selama langkah Finalisasi Arsitektur Bisnis (lihatBagian 7.3.8). Dokumentasi yang dihasilkan dari langkah-langkah ini harus dipublikasikan secara formal dalam langkah Buat Dokumen Definisi Arsitektur (lihatBagian 7.3.9).
+
+Langkah-langkah dalam Fase B adalah sebagai berikut:
+* Pilih model referensi, sudut pandang, dan alat (lihat Bagian 7.3.1)
+* Mengembangkan Deskripsi Arsitektur Bisnis Baseline (lihat Bagian 7.3.2)
+* Mengembangkan Deskripsi Arsitektur Bisnis Sasaran (lihat Bagian 7.3.3)
+* Lakukan analisis kesenjangan (lihat Bagian 7.3.4)
+* Tentukan kandidat komponen roadmap (lihat Bagian 7.3.5)
+* Selesaikan dampak di Lanskap Arsitektur (lihat Bagian 7.3.6)
+* Lakukan tinjauan pemangku kepentingan formal (lihat Bagian 7.3.7)
+* Finalisasi Arsitektur Bisnis (lihat Bagian 7.3.8)
+* Buat Dokumen Definisi Arsitektur (lihatBagian 7.3.9)
+
+### 7.3.1 Memilih Model Referensi, Sudut Pandang, dan Alat
+Pilih sumber daya Arsitektur Bisnis yang relevan (model referensi, pola, dll.) dari Repositori Arsitektur, berdasarkan penggerak bisnis, serta pemangku kepentingan dan kepentingan.
+
+Pilih sudut pandang Arsitektur Bisnis yang relevan (misalnya, operasi, manajemen, keuangan); yaitu, hal-hal yang akan memungkinkan arsitek menunjukkan bagaimana perhatian pemangku kepentingan ditangani dalam Arsitektur Bisnis.
+
+Identifikasi alat dan teknik yang sesuai untuk digunakan untuk pengambilan, pemodelan, dan analisis, terkait dengan sudut pandang yang dipilih. Bergantung pada tingkat kecanggihan yang dijamin, ini dapat terdiri dari dokumen atau spreadsheet sederhana, atau alat dan teknik pemodelan yang lebih canggih, seperti model aktivitas, model proses bisnis, model kasus penggunaan, dll.
+
+#### 7.3.1.1 Menentukan Keseluruhan Proses Pemodelan
+Pemodelan bisnis dan penilaian strategi adalah teknik yang efektif untuk membingkai status target Arsitektur Bisnis organisasi (lihatBagian 6.3.4). Keluaran dari aktivitas tersebut kemudian digunakan untuk mengartikulasikan kemampuan bisnis, struktur organisasi, dan aliran nilai yang diperlukan untuk menutup kesenjangan antara kondisi saat ini dan target. Seperti yang dibahas diBagian 6.5, kerangka kerja untuk peta ini mungkin sudah ada dan harus dimanfaatkan, sekarang menggunakannya untuk mengkarakterisasi kesenjangan dan pemetaan nilai bisnis yang lebih baik untuk mencapai Target Arsitektur Bisnis.
+
+Untuk setiap sudut pandang, pilih model yang diperlukan untuk mendukung tampilan spesifik yang diperlukan, dengan menggunakan alat atau metode yang dipilih.
+
+Pastikan bahwa semua kekhawatiran pemangku kepentingan tercakup. Jika tidak, buat model baru untuk mengatasi masalah yang tidak tercakup, atau tingkatkan model yang ada (lihatBagian 7.5.6). Skenario bisnis adalah teknik yang berguna untuk menemukan dan mendokumentasikan persyaratan bisnis, dan dapat digunakan secara iteratif, pada berbagai tingkat detail dalam dekomposisi hirarkis Arsitektur Bisnis. Skenario bisnis dijelaskan dalam TOGAF®Panduan Seri: Skenario Bisnis.
+
+Teknik yang dijelaskan diBagian 7.5dapat digunakan untuk semakin membusuk bisnis:
+* **Pemetaan Kemampuan Bisnis**: mengidentifikasi, mengkategorikan, dan menguraikan kapabilitas bisnis yang diperlukan agar bisnis memiliki kemampuan untuk memberikan nilai kepada satu atau lebih pemangku kepentingan
+* **Pemetaan Organisasi**:representasi dari struktur organisasi bisnis (termasuk domain pihak ketiga), yang menggambarkan unit bisnis, dekomposisi unit tersebut menjadi fungsi tingkat rendah, dan hubungan organisasi (unit ke unit dan pemetaan ke kemampuan bisnis, lokasi, dan atribut lainnya)
+* **Pemetaan Aliran Nilai**: perincian aktivitas yang dilakukan organisasi untuk menciptakan nilai yang dipertukarkan dengan pemangku kepentingan, 
+Peta aliran nilai menggambarkan bagaimana sebuah organisasi memberikan nilai dan berada dalam konteks kumpulan pemangku kepentingan tertentu, dan meningkatkan kemampuan bisnis untuk menciptakan nilai pemangku kepentingan dan menyelaraskan dengan aspek lain dari Arsitektur Bisnis Target.
+* **Analisis Terstruktur**: mengidentifikasi fungsi bisnis utama dalam lingkup arsitektur, dan memetakan fungsi tersebut ke unit organisasi dalam bisnis
+* **Analisis kasus penggunaan**: perincian fungsi tingkat bisnis lintas pelaku dan organisasi memungkinkan pelaku dalam suatu fungsi untuk diidentifikasi dan memungkinkan perincian ke dalam layanan yang mendukung/menyampaikan kemampuan fungsional tersebut
+* **Pemodelan Proses**: perincian fungsi atau layanan bisnis melalui pemodelan proses memungkinkan elemen-elemen proses diidentifikasi, dan memungkinkan identifikasi layanan atau fungsi bisnis tingkat rendah
+
+Tingkat dan ketelitian dekomposisi yang diperlukan bervariasi dari satu perusahaan ke perusahaan lainnya, serta di dalam perusahaan, dan arsitek harus mempertimbangkan tujuan, sasaran, ruang lingkup, dan tujuan perusahaan dari upaya Arsitektur Perusahaan untuk menentukan tingkat dekomposisi.
 
 ***
 
