@@ -2019,13 +2019,77 @@ Contoh teknik pemodelan data adalah:
 * Diagram kelas
 
 #### 9.3.1.1 Menentukan Keseluruhan Proses Pemodelan (Determine Overall Modeling Process)
+Untuk setiap sudut pandang, pilih model yang diperlukan untuk mendukung tampilan spesifik yang diperlukan, dengan menggunakan alat atau metode yang dipilih.
+Pastikan bahwa semua kekhawatiran pemangku kepentingan tercakup. Jika tidak, buat model baru untuk mengatasi masalah yang tidak tercakup, atau tingkatkan model yang ada (lihat di atas).
+Proses yang disarankan untuk mengembangkan Arsitektur Data adalah sebagai berikut:
+* Kumpulkan model terkait data dari materi Arsitektur Bisnis dan Arsitektur Aplikasi yang ada
+* Merasionalkan persyaratan data dan menyelaraskan dengan katalog dan model data perusahaan yang ada; ini memungkinkan pengembangan inventaris data dan hubungan entitas
+* Perbarui dan kembangkan matriks di seluruh arsitektur dengan menghubungkan data ke layanan bisnis, fungsi bisnis, hak akses, dan aplikasi
+* Rumit tampilan Arsitektur Data dengan memeriksa bagaimana data dibuat, didistribusikan, dimigrasikan, diamankan, dan diarsipkan
 
 
+#### 9.3.1.2 Mengidentifikasi Katalog Blok Bangunan Data yang Diperlukan (Identify Required Catalogs of Data Building Blocks)
+Inventaris data organisasi diambil sebagai katalog dalam Repositori Arsitektur. Katalog bersifat hierarkis dan menangkap komposisi entitas metamodel dan juga dekomposisi di seluruh entitas model terkait (misalnya, komponen data logis→komponen data fisik→entitas data).
 
+Katalog membentuk bahan mentah untuk pengembangan matriks dan diagram dan juga bertindak sebagai sumber utama untuk mengelola bisnis dan kapabilitas TI.
 
+Selama fase Arsitektur Bisnis, diagram Layanan Bisnis/Informasi dibuat yang menunjukkan entitas data utama yang diperlukan oleh layanan bisnis utama. Ini adalah prasyarat untuk kegiatan Arsitektur Data yang sukses.
 
+Dengan menggunakan ketertelusuran dari aplikasi ke fungsi bisnis ke entitas data yang melekat dalam kerangka konten, dimungkinkan untuk membuat inventarisasi data yang diperlukan untuk mendukung Visi Arsitektur.
 
+Setelah persyaratan data dikonsolidasikan dalam satu lokasi, dimungkinkan untuk menyempurnakan inventarisasi data untuk mencapai konsistensi semantik dan untuk menghilangkan kesenjangan dan tumpang tindih.
 
+Katalog berikut harus dipertimbangkan untuk pengembangan dalam Arsitektur Data: 
+* Katalog Entitas Data/Komponen Data
+
+Struktur katalog didasarkan pada atribut entitas metamodel, sebagaimana didefinisikan dalam Bagian IV,Bab 30.
+
+#### 9.3.1.3 Mengidentifikasi Matriks yang Diperlukan (Identify Required Matrices)
+Matriks menunjukkan hubungan inti antara entitas model terkait.
+
+Matriks membentuk bahan mentah untuk pengembangan diagram dan juga bertindak sebagai sumber utama untuk penilaian dampak.
+
+Pada tahap ini, matriks entitas ke aplikasi dapat diproduksi untuk memvalidasi pemetaan ini. Bagaimana data dibuat, dipelihara, diubah, dan diteruskan ke aplikasi lain, atau digunakan oleh aplikasi lain, sekarang akan mulai dipahami. Kesenjangan yang jelas seperti entitas yang sepertinya tidak pernah dibuat oleh aplikasi atau data yang dibuat tetapi tidak pernah digunakan, perlu diperhatikan untuk analisis kesenjangan selanjutnya.
+
+Inventarisasi data yang dirasionalisasi dapat digunakan untuk memperbarui dan memperbaiki diagram arsitektur tentang bagaimana data berhubungan dengan aspek arsitektur lainnya.
+
+Setelah pembaruan ini dibuat, mungkin tepat untuk melakukan iterasi singkat Arsitektur Aplikasi untuk mengatasi perubahan yang teridentifikasi.
+
+Matriks berikut harus dipertimbangkan untuk pengembangan dalam Arsitektur Data:
+* Entitas Data/Fungsi Bisnis (menunjukkan data mana yang mendukung fungsi mana dan fungsi bisnis mana yang memiliki data mana)
+* Layanan/Informasi Bisnis (dikembangkan selama fase Arsitektur Bisnis)
+* Aplikasi/Data (dikembangkan di seluruh fase Arsitektur Aplikasi dan Arsitektur Data)
+
+Struktur matriks didasarkan pada atribut entitas metamodel, sebagaimana didefinisikan dalam Bagian IV,Bab 30.
+
+#### 9.3.1.4 Identifikasi Diagram yang Diperlukan (Identify Required Diagrams)
+Diagram menyajikan informasi Arsitektur Data dari sekumpulan perspektif (sudut pandang) yang berbeda sesuai dengan kebutuhan pemangku kepentingan.
+
+Setelah entitas data disempurnakan, diagram hubungan antara entitas dan atributnya dapat dibuat.
+
+Penting untuk dicatat pada tahap ini bahwa informasi mungkin merupakan campuran data tingkat perusahaan (dari penyedia layanan sistem dan informasi vendor paket) dan data tingkat lokal yang disimpan dalam database dan spreadsheet pribadi.
+
+Tingkat detail yang dimodelkan perlu dinilai dengan hati-hati. Beberapa model data sistem fisik akan ada hingga tingkat yang sangat rinci; yang lain hanya akan memiliki entitas inti yang dimodelkan. Tidak semua model data akan terus diperbarui karena aplikasi telah dimodifikasi dan diperpanjang dari waktu ke waktu. Penting untuk mencapai keseimbangan dalam tingkat detail yang disediakan (misalnya, mereproduksi skema data fisik sistem terperinci yang ada atau menyajikan peta proses dan persyaratan data tingkat tinggi, menyoroti dua tampilan ekstrem).
+
+Diagram berikut harus dipertimbangkan untuk pengembangan dalam Arsitektur Data:
+* Diagram Data Konseptual
+* Diagram Data Logis
+* Diagram Diseminasi Data
+* Diagram Siklus Hidup Data
+* Diagram Keamanan Data
+* Diagram Migrasi Data
+
+#### 9.3.1.5 Mengidentifikasi Jenis Persyaratan yang Dikumpulkan (Identify Types of Requirement to be Collected)
+Setelah katalog, matriks, dan diagram Arsitektur Data telah dikembangkan, pemodelan arsitektur diselesaikan dengan memformalkan persyaratan yang berfokus pada data untuk mengimplementasikan Arsitektur Target.
+
+Persyaratan ini mungkin:
+* Berhubungan dengan domain data
+* Memberikan input persyaratan ke Arsitektur Aplikasi dan Teknologi
+* Berikan panduan terperinci untuk direfleksikan selama desain dan implementasi untuk memastikan bahwa solusi memenuhi persyaratan arsitektur asli
+
+Dalam langkah ini, arsitek harus mengidentifikasi persyaratan yang harus dipenuhi oleh arsitektur (lihatBagian 16.5.2).
+
+### 9.3.2 Mengembangkan Deskripsi Arsitektur Data Baseline
 
 
 
