@@ -2248,11 +2248,57 @@ Bagian ini mendefinisikan input ke Fase C (Arsitektur Aplikasi).
 * Rencana Komunikasi (lihat Bagian IV,Bagian 32.2.12)
 
 ### 10.2.3 Input Arsitektur
+1. Model Organisasi untuk Arsitektur Perusahaan (lihat Bagian IV,Bagian 32.2.16), termasuk: 
+* Lingkup organisasi yang terkena dampak
+* Penilaian kematangan, kesenjangan, dan pendekatan resolusi
+* Peran dan tanggung jawab untuk tim arsitektur
+* Kendala pada pekerjaan arsitektur
+* Kebutuhan anggaran
+* Strategi tata kelola dan dukungan
+
+2. Kerangka Kerja Arsitektur yang Disesuaikan (lihat Bagian IV,Bagian 32.2.21), termasuk:
+* Metode arsitektur yang disesuaikan
+* Konten arsitektur yang disesuaikan (kiriman dan artefak)
+* Alat yang dikonfigurasi dan digunakan
+
+3. Prinsip-prinsip penerapan (lihat Bagian III,Bagian 20.6.3), jika ada
+4. Pernyataan Pekerjaan Arsitektur (lihat Bagian IV,Bagian 32.2.20)
+5. Visi Arsitektur (lihat Bagian IV,Bagian 32.2.8)
+6. Repositori Arsitektur (lihat Bagian IV,Bagian 32.2.5), termasuk:
+* Blok bangunan yang dapat digunakan kembali
+* Model referensi yang tersedia untuk umum
+* Model referensi khusus organisasi
+* Standar organisasi
+
+7. Draf Dokumen Definisi Arsitektur (lihat Bagian IV,Bagian 32.2.3), termasuk:
+* Arsitektur Bisnis Dasar, Versi 1.0 (terperinci), jika sesuai
+* Arsitektur Bisnis Target, Versi 1.0 (detail)
+* Arsitektur Data Dasar, Versi 1.0 (terperinci), atau Versi 0.1 (Visi)
+* Arsitektur Data Target, Versi 1.0 (detail), atau Versi 0.1 (Visi)
+* Arsitektur Aplikasi Dasar, Versi 0.1, jika sesuai dan jika tersedia 
+* Arsitektur Aplikasi Target, Versi 0.1, jika tersedia
+* Arsitektur Teknologi Dasar, Versi 0.1 (Visi)
+* Arsitektur Teknologi Target, Versi 0.1 (Visi)
+
+8. Draf Spesifikasi Persyaratan Arsitektur (lihat Bagian IV,Bagian 32.2.6), termasuk: 
+* Hasil analisis kesenjangan (dari Arsitektur Bisnis dan Arsitektur Data, jika tersedia) 
+* Persyaratan teknis relevan yang akan diterapkan pada fase ini
+
+9. Komponen Arsitektur Bisnis dan Data dari Roadmap Arsitektur, jika tersedia (lihat Bagian IV,Bagian 32.2.7)
+
+## 10.3 Langkah
+
+
+
+
+
+
+
+
+
+
 
 ***
-
-
-
 # Referenced Documents
 
 The following documents are referenced in the TOGAF standard:
