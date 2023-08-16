@@ -2090,7 +2090,23 @@ Persyaratan ini mungkin:
 Dalam langkah ini, arsitek harus mengidentifikasi persyaratan yang harus dipenuhi oleh arsitektur (lihatBagian 16.5.2).
 
 ### 9.3.2 Mengembangkan Deskripsi Arsitektur Data Baseline
+Kembangkan Deskripsi Baseline dari Arsitektur Data yang ada, sejauh yang diperlukan untuk mendukung Arsitektur Data Target. Cakupan dan tingkat detail yang akan ditentukan akan tergantung pada sejauh mana elemen data yang ada kemungkinan akan dibawa ke dalam Arsitektur Data Target, dan pada apakah ada deskripsi arsitektur, seperti yang dijelaskan dalamBagian 9.5. Sedapat mungkin, identifikasi blok bangunan Arsitektur Data yang relevan, dengan menggambarkan Repositori Arsitektur (lihat Bagian V,Bab 37).
 
+Jika model arsitektur baru perlu dikembangkan untuk memenuhi kepentingan pemangku kepentingan, gunakan model yang diidentifikasi dalam Langkah 1 sebagai panduan untuk membuat konten arsitektur baru untuk menjelaskan Arsitektur Baseline
+
+### 9.3.3 Mengembangkan Deskripsi Arsitektur Data Sasaran
+Kembangkan Deskripsi Target untuk Arsitektur Data, sejauh yang diperlukan untuk mendukung Visi Arsitektur dan Arsitektur Bisnis Sasaran. Cakupan dan tingkat detail yang akan ditentukan akan bergantung pada relevansi elemen data untuk mencapai Arsitektur Target, dan pada apakah ada deskripsi arsitektur. Sedapat mungkin, identifikasi blok bangunan Arsitektur Data yang relevan, dengan menggambarkan Repositori Arsitektur (lihat Bagian V,Bab 37).
+
+Jika model arsitektur baru perlu dikembangkan untuk memenuhi perhatian pemangku kepentingan, gunakan model yang diidentifikasi dalam Langkah 1 sebagai panduan untuk membuat konten arsitektur baru untuk menjelaskan Arsitektur Target.
+
+### 9.3.4 Lakukan Analisis Kesenjangan
+Verifikasi model arsitektur untuk konsistensi dan akurasi internal:
+* Lakukan analisis trade-off untuk menyelesaikan konflik (jika ada) di antara pandangan yang berbeda
+* Validasi bahwa model mendukung prinsip, tujuan, dan kendala
+* Catat perubahan pada sudut pandang yang direpresentasikan dalam model yang dipilih dari Repositori Arsitektur, dan dokumen
+* Uji model arsitektur untuk kelengkapan terhadap persyaratan
+
+Identifikasi kesenjangan antara Baseline dan Target, dengan menggunakan teknik analisis kesenjangan seperti yang dijelaskan pada Bagian III,Bab 23.
 
 
 ***
