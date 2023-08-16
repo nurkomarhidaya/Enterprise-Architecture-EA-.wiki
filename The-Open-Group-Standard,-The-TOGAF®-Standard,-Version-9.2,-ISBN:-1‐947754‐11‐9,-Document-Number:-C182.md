@@ -2108,6 +2108,33 @@ Verifikasi model arsitektur untuk konsistensi dan akurasi internal:
 
 Identifikasi kesenjangan antara Baseline dan Target, dengan menggunakan teknik analisis kesenjangan seperti yang dijelaskan pada Bagian III,Bab 23.
 
+### 9.3.5 Menentukan Komponen Kandidat Roadmap
+Setelah pembuatan Baseline Architecture, Target Architecture, dan gap analysis, data roadmap diperlukan untuk memprioritaskan aktivitas pada fase mendatang.
+
+Peta jalan Arsitektur Data awal ini akan digunakan sebagai bahan baku untuk mendukung definisi yang lebih terperinci dari peta jalan lintas disiplin yang terkonsolidasi dalam fase Peluang & Solusi.
+
+### 9.3.6 Menyelesaikan Dampak di Lanskap Arsitektur
+Setelah Arsitektur Data selesai, perlu untuk memahami dampak atau implikasi yang lebih luas.
+
+Pada tahap ini, artefak arsitektur lain dalam Lanskap Arsitektur harus diperiksa untuk mengidentifikasi:
+* Apakah Arsitektur Data ini berdampak pada arsitektur yang sudah ada sebelumnya?
+* Apakah perubahan terbaru telah dilakukan yang berdampak pada Arsitektur Data?
+* Apakah ada peluang untuk memanfaatkan pekerjaan dari Arsitektur Data ini di area lain dalam organisasi?
+* Apakah Arsitektur Data ini memengaruhi proyek lain (termasuk yang direncanakan maupun yang sedang berjalan)?
+* Apakah Arsitektur Data ini akan terpengaruh oleh proyek lain (termasuk yang direncanakan maupun yang sedang berjalan)?
+
+### 9.3.7 Melakukan Tinjauan Pemangku Kepentingan Formal
+Periksa motivasi asli untuk proyek arsitektur dan Pernyataan Pekerjaan Arsitektur terhadap Arsitektur Data yang diusulkan. Lakukan analisis dampak untuk mengidentifikasi area apa pun di mana Arsitektur Bisnis dan Aplikasi (misalnya, praktik bisnis) mungkin perlu diubah untuk mengakomodasi perubahan dalam Arsitektur Data (misalnya, perubahan pada formulir atau prosedur, aplikasi, atau sistem basis data).
+
+Jika dampaknya signifikan, ini mungkin memerlukan peninjauan kembali Arsitektur Bisnis dan Aplikasi.
+
+Identifikasi area mana pun di mana Arsitektur Aplikasi (jika dihasilkan pada titik ini) mungkin diperlukan untuk mengubah memenuhi perubahan dalam Arsitektur Data (atau untuk mengidentifikasi kendala pada Arsitektur Aplikasi yang akan dirancang).
+
+Jika dampaknya signifikan, mungkin tepat untuk melakukan iterasi singkat Arsitektur Aplikasi pada saat ini.
+Identifikasi kendala apa pun pada Arsitektur Teknologi yang akan dirancang, perbaiki Arsitektur Data yang diusulkan hanya jika perlu.
+
+
+
 
 ***
 
