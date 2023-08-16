@@ -2287,13 +2287,173 @@ Bagian ini mendefinisikan input ke Fase C (Arsitektur Aplikasi).
 9. Komponen Arsitektur Bisnis dan Data dari Roadmap Arsitektur, jika tersedia (lihat Bagian IV,Bagian 32.2.7)
 
 ## 10.3 Langkah
+Tingkat detail yang dibahas dalam Fase C akan bergantung pada ruang lingkup dan tujuan dari upaya arsitektur secara keseluruhan.
+
+Blok bangunan aplikasi baru yang diperkenalkan sebagai bagian dari upaya ini perlu didefinisikan secara rinci selama Fase C. Blok bangunan aplikasi yang ada untuk dibawa dan didukung di lingkungan target mungkin sudah cukup ditentukan dalam pekerjaan arsitektur sebelumnya; tetapi, jika tidak, mereka juga perlu ditentukan di Fase C.
+
+Urutan langkah-langkah dalam fase ini serta waktu dimulai dan diselesaikan secara formal harus disesuaikan dengan situasi yang dihadapi sesuai dengan Tata Kelola Arsitektur yang ditetapkan. Secara khusus, tentukan apakah dalam situasi ini tepat untuk melakukan pengembangan Baseline Description atau Target Architecture terlebih dahulu, seperti yang dijelaskan pada Bagian III,Bab 18.
+
+Semua aktivitas yang telah dimulai dalam langkah-langkah ini harus ditutup selama langkah Finalisasi Arsitektur Aplikasi (lihatBagian 10.3.8). Dokumentasi yang dihasilkan dari langkah-langkah ini harus dipublikasikan secara formal dalam langkah Buat Dokumen Definisi Arsitektur (lihatBagian 10.3.9).
+
+Langkah-langkah dalam Fase C (Arsitektur Aplikasi) adalah sebagai berikut:
+* Pilih model referensi, sudut pandang, dan alat (lihatBagian 10.3.1)
+* Mengembangkan Deskripsi Arsitektur Aplikasi Baseline (lihatBagian 10.3.2)
+* Mengembangkan Deskripsi Arsitektur Aplikasi Target (lihatBagian 10.3.3)
+* Lakukan analisis kesenjangan (lihatBagian 10.3.4)
+* Tentukan kandidat komponen roadmap (lihatBagian 10.3.5)
+* Selesaikan dampak di Lanskap Arsitektur (lihatBagian 10.3.6)
+* Lakukan tinjauan pemangku kepentingan formal (lihatBagian 10.3.7)
+* Finalisasi Arsitektur Aplikasi (lihatBagian 10.3.8)
+* Buat Dokumen Definisi Arsitektur (lihatBagian 10.3.9)
+
+### 10.3.1 Memilih Model Referensi, Sudut Pandang, dan Alat
+Tinjau dan validasi (atau hasilkan, jika perlu) kumpulan prinsip aplikasi. Ini biasanya akan menjadi bagian dari seperangkat Prinsip Arsitektur yang menyeluruh. Pedoman untuk mengembangkan dan menerapkan prinsip-prinsip, dan satu set contoh prinsip-prinsip penerapan, diberikan di Bagian III,Bab 20.
+
+Pilih sumber daya Arsitektur Aplikasi yang relevan (model referensi, pola, dll.) dari Repositori Arsitektur, berdasarkan penggerak bisnis, pemangku kepentingan, dan perhatian mereka.
+
+Pilih sudut pandang Arsitektur Aplikasi yang relevan (misalnya, pemangku kepentingan aplikasi — sudut pandang yang relevan dengan pengguna aplikasi fungsional dan individual, dll.); yaitu, hal-hal yang akan memungkinkan arsitek mendemonstrasikan bagaimana perhatian pemangku kepentingan ditangani dalam Arsitektur Aplikasi.
+
+Identifikasi alat dan teknik yang sesuai untuk digunakan untuk pengambilan, pemodelan, dan analisis, terkait dengan sudut pandang yang dipilih. Bergantung pada tingkat kecanggihan yang dijamin, ini dapat terdiri dari dokumen atau spreadsheet sederhana, atau alat dan teknik pemodelan yang lebih canggih.
+
+Pertimbangkan untuk menggunakan deskripsi logika bisnis platform-independen. Misalnya, Arsitektur Berbasis Model OMG®(MDA®) menawarkan pendekatan untuk memodelkan Arsitektur Aplikasi yang menjaga logika bisnis dari perubahan pada platform dasar dan teknologi implementasi.
+
+#### 10.3.1.1 Menentukan Keseluruhan Proses Pemodelan
+Untuk setiap sudut pandang, pilih model yang diperlukan untuk mendukung tampilan spesifik yang diperlukan, dengan menggunakan alat atau metode yang dipilih.
+
+Pastikan bahwa semua kekhawatiran pemangku kepentingan tercakup. Jika tidak, buat model baru untuk mengatasi masalah yang tidak tercakup, atau tingkatkan model yang ada (lihat di atas).
+
+Proses yang disarankan untuk mengembangkan Arsitektur Aplikasi adalah sebagai berikut:
+* Memahami daftar aplikasi atau komponen aplikasi yang dibutuhkan, berdasarkan Application Portfolio baseline, apa saja persyaratannya, dan ruang lingkup Business Architecture
+* Sederhanakan aplikasi yang rumit dengan menguraikannya menjadi dua aplikasi atau lebih
+* Pastikan kumpulan definisi aplikasi konsisten secara internal, dengan menghapus fungsionalitas duplikat sejauh mungkin, dan menggabungkan aplikasi serupa menjadi satu
+* Mengidentifikasi aplikasi logis dan aplikasi fisik yang paling tepat
+* Kembangkan matriks di seluruh arsitektur dengan menghubungkan aplikasi ke layanan bisnis, fungsi bisnis, data, proses, dll.
+* Menguraikan serangkaian tampilan Arsitektur Aplikasi dengan memeriksa bagaimana aplikasi akan berfungsi, menangkap integrasi, migrasi, pengembangan, dan masalah operasiona
+
+Tingkat dan ketelitian dekomposisi yang diperlukan bervariasi dari satu perusahaan ke perusahaan lainnya, serta di dalam perusahaan, dan arsitek harus mempertimbangkan tujuan, sasaran, ruang lingkup, dan tujuan perusahaan dari upaya Arsitektur Perusahaan untuk menentukan tingkat dekomposisi.
+
+Tingkat perincian harus cukup untuk memungkinkan identifikasi kesenjangan dan ruang lingkup paket pekerjaan kandidat.
+
+#### 10.3.1.2 Mengidentifikasi Katalog Blok Bangunan Aplikasi yang Diperlukan
+Portofolio Aplikasi organisasi diambil sebagai katalog dalam Repositori Arsitektur. Katalog bersifat hierarkis dan menangkap komposisi entitas metamodel dan juga dekomposisi di seluruh entitas model terkait (mis., komponen aplikasi logis→komponen aplikasi fisik→layanan sistem informasi).
+
+Katalog membentuk bahan mentah untuk pengembangan matriks dan diagram dan juga bertindak sebagai sumber utama untuk mengelola bisnis dan kapabilitas TI.
+
+Struktur katalog didasarkan pada atribut entitas metamodel, sebagaimana didefinisikan dalam Bagian IV,Bab 30.
+
+Katalog berikut harus dipertimbangkan untuk pengembangan dalam Arsitektur Aplikasi:
+* Katalog Portofolio Aplikasi
+* Katalog antarmuka
+
+#### 10.3.1.3 Mengidentifikasi Matriks yang Diperlukan
+Matriks menunjukkan hubungan inti antara entitas model terkait.
+
+Matriks membentuk bahan mentah untuk pengembangan diagram dan juga bertindak sebagai sumber utama untuk penilaian dampak.
+
+Setelah Portofolio Aplikasi dasar telah disusun, perlu untuk memetakan aplikasi untuk tujuan mereka dalam mendukung bisnis. Pemetaan awal harus fokus pada layanan bisnis dalam Arsitektur Bisnis, karena ini adalah tingkat perincian di mana keputusan yang signifikan secara arsitektural kemungkinan besar diperlukan.
+
+Setelah aplikasi dipetakan ke layanan bisnis, juga dimungkinkan untuk membuat asosiasi dari aplikasi ke data, melalui diagram informasi bisnis yang dikembangkan selama Arsitektur Bisnis.
+
+Jika sudah tersedia, model data aplikasi dasar dapat digunakan untuk memvalidasi Arsitektur Bisnis dan juga untuk mengidentifikasi data mana yang disimpan secara lokal dan mana yang diakses dari jarak jauh.
+
+Fase Arsitektur Data akan fokus pada isu-isu ini, jadi pada titik ini mungkin tepat untuk melakukan iterasi singkat Arsitektur Data jika dianggap berharga untuk lingkup keterlibatan arsitektur.
+
+Menggunakan informasi yang ada di katalog aplikasi dasar, Arsitektur Aplikasi harus mengidentifikasi ketergantungan pengguna dan organisasi pada aplikasi. Kegiatan ini akan mendukung perencanaan keadaan di masa mendatang dengan menentukan komunitas pengguna yang terkena dampak dan juga memfasilitasi pengelompokan aplikasi berdasarkan jenis pengguna atau lokasi pengguna.
+
+Komunitas pengguna utama yang harus dipertimbangkan secara khusus adalah organisasi pendukung operasional. Kegiatan ini harus memeriksa ketergantungan aplikasi pada kemampuan operasi bersama dan menghasilkan diagram tentang bagaimana setiap aplikasi dioperasikan dan dikelola secara efektif.
+
+Secara khusus mempertimbangkan kebutuhan komunitas operasional dapat mengidentifikasi persyaratan untuk kemampuan dan aplikasi tata kelola yang baru atau yang diperluas.
+
+Matriks berikut harus dipertimbangkan untuk pengembangan dalam Arsitektur Aplikasi:
+* Matriks Aplikasi/Organisasi
+* Matriks Peran/Aplikasi
+* Matriks Interaksi Aplikasi
+* Matriks Aplikasi/Fungsi
+
+Struktur matriks didasarkan pada atribut entitas metamodel, sebagaimana didefinisikan dalam Bagian IV,Bab 30.
+
+#### 10.3.1.4 Identifikasi Diagram yang Diperlukan
+Diagram menyajikan informasi Arsitektur Aplikasi dari sekumpulan perspektif (sudut pandang) yang berbeda sesuai dengan kebutuhan pemangku kepentingan.
+Setelah fungsionalitas yang diinginkan dari aplikasi diketahui, perlu dilakukan penilaian internal tentang bagaimana aplikasi sebaiknya disusun untuk memenuhi persyaratannya.
+
+Dalam kasus aplikasi paket, kemungkinan besar aplikasi tersebut mendukung sejumlah opsi konfigurasi, modul tambahan, atau layanan aplikasi yang dapat diterapkan ke solusi. Untuk aplikasi yang dikembangkan secara khusus, perlu untuk mengidentifikasi struktur aplikasi tingkat tinggi dalam hal modul atau subsistem sebagai landasan untuk mengatur aktivitas desain.
+
+Diagram berikut harus dipertimbangkan untuk pengembangan dalam Arsitektur Aplikasi:
+* Diagram Komunikasi Aplikasi
+* Aplikasi dan Diagram Lokasi Pengguna
+* Diagram Pengelolaan Perusahaan
+* Diagram Realisasi Proses/Aplikasi
+* Diagram Migrasi Aplikasi
+* Diagram Distribusi Perangkat Lunak
+* Diagram Rekayasa Perangkat Lunak
+* Diagram Kasus Penggunaan Aplikasi
+
+Struktur diagram didasarkan pada atribut entitas metamodel, sebagaimana didefinisikan dalam Bagian IV,Bab 30.
+
+#### 10.310.3.2 Mengembangkan Deskripsi Arsitektur Aplikasi Baseline.1.5 Mengidentifikasi Jenis Persyaratan yang Dikumpulkan
+Setelah katalog, matriks, dan diagram Arsitektur Aplikasi telah dikembangkan, pemodelan arsitektur diselesaikan dengan memformalkan persyaratan yang berfokus pada aplikasi untuk mengimplementasikan Arsitektur Target.
+
+Persyaratan ini mungkin:
+* Berkaitan dengan domain aplikasi
+* Memberikan masukan persyaratan ke dalam Arsitektur Data dan Teknologi
+* Berikan panduan terperinci untuk direfleksikan selama desain dan implementasi untuk memastikan bahwa solusi memenuhi persyaratan arsitektur asli
+
+Dalam langkah ini, arsitek harus mengidentifikasi persyaratan yang harus dipenuhi oleh arsitektur (lihatBagian 16.5.2).
+
+### 10.3.2 Mengembangkan Deskripsi Arsitektur Aplikasi Baseline
+Kembangkan Deskripsi Dasar dari Arsitektur Aplikasi yang ada, sejauh yang diperlukan untuk mendukung Arsitektur Aplikasi Target. Cakupan dan tingkat detail yang akan ditentukan akan tergantung pada sejauh mana aplikasi yang ada kemungkinan akan dibawa ke Arsitektur Aplikasi Target, dan pada apakah Deskripsi Arsitektur ada, seperti yang dijelaskan dalamBagian 10.5. Sedapat mungkin, identifikasi blok bangunan Arsitektur Aplikasi yang relevan, menggambar di Repositori Arsitektur (lihat Bagian V,Bab 37). Jika belum ada dalam Repositori Arsitektur, tentukan setiap aplikasi sesuai dengan katalog Portofolio Aplikasi (lihat Bagian IV,Bab 30).
+
+Jika model arsitektur baru perlu dikembangkan untuk memenuhi kepentingan pemangku kepentingan, gunakan model yang diidentifikasi dalam Langkah 1 sebagai panduan untuk membuat konten arsitektur baru untuk menjelaskan Arsitektur Baseline.
+
+### 10.3.3 Mengembangkan Deskripsi Arsitektur Aplikasi Target
+Kembangkan Deskripsi Target untuk Arsitektur Aplikasi, sejauh yang diperlukan untuk mendukung Visi Arsitektur, Arsitektur Bisnis Target, dan Arsitektur Data Target. Lingkup dan tingkat detail yang akan ditentukan akan bergantung pada relevansi elemen aplikasi untuk mencapai Visi Arsitektur Target, dan pada apakah ada deskripsi arsitektural. Sedapat mungkin, identifikasi blok bangunan Arsitektur Aplikasi yang relevan, menggambar di Repositori Arsitektur (lihat Bagian V,Bab 37).
+
+Jika model arsitektur baru perlu dikembangkan untuk memenuhi perhatian pemangku kepentingan, gunakan model yang diidentifikasi dalam Langkah 1 sebagai panduan untuk membuat konten arsitektur baru untuk menjelaskan Arsitektur Target.
+
+### 10.3.4 Lakukan Analisis Kesenjangan
+Verifikasi model arsitektur untuk konsistensi dan akurasi internal:
+* Lakukan analisis trade-off untuk menyelesaikan konflik (jika ada) di antara pandangan yang berbeda
+* Validasi bahwa model mendukung prinsip, tujuan, dan kendala
+* Catat perubahan pada sudut pandang yang direpresentasikan dalam model yang dipilih dari Repositori Arsitektur, dan dokumen
+* Uji model arsitektur untuk kelengkapan terhadap persyaratan
+
+Identifikasi kesenjangan antara garis dasar dan target, dengan menggunakan teknik analisis kesenjangan seperti yang dijelaskan pada Bagian III,Bab 23.
+
+### 10.3.5 Mendefinisikan Kandidat Roadmap Komponen
+Setelah pembuatan Baseline Architecture, Target Architecture, dan gap analysis, sebuah roadmap aplikasi diperlukan untuk memprioritaskan aktivitas pada fase mendatang.
+
+Peta jalan Arsitektur Aplikasi awal ini akan digunakan sebagai bahan baku untuk mendukung definisi yang lebih terperinci dari peta jalan lintas disiplin yang terkonsolidasi dalam fase Peluang & Solusi.
+
+### 10.3.6 Menyelesaikan Dampak di Lanskap Arsitektur
+Setelah Arsitektur Aplikasi selesai, perlu untuk memahami dampak atau implikasi yang lebih luas.
+
+Pada tahap ini, artefak arsitektur lain dalam Lanskap Arsitektur harus diperiksa untuk mengidentifikasi
+
+* Apakah Arsitektur Aplikasi ini berdampak pada arsitektur yang sudah ada sebelumnya?
+* Apakah perubahan terbaru telah dilakukan yang berdampak pada Arsitektur Aplikasi?
+* Apakah ada peluang untuk memanfaatkan pekerjaan dari Arsitektur Aplikasi ini di area lain dalam organisasi?
+* Apakah Arsitektur Aplikasi ini berdampak pada proyek lain (termasuk yang direncanakan maupun yang sedang berjalan)?
+* Apakah Arsitektur Aplikasi ini akan terpengaruh oleh proyek lain (termasuk yang direncanakan maupun yang sedang berjalan)?
+
+### 10.3.7 Melakukan Tinjauan Pemangku Kepentingan Formal
+Periksa motivasi asli untuk proyek arsitektur dan Pernyataan Pekerjaan Arsitektur terhadap Arsitektur Aplikasi yang diusulkan. Lakukan analisis dampak, untuk mengidentifikasi area mana pun di mana Arsitektur Bisnis dan Data (misalnya, praktik bisnis) mungkin perlu diubah untuk mengakomodasi perubahan dalam Arsitektur Aplikasi (misalnya, perubahan pada formulir atau prosedur, aplikasi, atau sistem basis data). Jika dampaknya signifikan, ini mungkin memerlukan peninjauan kembali Arsitektur Bisnis dan Data.
+
+Identifikasi kendala apa pun pada Arsitektur Teknologi (terutama infrastruktur) yang akan dirancang.
+
+### 10.3.8 Finalisasi Arsitektur Aplikasi
+* Pilih standar untuk setiap blok penyusun, gunakan kembali sebanyak mungkin dari model referensi yang dipilih dari Repositori Arsitektur
+* Sepenuhnya mendokumentasikan setiap blok bangunan
+* Melakukan pemeriksaan silang akhir dari keseluruhan arsitektur terhadap persyaratan bisnis; mendokumentasikan alasan untuk keputusan blok bangunan dalam dokumen arsitektur
+* Mendokumentasikan laporan ketertelusuran persyaratan akhir
+* Dokumentasikan pemetaan akhir arsitektur dalam Architecture Repository; dari blok bangunan yang dipilih, identifikasi yang mungkin digunakan kembali, dan publikasikan melalui Repositori Arsitektur
+* Finalisasi semua produk kerja, seperti analisis kesenjangan
+
+### 10.3.9 Buat Dokumen Definisi Arsitektur
+* Dokumentasikan alasan untuk membuat keputusan blok dalam Dokumen Definisi Arsitektur
+* Siapkan bagian Arsitektur Aplikasi dari Dokumen Definisi Arsitektur; jika sesuai, gunakan laporan dan/atau grafik yang dihasilkan oleh alat pemodelan untuk mendemonstrasikan tampilan utama arsitektur; mengarahkan dokumen untuk ditinjau oleh pemangku kepentingan yang relevan, dan memasukkan umpan balik
 
 
-
-
-
-
-
+## 10.4 Keluaran
 
 
 
