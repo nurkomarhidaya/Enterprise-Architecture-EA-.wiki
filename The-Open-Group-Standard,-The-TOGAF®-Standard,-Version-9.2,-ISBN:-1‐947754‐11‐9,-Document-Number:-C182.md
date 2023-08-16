@@ -3242,8 +3242,31 @@ Detail Peta Jalan Arsitektur dan Rencana Implementasi dan Migrasi harus dinyatak
 
 
 ## 13.4 Keluaran
+Keluaran Fase F dapat mencakup, namun tidak terbatas pada:
 
+1. Implementasi dan Rencana Migrasi, Versi 1.0 (lihat Bagian IV,Bagian 32.2.14), termasuk: 
+* — Implementasi dan Strategi Migrasi
+* — Perincian proyek dan portofolio implementasi:
+`* — Alokasi paket pekerjaan ke proyek dan portofolio`
+`* — Kemampuan yang diberikan oleh proyek`
+`* — Hubungan dengan Arsitektur Target dan Arsitektur Transisi apa pun`
+`* - Tonggak sejarah dan waktu`
+`* - Struktur rincian kerja`
+* — Piagam proyek (opsional):
+`* — Paket pekerjaan terkait`
+`* - Nilai bisnis`
+`* — Risiko, masalah, asumsi, ketergantungan`
+`* - Kebutuhan sumber daya dan biaya`
+`* - Manfaat migrasi`
+`* — Perkiraan biaya opsi migrasi`
 
+2. Dokumen Definisi Arsitektur Final (lihat Bagian IV,Bagian 32.2.3), termasuk: 
+3. Spesifikasi Persyaratan Arsitektur Akhir (lihat Bagian IV,Bagian 32.2.6)
+4. Peta Jalan Arsitektur yang Diselesaikan (lihat Bagian IV,Bagian 32.2.7)
+5. Blok Bangunan Arsitektur yang Dapat Digunakan Kembali (lihat Bagian IV,Bagian 32.2.1)
+6. Permintaan Pekerjaan Arsitektur (lihat Bagian IV,Bagian 32.2.17) untuk iterasi baru dari siklus ADM (jika ada)
+7. Implementasi Model Tata Kelola (jika ada) (lihat Bagian IV,Bagian 32.2.15)
+8. Ubah Permintaan untuk Kemampuan Arsitektur yang timbul dari pelajaran yang dipetik
 
 
 
