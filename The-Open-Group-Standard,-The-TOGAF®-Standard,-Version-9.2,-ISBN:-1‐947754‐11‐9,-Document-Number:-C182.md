@@ -2797,9 +2797,32 @@ Keluaran Fase D dapat mencakup, tetapi tidak terbatas pada:
 4. Komponen Arsitektur Teknologi dari Roadmap Arsitektur (lihat Bagian IV,Bagian 32.2.7)
 
 Output dapat mencakup beberapa atau semua hal berikut:
-Katalog:
-Matriks:
-Diagram:
+5. Katalog:
+* — Katalog Standar Teknologi
+* — Katalog Portofolio Teknologi
+
+6. Matriks:
+* — Matriks Aplikasi/Teknologi
+
+7. Diagram:
+* — Diagram Lingkungan dan Lokasi
+* — Diagram Dekomposisi Platform
+* — Diagram pemrosesan
+* — Diagram Komputasi Jaringan/Perangkat Keras
+* — Diagram Jaringan dan Komunikasi
+
+## 11.5 Pendekatan
+### 11.5.1 Teknologi Baru
+
+Evolusi teknologi baru merupakan pendorong utama perubahan dalam perusahaan yang mencari cara baru yang inovatif dalam mengoperasikan dan meningkatkan bisnis mereka. Arsitektur Teknologi perlu menangkap peluang transformasi yang tersedia bagi perusahaan melalui adopsi teknologi baru.
+
+Sementara Arsitektur Perusahaan dipimpin oleh badan usaha, penggerak perubahan sering ditemukan dalam kemampuan teknologi yang terus berkembang. Semakin banyak inovasi digital yang menjangkau pasar, pemangku kepentingan perlu mengantisipasi dan terbuka terhadap perubahan yang didorong oleh teknologi. Bagian dari Transformasi Digital muncul karena konvergensi kemampuan telekomunikasi dan komputer yang telah membuka cara baru dalam mengimplementasikan infrastruktur.
+
+Metode pengembangan solusi juga berkembang untuk menantang metode pengembangan tradisional dan memberikan tekanan pada layanan bersama dan manfaat penggunaan umum dari pendekatan Arsitektur Perusahaan tradisional. Namun tanpa pendekatan Arsitektur Perusahaan yang kuat, adopsi cepat dari perubahan teknologi akan menyebabkan diskontinuitas di seluruh perusahaan.
+
+
+
+
 
 
 
