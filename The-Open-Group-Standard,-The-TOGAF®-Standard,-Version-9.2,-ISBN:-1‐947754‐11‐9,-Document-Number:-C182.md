@@ -2390,7 +2390,7 @@ Diagram berikut harus dipertimbangkan untuk pengembangan dalam Arsitektur Aplika
 
 Struktur diagram didasarkan pada atribut entitas metamodel, sebagaimana didefinisikan dalam Bagian IV,Bab 30.
 
-#### 10.310.3.2 Mengembangkan Deskripsi Arsitektur Aplikasi Baseline.1.5 Mengidentifikasi Jenis Persyaratan yang Dikumpulkan
+#### 10.3.1.5 Mengidentifikasi Jenis Persyaratan yang Dikumpulkan
 Setelah katalog, matriks, dan diagram Arsitektur Aplikasi telah dikembangkan, pemodelan arsitektur diselesaikan dengan memformalkan persyaratan yang berfokus pada aplikasi untuk mengimplementasikan Arsitektur Target.
 
 Persyaratan ini mungkin:
