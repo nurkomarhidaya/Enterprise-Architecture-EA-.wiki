@@ -1732,10 +1732,293 @@ Periksa motivasi asli untuk proyek arsitektur dan Pernyataan Pekerjaan Arsitektu
 Jika sesuai, gunakan laporan dan/atau grafik yang dihasilkan oleh alat pemodelan untuk mendemonstrasikan tampilan utama arsitektur. Rutekan dokumen untuk ditinjau oleh pemangku kepentingan terkait, dan gabungkan umpan balik.
 
 ## 7.4 Keluaran
+Keluaran Fase B dapat mencakup, namun tidak terbatas pada:
+
+1. Versi penyampaian fase Architecture Vision yang disempurnakan dan diperbarui, jika berlaku, termasuk:
+* Pernyataan Karya Arsitektur (lihat Bagian IV,Bagian 32.2.20), diperbarui jika perlu
+* Prinsip bisnis yang divalidasi, tujuan bisnis, dan pendorong bisnis (lihat Bagian IV,Bagian 32.2.9), diperbarui jika perlu
+* Prinsip Arsitektur (lihat Bagian IV,Bagian 32.2.4)
+
+2. Draf Dokumen Definisi Arsitektur (lihat Bagian IV,Bagian 32.2.3), termasuk:
+* Arsitektur Bisnis Dasar, Versi 1.0 (terperinci), jika sesuai
+* Target Arsitektur Bisnis, Versi 1.0 (detail), termasuk:
+> 1. Struktur organisasi
+> 1. mengidentifikasi lokasi bisnis dan menghubungkannya dengan unit organisasi
+> 1. Tujuan dan sasaran bisnis 
+> 1. untuk perusahaan dan setiap unit organisasi
+> 1. Fungsi bisnis 
+> 1. langkah terperinci dan rekursif yang melibatkan dekomposisi berturut-turut dari area fungsional utama menjadi sub-fungsi
+> 1. Layanan bisnis
+> 1. layanan yang diberikan perusahaan dan setiap unit perusahaan kepada pelanggannya, baik secara internal maupun eksternal
+> 1. Proses bisnis, termasuk pengukuran dan penyampaian
+> 1. Peran bisnis, termasuk pengembangan dan modifikasi persyaratan keterampilan 
+> 1. Model data bisnis
+> 1. Korelasi organisasi dan fungsi — menghubungkan fungsi bisnis ke unit organisasi dalam bentuk laporan matriks
+
+* Tampilan yang sesuai dengan sudut pandang yang dipilih yang menangani masalah pemangku kepentingan utama
+
+3. Draf Spesifikasi Persyaratan Arsitektur (lihat Bagian IV,Bagian 32.2.6, di halaman 354), termasuk persyaratan Arsitektur Bisnis seperti:
+* Hasil analisis kesenjangan
+* Persyaratan teknis — mengidentifikasi, mengkategorikan, dan memprioritaskan implikasi untuk bekerja di domain arsitektur yang tersisa; misalnya, dengan matriks ketergantungan/prioritas (misalnya, membimbing trade-off antara kecepatan pemrosesan transaksi dan keamanan); daftar model spesifik yang diharapkan diproduksi (misalnya, dinyatakan sebagai primitif dari Zachman Framework)
+
+4. Persyaratan bisnis yang diperbarui
+5. Komponen Arsitektur Bisnis dari Roadmap Arsitektur (lihat Bagian IV,Bagian 32.2.7) 
+Keluaran dapat mencakup beberapa atau semua hal berikut:
+
+6. Katalog:
+* — Katalog Value Stream
+* — Katalog Kemampuan Bisnis
+* — Katalog Tahapan Value Stream
+* — Katalog Organisasi/Aktor
+* — Katalog Penggerak/Tujuan/Tujuan
+* — Katalog peran
+* — Katalog Layanan/Fungsi Bisnis
+* — Katalog lokasi
+* — Katalog Proses/Peristiwa/Kontrol/Produk
+* — Katalog Kontrak/Ukuran
+
+7. Matriks:
+* — Matriks Aliran Nilai/Kemampuan
+* — Matriks Strategi/Kemampuan
+* — Matriks Kemampuan/Organisasi
+* — Matriks Interaksi Bisnis
+* — Matriks Aktor/Peran
+
+8. Diagram:
+* — Diagram Model Bisnis
+* — Peta Kemampuan Bisnis
+* — Peta Aliran Nilai
+* — Peta Organisasi
+* — Diagram Jejak Bisnis
+* — Diagram Layanan/Informasi Bisnis
+* — Diagram Dekomposisi Fungsional
+* — Diagram Siklus Hidup Produk
+* — Diagram Sasaran/Tujuan/Layanan
+* — Diagram Kasus Penggunaan Bisnis
+* — Diagram Dekomposisi Organisasi
+* — Diagram Alir Proses
+* — Diagram peristiwa
+
+## 7.5 Pendekatan
+Arsitektur Bisnis adalah representasi holistik, pandangan bisnis multi-dimensi dari: kemampuan, pengiriman nilai end-to-end, informasi, dan struktur organisasi; dan hubungan antara pandangan bisnis dan strategi, produk, kebijakan, inisiatif, dan pemangku kepentingan.
+
+Arsitektur Bisnis menghubungkan elemen bisnis dengan tujuan bisnis dan elemen domain lainnya.
+
+### 7.5.1 Umum
+Pengetahuan tentang Arsitektur Bisnis adalah prasyarat untuk pekerjaan arsitektur di domain lain (Data, Aplikasi, Teknologi), dan oleh karena itu merupakan aktivitas arsitektur pertama yang perlu dilakukan, jika belum dipenuhi dalam proses organisasi lainnya (perencanaan perusahaan, perencanaan bisnis strategis, rekayasa ulang proses bisnis, dll.).
+
+Dalam istilah praktis, Arsitektur Bisnis juga sering diperlukan sebagai sarana untuk mendemonstrasikan nilai bisnis dari pekerjaan arsitektur selanjutnya kepada pemangku kepentingan utama, dan pengembalian investasi kepada pemangku kepentingan tersebut dari mendukung dan berpartisipasi dalam pekerjaan selanjutnya.
+
+Ruang lingkup pekerjaan di Tahap B terutama ditentukan oleh Visi Arsitektur sebagaimana ditetapkan di Tahap A. Strategi bisnis menentukan tujuan dan pendorong serta metrik untuk sukses, tetapi belum tentu bagaimana cara mencapainya. Itulah peran Arsitektur Bisnis, yang didefinisikan secara rinci di Fase B.
+
+Ini akan sangat tergantung pada lingkungan perusahaan. Dalam beberapa kasus, elemen kunci dari Arsitektur Bisnis dapat dilakukan dalam aktivitas lain; misalnya, misi perusahaan, visi, strategi, dan tujuan dapat didokumentasikan sebagai bagian dari beberapa strategi bisnis yang lebih luas atau kegiatan perencanaan perusahaan yang memiliki siklus hidupnya sendiri di dalam perusahaan.
+
+Dalam kasus seperti itu, mungkin ada kebutuhan untuk memverifikasi dan memperbarui strategi dan rencana bisnis yang saat ini didokumentasikan, dan/atau untuk menjembatani antara penggerak bisnis tingkat tinggi, strategi bisnis, dan sasaran di satu sisi, dan persyaratan bisnis spesifik yang relevan dengan upaya pengembangan arsitektur ini. Strategi bisnis biasanya menentukan apa yang harus dicapai — tujuan dan pendorong, dan metrik untuk sukses — tetapi bukan bagaimana cara mencapainya. Itulah peran Arsitektur Bisnis.
+
+Dalam kasus lain, sedikit atau tidak ada pekerjaan Arsitektur Bisnis yang mungkin telah dilakukan hingga saat ini. Dalam kasus seperti itu, akan ada kebutuhan bagi tim arsitektur untuk meneliti, memverifikasi, dan mendapatkan dukungan untuk tujuan dan proses bisnis utama yang didukung oleh arsitektur. Ini dapat dilakukan sebagai latihan berdiri bebas, baik sebelum pengembangan arsitektur, atau sebagai bagian dari Fase A.
+Dalam kedua kasus ini, teknik skenario bisnis (lihat TOGAF®Panduan Seri: Skenario Bisnis), atau metode lain yang menjelaskan persyaratan bisnis utama dan menunjukkan persyaratan teknis tersirat untuk arsitektur TI, dapat digunakan.
+
+Tujuan utamanya adalah menggunakan kembali materi yang ada sebanyak mungkin. Di lingkungan yang lebih matang secara arsitektur, akan ada Definisi Arsitektur yang ada, yang (semoga) akan dipertahankan sejak siklus pengembangan arsitektur terakhir. Jika ada Deskripsi Arsitektur, ini dapat digunakan sebagai titik awal, dan diverifikasi serta diperbarui jika perlu; lihat Bagian V,Bagian 35.4.1.
+
+Kumpulkan dan analisis hanya informasi yang memungkinkan dibuatnya keputusan berdasarkan informasi yang relevan dengan ruang lingkup upaya arsitektur ini. Jika upaya ini difokuskan pada definisi proses bisnis (kemungkinan baru), maka Fase B akan melibatkan banyak pekerjaan yang mendetail. Jika fokus lebih pada Arsitektur Target di domain lain (data/informasi, sistem aplikasi, infrastruktur) untuk mendukung Arsitektur Bisnis yang sudah ada secara esensial, maka penting untuk membangun gambaran lengkap di Fase B tanpa masuk ke detail yang tidak perlu.
+
+### 7.5.2 Mengembangkan Deskripsi Baseline
+Jika suatu perusahaan memiliki Deskripsi Arsitektur yang sudah ada, mereka harus digunakan sebagai dasar untuk Deskripsi Baseline. Masukan ini mungkin telah digunakan di Fase A dalam mengembangkan Visi Arsitektur, seperti peta kapabilitas bisnis atau rangkaian nilai inti seperti yang diperkenalkan diBagian 6.5.2, dan mungkin cukup untuk baseline ini.
+
+Alasan untuk memperbarui materi ini termasuk kehilangan kemampuan bisnis, aliran nilai baru, atau mengubah unit organisasi yang sebelumnya tidak dinilai dalam lingkup proyek Arsitektur Perusahaan.Bagian 7.5.3keBagian 7.5.5mengatasi penggunaan metode Arsitektur Bisnis inti untuk memodelkan Arsitektur Bisnis yang didorong oleh ruang lingkup strategi dari Fase A. Perhatikan bahwa menerapkan metode ini untuk mendorong fokus dan status target untuk pekerjaan arsitektur selanjutnya tidak berarti kerangka dasar dari Fase A, seperti peta kapabilitas bisnis perusahaan umum, perlu diubah tetapi diterapkan dengan cara yang didorong oleh ruang lingkup dan kebutuhan proyek Arsitektur Perusahaan tertentu.
+
+Jika tidak ada Deskripsi Arsitektur, informasi harus dikumpulkan dan model Arsitektur Bisnis dikembangkan.
+
+Apa pun ruang lingkup proyek tertentu, penting untuk menentukan apakah pandangan mendasar dari bisnis yang berubah atau penggunaan pandangan tersebut untuk menentukan ruang lingkup, prioritas, dan hubungan untuk proyek tertentu dalam kaitannya dengan sisa proyek. perusahaan
+
+### 7.5.3 Menerapkan Kemampuan Bisnis
+Peta kapabilitas bisnis yang ditemukan atau dikembangkan dalam fase Architecture Vision memberikan pandangan mandiri tentang bisnis yang independen dari struktur organisasi saat ini, proses bisnis, sistem dan aplikasi informasi, dan portofolio produk atau layanan lainnya. Kemampuan bisnis tersebut harus dipetakan kembali ke unit organisasi, aliran nilai, sistem informasi, dan rencana strategis dalam lingkup proyek Arsitektur Perusahaan. Pemetaan hubungan ini memberikan wawasan yang lebih luas tentang penyelarasan dan pengoptimalan masing-masing domain tersebut (lihat Pemetaan Hubungan dalam Panduan Grup Terbuka untuk Kemampuan Bisnis).
+
+Teknik analisis umum lainnya melibatkan pemetaan panas, yang dapat digunakan untuk menunjukkan rentang perspektif yang berbeda pada rangkaian kemampuan bisnis inti yang sama. Ini termasuk kematangan, keefektifan, kinerja, dan nilai atau biaya dari setiap kemampuan untuk bisnis. Atribut yang berbeda menentukan warna setiap kapabilitas pada peta kapabilitas bisnis (lihat Heat Mapping di The Open Group Guide to Business Capabilities).
+
+Misalnya, peta panas kematangan kapabilitas bisnis menunjukkan kematangan yang diinginkan sebagai hijau untuk kapabilitas tertentu, satu tingkat ke bawah sebagai kuning, dan dua atau lebih tingkat ke bawah sebagai merah. Warna lain mungkin menunjukkan status, seperti ungu yang menunjukkan kemampuan yang belum ada di perusahaan tetapi diinginkan, atau mungkin sebagai kemampuan yang terlalu banyak dana dan memiliki lebih banyak sumber daya daripada yang diperlukan. Analisis kesenjangan ini terkait langsung dengan proyek Arsitektur Perusahaan yang sedang berlangsung; kesenjangan hanya relevan dalam konteks kebutuhan bisnis dan memberikan fokus untuk lebih banyak pemetaan dalam fase ini atau prioritas untuk fase arsitektur selanjutnya.
+
+### 7.5.4 Menerapkan Aliran Nilai
+Aliran nilai memberikan konteks pemangku kepentingan yang berharga tentang mengapa organisasi membutuhkan kapabilitas bisnis, sementara kapabilitas bisnis menyediakan apa yang dibutuhkan organisasi agar tahap nilai tertentu berhasil.
+
+Mulailah dengan set awal model aliran nilai untuk bisnis yang didokumentasikan dalam fase Architecture Vision. Dalam lingkup proyek Arsitektur Perusahaan tertentu, jika luasnya cukup besar, mungkin ada kebutuhan untuk aliran nilai baru yang belum ada dalam repositori.
+
+Aliran nilai baru atau yang sudah ada dapat dianalisis dalam lingkup proyek melalui pemetaan panas (berdasarkan tahap aliran nilai) atau dengan mengembangkan kasus penggunaan di sekitar definisi aliran nilai yang lengkap (lihat Contoh Dasar di TOGAF®Panduan Serial: Value Streams). Sebuah proyek mungkin berfokus pada pemangku kepentingan tertentu, satu elemen dari nilai bisnis, atau menekankan beberapa tahapan di atas yang lain untuk mengembangkan persyaratan solusi yang lebih baik di fase selanjutnya.
+
+Manfaat paling substantif berasal dari pemetaan hubungan antara tahapan dalam aliran nilai dengan kapabilitas bisnis, kemudian melakukan analisis kesenjangan untuk kapabilitas (seperti pemetaan panas) dalam konteks nilai bisnis yang dicapai oleh aliran nilai untuk pemangku kepentingan tertentu (lihat Memetakan Value Streams ke Kemampuan Bisnis di TOGAF®Panduan Serial: Value Streams).
+
+### 7.5.5 Menerapkan Peta Organisasi
+Peta organisasi menunjukkan unit organisasi utama, mitra, dan kelompok pemangku kepentingan yang membentuk ekosistem perusahaan. Peta tersebut juga harus menggambarkan hubungan kerja antara entitas tersebut, berbeda dari bagan organisasi yang hanya menunjukkan hubungan pelaporan hierarkis. Peta biasanya digambarkan sebagai jaringan atau jaringan hubungan dan interaksi antara berbagai entitas bisnis (lihatOrganigraphs: Menggambar Bagaimana Perusahaan Sebenarnya Bekerja, oleh Mintzberg dan Van der Heyden, 1999).
+
+Unit bisnis adalah konsep utama yang digunakan untuk membuat peta organisasi. Sesuai dengan pandangan yang relatif tidak terbatas tentang apa yang dimaksud dengan perusahaan, perusahaan dapat menjadi satu unit bisnis untuk proyek yang sedang berjalan, dapat mencakup semua unit bisnis, atau juga termasuk pihak ketiga atau kelompok pemangku kepentingan lainnya. Interpretasi tergantung pada ruang lingkup upaya arsitektur.
+
+Peta ini adalah elemen kunci dari Arsitektur Bisnis karena memberikan konteks organisasi untuk seluruh upaya Arsitektur Perusahaan. Sementara pemetaan kapabilitas mengungkap apa yang dilakukan bisnis dan pemetaan arus nilai memaparkan bagaimana bisnis memberikan nilai kepada pemangku kepentingan tertentu, organisasi memetakan mengidentifikasi unit bisnis atau pihak ketiga yang memiliki atau menggunakan kapabilitas tersebut dan yang berpartisipasi dalam arus nilai.
+
+Diambil bersama dengan metode diBagian 7.5.3,Bagian 7.5.4, dan Panduan terkait, peta organisasi memberikan pemahaman tentang unit bisnis mana yang akan terlibat dalam upaya arsitektur, siapa dan kapan harus berbicara tentang persyaratan yang diberikan, dan bagaimana mengukur dampak dari berbagai keputusan.
+
+### 7.5.6 Menerapkan Teknik Pemodelan
+Teknik pemodelan dan pemetaan yang disediakan di sini adalah ekstensi yang mengimplementasikan kapabilitas bisnis, aliran nilai, dan peta organisasi yang dijelaskan di atas dalam Fase B ke dalam praktik bisnis. Mereka memperluas model operasi, yang merupakan representasi bagaimana organisasi beroperasi di berbagai domain untuk mencapai fungsinya (lihat Metode untuk Mengidentifikasi Peluang Penggunaan Ulang Proses untuk Meningkatkan Model Operasi, M. de Vries et al. ).
+
+Selain teknik yang dijelaskan di atas (peta kemampuan, aliran nilai, dan peta organisasi), berbagai teknik pemodelan lainnya dapat digunakan, jika dianggap sesuai. Misalnya:
+
+* **Model Aktivitas** (disebut juga Model Proses Bisnis) menjelaskan fungsi yang terkait dengan aktivitas bisnis perusahaan, pertukaran data dan/atau informasi antar aktivitas (pertukaran internal), dan pertukaran data dan/atau informasi dengan aktivitas lain yang berada di luar cakupan model (pertukaran eksternal)
+
+Model aktivitas bersifat hierarkis. Mereka menangkap aktivitas yang dilakukan dalam proses bisnis, dan ICOM (input, kontrol, output, dan mekanisme/sumber daya yang digunakan) dari aktivitas tersebut. Model aktivitas dapat dijelaskan dengan pernyataan eksplisit aturan bisnis, yang mewakili hubungan antar ICOM. Misalnya, aturan bisnis dapat menentukan siapa yang dapat melakukan apa dalam kondisi tertentu, kombinasi input dan kontrol yang diperlukan, serta output yang dihasilkan. Salah satu teknik pembuatan model aktivitas adalah teknik pemodelan IDEF (Integrated Computer Aided Manufacturing (ICAM) DEFinition).
+
+Object Management Group (OMG) telah mengembangkan Notasi Pemodelan Proses Bisnis™(BPMN™), standar untuk pemodelan proses bisnis yang menyertakan bahasa untuk menentukan proses bisnis, tugas/langkahnya, dan dokumen yang dihasilkan.
+
+* **Model Kasus Penggunaan** dapat menggambarkan proses bisnis atau fungsi sistem, tergantung pada fokus upaya pemodelan
+
+Model use-case menggambarkan proses bisnis suatu perusahaan dalam hal kasus penggunaan dan aktor yang sesuai dengan proses bisnis dan peserta organisasi (orang, organisasi, dll.). Model use case dijelaskan dalam diagram use case dan spesifikasi use case.
+
+* **Model Kelas** mirip dengan model data logis
+Sebuah model kelas menggambarkan informasi statis dan hubungan antara informasi. Model kelas juga menjelaskan perilaku informasional. Seperti banyak model lainnya, model ini juga dapat digunakan untuk memodelkan berbagai tingkat perincian. Bergantung pada maksud model, model kelas dapat mewakili entitas domain bisnis atau kelas implementasi sistem. Model domain bisnis mewakili informasi bisnis utama (kelas domain), karakteristik mereka (atribut), perilaku mereka (metode atau operasi), dan hubungan (sering disebut sebagai multiplisitas, menggambarkan berapa banyak kelas biasanya berpartisipasi dalam hubungan), dan kardinalitas ( menggambarkan partisipasi wajib atau pilihan dalam hubungan). Spesifikasi lebih lanjut menguraikan dan merinci informasi yang tidak dapat direpresentasikan dalam diagram kelas.
+
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/510cef9d-7bbe-433d-9f65-1e4f1f7601a7)
+Gambar 7-2 Diagram Kelas 
+
+Ketiga jenis model di atas dapat direpresentasikan dalam Unified Modelling Language™(UML®),  dan berbagai alat ada untuk menghasilkan model seperti itu.
+Sektor industri tertentu memiliki teknik pemodelan khusus untuk sektor yang bersangkutan. Misalnya, sektor Pertahanan menggunakan model berikut. Model-model ini harus digunakan dengan hati-hati, terutama jika lokasi dan pelaksanaan proses bisnis akan diubah dalam Arsitektur Bisnis visioner.
+
+* Itu **Diagram Konektivitas Node** menjelaskan lokasi bisnis (simpul), "needlines" di antara mereka, dan karakteristik informasi yang dipertukarkan
+
+Konektivitas node dapat dijelaskan pada tiga tingkatan: konseptual, logis, dan fisik. Setiap garis kebutuhan menunjukkan perlunya semacam transfer informasi antara dua node yang terhubung. Node dapat mewakili peran (misalnya, CIO), unit organisasi, lokasi atau fasilitas bisnis, dan sebagainya. Panah yang menunjukkan arah aliran informasi dianotasi untuk menjelaskan karakteristik data atau informasi — misalnya, konten, media, tingkat keamanan atau klasifikasi, ketepatan waktu, dan persyaratan untuk interoperabilitas sistem informasi.
+
+* Itu **Matriks Pertukaran Informasi** mendokumentasikan persyaratan pertukaran informasi untuk Arsitektur Perusahaan
+
+Persyaratan pertukaran informasi mengungkapkan hubungan di tiga entitas dasar (aktivitas, node bisnis dan elemennya, dan aliran informasi), dan fokus pada karakteristik pertukaran informasi, seperti kinerja dan keamanan. Mereka mengidentifikasi siapa yang bertukar informasi apa dengan siapa, mengapa informasi itu diperlukan, dan dengan cara apa.
+
+### 7.5.7 Repositori Arsitektur
+Sebagai bagian dari Fase B, tim arsitektur perlu mempertimbangkan sumber daya Arsitektur Bisnis relevan apa yang tersedia dari Repositori Arsitektur (lihat Bagian V,Bab 37), secara khusus:
+
+1. Model referensi industri yang relevan dengan sektor industri organisasi
+Ini adalah "Arsitektur Industri", dalam istilah Enterprise Continuum. Mereka diadakan di Perpustakaan Referensi dari Architecture Repository (lihat Bagian V,Bagian 37.3). Misalnya:
+
+* Grup Manajemen Objek (OMG) — www.omg.org — memiliki sejumlah Gugus Tugas Domain vertikal yang mengembangkan model referensi industri yang relevan dengan domain vertikal tertentu seperti Kesehatan, Transportasi, Keuangan, dll.
+* Forum TM — www.tmforum.org — telah mengembangkan model referensi terperinci yang relevan dengan industri Telekomunikasi
+* Departemen dan lembaga pemerintah di berbagai negara memiliki model referensi dan kerangka kerja yang diamanatkan untuk digunakan, dimaksudkan untuk mendorong integrasi dan interoperabilitas lintas departemen
+Contohnya adalah Model Referensi Bisnis Arsitektur Perusahaan Federal, yang merupakan kerangka kerja berbasis fungsi untuk menggambarkan operasi bisnis Pemerintah Federal yang independen dari lembaga yang menjalankannya.
+* Arsitektur Referensi IT4IT menyediakan Rantai Nilai TI tingkat tinggi yang dapat digunakan dalam segmen TI arsitektur Anda
+Arsitektur Referensi Level 1 IT4IT dapat digunakan untuk memandu pembuatan Peta Kemampuan Bisnis untuk segmen TI.
 
 
+2. Tampilan Arsitektur Bisnis khusus perusahaan (peta kemampuan, peta aliran nilai, peta organisasi, dll.)
+3. Blok bangunan khusus perusahaan (komponen proses, aturan bisnis, deskripsi pekerjaan, dll.)
+4. Standar yang berlaku
+
+***
+# Bab 8
+# Fase C: Arsitektur Sistem Informasi
+Bab ini menjelaskan Arsitektur Sistem Informasi untuk proyek arsitektur, termasuk pengembangan Arsitektur Data danArsitektur  Aplikasi.
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/7368aa24-77d1-46d4-8b7a-6e3d47dc0104)
+
+## 8.1 Tujuan (Objectives)
+Tujuan Fase C adalah untuk:
+* Mengembangkan Arsitektur Sistem Informasi Sasaran, menjelaskan bagaimana Arsitektur Sistem Informasi perusahaan akan memungkinkan Arsitektur Bisnis dan Visi Arsitektur, dengan cara yang membahas Pernyataan Kerja Arsitektur dan perhatian pemangku kepentingan
+* Mengidentifikasi calon komponen Peta Jalan Arsitektur berdasarkan kesenjangan antara Arsitektur Baseline dan Sistem Informasi Sasaran (Data dan Aplikasi).
 
 
+## 8.2 Pendekatan (Approach)
+Fase C melibatkan beberapa kombinasi Arsitektur Data dan Aplikasi, dalam urutan apa pun. Advokat ada untuk kedua urutan. Misalnya, karya Steven SpewakPerencanaan Arsitektur Perusahaan (EAP)merekomendasikan pendekatan berbasis data.
+
+Di sisi lain, sistem aplikasi utama — seperti untuk Perencanaan Sumber Daya Perusahaan (ERP), Manajemen Hubungan Pelanggan (CRM), dll. — sering menyediakan kombinasi infrastruktur teknologi dan logika aplikasi bisnis, dan beberapa organisasi menggunakan sistem berbasis aplikasi pendekatan, dimana mereka mengenali aplikasi kunci tertentu sebagai pembentuk dasar inti dari proses bisnis mission-critical, dan mengambil implementasi dan integrasi dari aplikasi inti tersebut sebagai fokus utama dari upaya arsitektur (masalah integrasi sering merupakan tantangan utama).
+
+Deskripsi terperinci untuk Fase C diberikan secara terpisah u ntuk setiap domain arsitektur:
+* Fase C: Arsitektur Sistem Informasi — Arsitektur Data (lihat Bab 9)
+* Fase C: Arsitektur Sistem Informasi — Arsitektur Aplikasi (lihat Bab 10)
+
+***
+# Bab 9
+# Fase C: Arsitektur Sistem Informasi — Arsitektur Data
+Bab ini menjelaskan bagian Arsitektur Data dari Fase C.
+## 9.1 Tujuan (Objectives)
+Tujuan dari bagian Arsitektur Data dari Fase C adalah untuk:
+* Mengembangkan Arsitektur Data Target yang memungkinkan Arsitektur Bisnis dan Visi Arsitektur, dengan cara yang membahas Pernyataan Kerja Arsitektur dan perhatian pemangku kepentingan
+* Identifikasi calon komponen Roadmap Arsitektur berdasarkan kesenjangan antara Baseline dan Target Data Architectures
+
+## 9.2 Masukan (Inputs)
+Bagian ini mendefinisikan input ke Fase C (Arsitektur Data).
+
+### 9.2.1 Bahan Referensi di Luar Perusahaan (Reference Materials External to the Enterprise)
+* Bahan referensi arsitektur (lihat Bagian IV,Bagian 32.2.5)
+
+### 9.2.2 Input Non-Arsitektural (Non-Architectural Inputs)
+* Permintaan Pekerjaan Arsitektur (lihat Bagian IV,Bagian 32.2.17)
+* Penilaian Kemampuan (lihat Bagian IV,Bagian 32.2.10)
+* Rencana Komunikasi (lihat Bagian IV,Bagian 32.2.12)
+
+### 9.2.3 Input Arsitektur (Architectural Inputs)
+* Model Organisasi untuk Arsitektur Perusahaan (lihat Bagian IV,Bagian 32.2.16), termasuk:
+1. Lingkup organisasi yang terkena dampak
+2. Penilaian kematangan, kesenjangan, dan pendekatan resolusi
+3. Peran dan tanggung jawab untuk tim arsitektur
+4. Kendala pada pekerjaan arsitektur
+5. Kebutuhan anggaran
+6. Strategi tata kelola dan dukungan
+
+* Kerangka Kerja Arsitektur yang Disesuaikan (lihat Bagian IV,Bagian 32.2.21, di halaman 363), termasuk: — Metode arsitektur yang disesuaikan
+1. Konten arsitektur yang disesuaikan (kiriman dan artefak)
+2. Alat yang dikonfigurasi dan digunakan
+
+* Prinsip data (lihat Bagian III,Bagian 20.6.2), jika ada
+* Pernyataan Pekerjaan Arsitektur (lihat Bagian IV,Bagian 32.2.20)
+* Visi Arsitektur (lihat Bagian IV,Bagian 32.2.8)
+* Repositori Arsitektur (lihat Bagian IV,Bagian 32.2.5), termasuk:
+1. Blok bangunan yang dapat digunakan kembali (khususnya, definisi data saat ini)
+2. Model referensi yang tersedia untuk umum
+3. Model referensi khusus organisasi
+4. Standar organisasi
+
+* Draf Dokumen Definisi Arsitektur (lihat Bagian IV,Bagian 32.2.3), termasuk: 
+1. Arsitektur Bisnis Dasar, Versi 1.0 (terperinci), jika sesuai
+2. Arsitektur Bisnis Target, Versi 1.0 (detail)
+3. Arsitektur Data Dasar, Versi 0.1, jika tersedia
+4. Arsitektur Data Target, Versi 0.1, jika tersedia
+5. Arsitektur Aplikasi Baseline, Versi 1.0 (detail) atau Versi 0.1 (Visi) 
+6. Arsitektur Aplikasi Target, Versi 1.0 (detail) atau Versi 0.1 (Visi) 
+7. Arsitektur Teknologi Baseline, Versi 0.1 (Visi)
+8. Arsitektur Teknologi Target, Versi 0.1 (Visi)
+
+* Draf Spesifikasi Persyaratan Arsitektur (lihat Bagian IV,Bagian 32.2.6), termasuk: 
+1. Hasil analisis kesenjangan (dari Arsitektur Bisnis)
+2. Persyaratan teknis yang relevan yang akan diterapkan pada fase ini
+
+* Komponen Arsitektur Bisnis dari Roadmap Arsitektur (lihat Bagian IV,Bagian 32.2.7)
+
+## 9.3 Langkah (Steps)
+Tingkat detail yang dibahas dalam Fase C akan bergantung pada ruang lingkup dan tujuan dari upaya arsitektur secara keseluruhan.
+
+Blok penyusun data baru yang diperkenalkan sebagai bagian dari upaya ini perlu didefinisikan secara rinci selama Fase C. Blok penyusun data yang ada untuk dibawa dan didukung di lingkungan target mungkin sudah cukup ditentukan dalam pekerjaan arsitektur sebelumnya; tetapi, jika tidak, mereka juga perlu ditentukan di Fase C.
+
+Urutan langkah-langkah dalam fase ini serta waktu dimulai dan diselesaikan secara formal harus disesuaikan dengan situasi yang ada sesuai dengan Tata Kelola Arsitektur yang ditetapkan. Secara khusus, tentukan apakah dalam situasi ini tepat untuk melakukan pengembangan Baseline Description atau Target Architecture terlebih dahulu, seperti yang dijelaskan pada Bagian III,Bab 18.
+
+Semua aktivitas yang telah dimulai dalam langkah-langkah ini harus ditutup selama langkah Finalisasi Arsitektur Data (lihatBagian 9.3.8). Dokumentasi yang dihasilkan dari langkah-langkah ini harus dipublikasikan secara formal dalam langkah Buat Dokumen Definisi Arsitektur (lihatBagian 9.3.9).
+
+Langkah-langkah dalam Fase C (Arsitektur Data) adalah sebagai berikut:
+* Pilih model referensi, sudut pandang, dan alat (melihat Bagian 9.3.1)
+* Mengembangkan Deskripsi Arsitektur Data Baseline (lihat Bagian 9.3.2)
+* Mengembangkan Deskripsi Arsitektur Data Target (lihat Bagian 9.3.3)
+* Lakukan analisis kesenjangan (lihat Bagian 9.3.4)
+* Tentukan kandidat komponen roadmap (lihat Bagian 9.3.5)
+* Selesaikan dampak di Lanskap Arsitektur (lihat Bagian 9.3.6)
+* Lakukan tinjauan pemangku kepentingan formal (lihat Bagian 9.3.7)
+* Finalisasi Arsitektur Data (lihat Bagian 9.3.8)
+* Buat Dokumen Definisi Arsitektur (lihat Bagian 9.3.9)
+
+### 9.3.1 Memilih Model Referensi, Sudut Pandang, dan Alat (Select Reference Models, Viewpoints, and Tools)
+Tinjau dan validasi (atau hasilkan, jika perlu) kumpulan prinsip data. Ini biasanya akan menjadi bagian dari seperangkat Prinsip Arsitektur yang menyeluruh. Panduan untuk mengembangkan dan menerapkan prinsip, dan kumpulan sampel prinsip data, diberikan di Bagian III,Bab 20.
+
+Pilih sumber daya Arsitektur Data yang relevan (model referensi, pola, dll.) berdasarkan penggerak bisnis, pemangku kepentingan, masalah, dan Arsitektur Bisnis.
+
+Pilih sudut pandang Arsitektur Data yang relevan (misalnya, pemangku kepentingan data — badan pengatur, pengguna, generator, subjek, auditor, dll.; berbagai dimensi waktu — waktu nyata, periode pelaporan, digerakkan oleh peristiwa, dll.; lokasi; proses bisnis ); yaitu, hal-hal yang akan memungkinkan arsitek mendemonstrasikan bagaimana perhatian pemangku kepentingan ditangani dalam Arsitektur Data.
+
+Identifikasi alat dan teknik yang sesuai (termasuk formulir) yang akan digunakan untuk pengambilan data, pemodelan, dan analisis, terkait dengan sudut pandang yang dipilih. Bergantung pada tingkat kecanggihan yang dijamin, ini dapat terdiri dari dokumen atau spreadsheet sederhana, atau alat dan teknik pemodelan yang lebih canggih seperti model manajemen data, model data, dll.
+
+Contoh teknik pemodelan data adalah:
+* Diagram entitas-hubungan
+* Diagram kelas
+
+#### 9.3.1.1 Menentukan Keseluruhan Proses Pemodelan (Determine Overall Modeling Process)
 
 
 
@@ -1747,6 +2030,8 @@ Jika sesuai, gunakan laporan dan/atau grafik yang dihasilkan oleh alat pemodelan
 
 
 ***
+
+
 
 
 # Referenced Documents
