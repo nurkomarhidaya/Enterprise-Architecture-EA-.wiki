@@ -2133,6 +2133,65 @@ Identifikasi area mana pun di mana Arsitektur Aplikasi (jika dihasilkan pada tit
 Jika dampaknya signifikan, mungkin tepat untuk melakukan iterasi singkat Arsitektur Aplikasi pada saat ini.
 Identifikasi kendala apa pun pada Arsitektur Teknologi yang akan dirancang, perbaiki Arsitektur Data yang diusulkan hanya jika perlu.
 
+### 9.3.8 Finalisasi Arsitektur Data
+* Pilih standar untuk setiap blok penyusun, gunakan kembali sebanyak mungkin dari model referensi yang dipilih dari Repositori Arsitektur
+* Sepenuhnya mendokumentasikan setiap blok bangunan
+* Melakukan pemeriksaan silang akhir dari keseluruhan arsitektur terhadap persyaratan bisnis; mendokumentasikan alasan untuk keputusan blok bangunan dalam dokumen arsitektur
+* Mendokumentasikan laporan ketertelusuran persyaratan akhir
+* Dokumentasikan pemetaan akhir arsitektur dalam Architecture Repository; dari blok bangunan yang dipilih, identifikasi yang mungkin digunakan kembali, dan publikasikan melalui Repositori Arsitektur
+* Finalisasi semua produk kerja, seperti analisis kesenjangan
+
+### 9.3.9 Buat Dokumen Definisi Arsitektur
+Dokumentasikan alasan untuk membuat keputusan blok dalam Dokumen Definisi Arsitektur.
+Persiapkan bagian Arsitektur Data dari Dokumen Definisi Arsitektur, yang terdiri dari beberapa atau semua:
+
+* Model data bisnis
+* Model data logis
+* Model proses pengelolaan data
+* Matriks Entitas Data/Fungsi Bisnis
+* Persyaratan interoperabilitas data (misalnya, skema XML, kebijakan keamanan)
+* Jika sesuai, gunakan laporan dan/atau grafik yang dihasilkan oleh alat pemodelan untuk mendemonstrasikan tampilan utama arsitektur; mengarahkan dokumen untuk ditinjau oleh pemangku kepentingan yang relevan, dan memasukkan umpan balik
+
+## 9.4 Keluaran (Outputs)
+Keluaran Fase C (Arsitektur Data) dapat mencakup, tetapi tidak terbatas pada:
+1. Versi pengiriman fase Architecture Vision yang disempurnakan dan diperbarui, jika berlaku:
+* — Pernyataan Karya Arsitektur (lihat Bagian IV,Bagian 32.2.20), diperbarui jika perlu
+* — Prinsip data yang divalidasi (lihat Bagian III,Bagian 20.6.2), atau prinsip data baru (jika dihasilkan di sini)
+
+2. Draf Dokumen Definisi Arsitektur (lihat Bagian IV,Bagian 32.2.3), termasuk:  
+— Arsitektur Data Dasar, Versi 1.0, jika sesuai
+— Arsitektur Data Target, Versi 1.0
+1. — Model data bisnis
+1. — Model data logis
+1. — Model proses pengelolaan data
+1. — Matriks Entitas Data/Fungsi Bisnis
+— Tampilan yang sesuai dengan sudut pandang yang dipilih yang 
+
+
+3. Draf Spesifikasi Persyaratan Arsitektur (lihat Bagian IV,Bagian 32.2.6), termasuk persyaratan Arsitektur Data seperti:
+* — Hasil analisis kesenjangan
+* — Persyaratan interoperabilitas data
+* — Persyaratan teknis yang relevan yang akan diterapkan pada evolusi siklus pengembangan arsitektur ini
+* — Kendala pada Arsitektur Teknologi yang akan dirancang
+* — Persyaratan bisnis yang diperbarui, jika sesuai
+* — Persyaratan aplikasi yang diperbarui, jika sesuai
+
+
+4. Komponen Arsitektur Data dari Roadmap Arsitektur (lihat Bagian IV,Bagian 32.2.7) Keluaran dapat mencakup beberapa atau semua hal berikut:
+5. Katalog:
+* — Katalog Entitas Data/Komponen Data
+6. Matriks:
+* — Matriks Entitas Data/Fungsi Bisnis
+* — Matriks Aplikasi/Data
+
+7. Diagram:
+* — Diagram Data Konseptual
+* — Diagram Data Logis
+* — Diagram Diseminasi Data
+* — Diagram Keamanan Data
+* — Diagram Migrasi Data
+* — Diagram Siklus Hidup Data
+
 
 
 
