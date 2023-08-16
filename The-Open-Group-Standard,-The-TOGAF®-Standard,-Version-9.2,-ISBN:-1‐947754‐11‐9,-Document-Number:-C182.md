@@ -2644,6 +2644,17 @@ Proses pemilihan produk dapat terjadi dalam fase Arsitektur Teknologi di mana pr
 Jika pemilihan produk menyimpang dari standar yang ada, melibatkan upaya yang signifikan, atau berdampak luas, aktivitas ini harus ditandai sebagai peluang dan ditangani melalui fase Peluang & Solusi.
 
 
+#### 11.3.1.2 Mengidentifikasi Katalog Blok Bangunan Teknologi yang Diperlukan
+Katalog adalah inventaris aset inti bisnis. Katalog bersifat hierarkis dan menangkap komposisi entitas metamodel dan juga dekomposisi di seluruh entitas model terkait (misalnya, layanan teknologi→komponen teknologi logis→komponen teknologi fisik).
+
+Katalog membentuk bahan mentah untuk pengembangan matriks dan diagram dan juga bertindak sebagai sumber utama untuk mengelola bisnis dan kapabilitas TI.
+
+Arsitektur Teknologi harus membuat katalog teknologi sebagai berikut:
+* Berdasarkan katalog teknologi yang ada dan analisis aplikasi yang dilakukan pada fase Arsitektur Aplikasi, kumpulkan daftar produk yang digunakan
+* Jika persyaratan yang diidentifikasi dalam Arsitektur Aplikasi tidak dipenuhi oleh produk yang ada, perpanjang daftar produk dengan memeriksa produk yang tersedia di pasar yang menyediakan fungsionalitas dan memenuhi standar yang diperlukan
+* Mengklasifikasikan produk terhadap taksonomi yang dipilih jika sesuai, memperluas model seperlunya agar sesuai dengan klasifikasi produk teknologi yang digunakan
+* Jika standar teknologi saat ini ada, terapkan ini ke katalog komponen teknologi untuk mendapatkan pandangan dasar tentang kepatuhan terhadap standar teknologi
+
 
 
 
