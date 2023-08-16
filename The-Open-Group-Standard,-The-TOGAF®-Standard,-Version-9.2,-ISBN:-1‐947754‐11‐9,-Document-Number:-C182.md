@@ -2159,13 +2159,13 @@ Keluaran Fase C (Arsitektur Data) dapat mencakup, tetapi tidak terbatas pada:
 * — Prinsip data yang divalidasi (lihat Bagian III,Bagian 20.6.2), atau prinsip data baru (jika dihasilkan di sini)
 
 2. Draf Dokumen Definisi Arsitektur (lihat Bagian IV,Bagian 32.2.3), termasuk:  
-— Arsitektur Data Dasar, Versi 1.0, jika sesuai
-— Arsitektur Data Target, Versi 1.0
+* — Arsitektur Data Dasar, Versi 1.0, jika sesuai
+* — Arsitektur Data Target, Versi 1.0
 1. — Model data bisnis
 1. — Model data logis
 1. — Model proses pengelolaan data
 1. — Matriks Entitas Data/Fungsi Bisnis
-— Tampilan yang sesuai dengan sudut pandang yang dipilih yang 
+* — Tampilan yang sesuai dengan sudut pandang yang dipilih yang 
 
 
 3. Draf Spesifikasi Persyaratan Arsitektur (lihat Bagian IV,Bagian 32.2.6), termasuk persyaratan Arsitektur Data seperti:
