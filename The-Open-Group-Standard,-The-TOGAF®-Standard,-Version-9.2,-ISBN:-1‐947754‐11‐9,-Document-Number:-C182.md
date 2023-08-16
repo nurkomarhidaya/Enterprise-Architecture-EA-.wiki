@@ -2192,11 +2192,64 @@ Keluaran Fase C (Arsitektur Data) dapat mencakup, tetapi tidak terbatas pada:
 * — Diagram Migrasi Data
 * — Diagram Siklus Hidup Data
 
+## 9.5 Pendekatan (Approach)
+### 9.5.1 Pertimbangan Utama untuk Arsitektur Data
+#### 9.5.1.1 Manajemen Data
+Ketika sebuah perusahaan telah memilih untuk melakukan transformasi arsitektur skala besar, penting untuk memahami dan mengatasi masalah manajemen data. Pendekatan terstruktur dan komprehensif untuk manajemen data memungkinkan penggunaan data yang efektif untuk memanfaatkan keunggulan kompetitifnya.
+Pertimbangan meliputi:
 
+* Definisi yang jelas tentang komponen aplikasi mana dalam lanskap yang akan berfungsi sebagai sistem pencatatan atau referensi untuk data master perusahaan
+* Apakah akan ada standar perusahaan yang harus diadopsi oleh semua komponen aplikasi, termasuk paket perangkat lunak?
+* (Pada dasarnya, paket bisa bersifat preskriptif tentang model data dan mungkin tidak fleksibel.)
+* Memahami dengan jelas bagaimana entitas data digunakan oleh fungsi, proses, dan layanan bisnis
+* Pahami dengan jelas bagaimana dan di mana entitas data perusahaan dibuat, disimpan, dipindahkan, dan dilaporkan
+* Bagaimana tingkat dan kompleksitas transformasi data yang diperlukan untuk mendukung kebutuhan pertukaran informasi antar aplikasi?
+* Apa persyaratan untuk perangkat lunak dalam mendukung integrasi data dengan pelanggan dan pemasok perusahaan (misalnya, penggunaan alat ETL selama migrasi data, alat pembuatan profil data untuk mengevaluasi kualitas data, dll.)?
 
+#### 9.5.1.2 Migrasi Data
+Saat aplikasi yang ada diganti, akan ada kebutuhan penting untuk memigrasikan data (master, transaksional, dan referensi) ke aplikasi baru. Arsitektur Data harus mengidentifikasi persyaratan migrasi data dan juga memberikan indikator tingkat transformasi, penyiangan, dan pembersihan yang akan diperlukan untuk menyajikan data dalam format yang memenuhi persyaratan dan batasan aplikasi target. Tujuannya agar aplikasi target memiliki data berkualitas saat diisi. Pertimbangan utama lainnya adalah untuk memastikan bahwa definisi data umum di seluruh perusahaan dibuat untuk mendukung transformasi.
+
+#### 9.5.1.3 Tata Kelola Data
+Pertimbangan tata kelola data memastikan bahwa perusahaan memiliki dimensi yang diperlukan untuk memungkinkan transformasi, sebagai berikut:
+* Struktur (Structure): dimensi ini berkaitan dengan apakah perusahaan memiliki struktur organisasi yang diperlukan dan badan standar untuk mengelola aspek entitas data dari transformasi
+* Sistem manajemen (Management System): di sini perusahaan harus memiliki sistem manajemen yang diperlukan dan program terkait data untuk mengelola aspek tata kelola entitas data di sepanjang siklus hidupnya
+* Rakyat (People): dimensi ini membahas keterampilan dan peran terkait data apa yang dibutuhkan perusahaan untuk transformasi
+
+Jika perusahaan kekurangan sumber daya dan keterampilan tersebut, perusahaan harus mempertimbangkan untuk memperoleh keterampilan penting tersebut atau melatih sumber daya internal yang ada untuk memenuhi persyaratan melalui program pembelajaran yang terdefinisi dengan baik.
+
+### 9.5.2 Repositori Arsitektur
+Sebagai bagian dari fase ini, tim arsitektur perlu mempertimbangkan sumber daya Arsitektur Data relevan apa yang tersedia di Repositori Arsitektur * organisasi (lihat Bagian V,Bab 37), khususnya, model data umum yang relevan dengan sektor "vertikal" industri organisasi. Misalnya:
+* Energistik®— Standar Pertukaran Data untuk Industri Hulu Minyak & Gas (Energistics®—Data Exchange Standards for the Upstream Oil & Gas Industry)
+* Model Pertukaran Informasi Nasional (Pemerintah AS) (National Information Exchange Model (US Government))
+* Model Data Operasional ARTS dan Model Gudang Data ARTS (Ritel) (The ARTS Operational Data Model and the ARTS Data Warehouse Model (Retail))
 
 ***
+# Bab 10
+# Fase C: Arsitektur Sistem Informasi — Arsitektur Aplikasi
+       (_Information Systems Architectures — Application Architecture_)
 
+Bab ini menjelaskan bagian Arsitektur Aplikasi dari Fase C.
+
+## 10.1 Tujuan
+Tujuan dari bagian Arsitektur Aplikasi dari Fase C adalah untuk:
+* Mengembangkan Arsitektur Aplikasi Target yang memungkinkan Arsitektur Bisnis dan Visi Arsitektur, dengan cara yang membahas Pernyataan Kerja Arsitektur dan perhatian pemangku kepentingan
+* Identifikasi calon komponen Roadmap Arsitektur berdasarkan kesenjangan antara Baseline dan Arsitektur Aplikasi Target
+
+
+## 10.2 Masukan
+Bagian ini mendefinisikan input ke Fase C (Arsitektur Aplikasi).
+
+### 10.2.1 Bahan Referensi di Luar Perusahaan
+* Bahan referensi arsitektur (lihat Bagian IV,Bagian 32.2.5)
+
+### 10.2.2 Input Non-Arsitektural
+* Permintaan Pekerjaan Arsitektur (lihat Bagian IV,Bagian 32.2.17)
+* Penilaian Kemampuan (lihat Bagian IV,Bagian 32.2.10)
+* Rencana Komunikasi (lihat Bagian IV,Bagian 32.2.12)
+
+### 10.2.3 Input Arsitektur
+
+***
 
 
 
