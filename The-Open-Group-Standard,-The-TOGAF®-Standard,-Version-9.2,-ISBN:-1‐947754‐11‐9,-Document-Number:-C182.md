@@ -2776,6 +2776,32 @@ Persiapkan bagian teknologi dari Dokumen Definisi Arsitektur, yang terdiri dari 
 Jika sesuai, gunakan laporan dan/atau grafik yang dihasilkan oleh alat pemodelan untuk mendemonstrasikan tampilan utama arsitektur. Rutekan dokumen untuk ditinjau oleh pemangku kepentingan terkait, dan gabungkan umpan balik.
 
 ## 11.4 Keluaran
+Keluaran Fase D dapat mencakup, tetapi tidak terbatas pada:
+1. Versi pengiriman fase Architecture Vision yang disempurnakan dan diperbarui, jika berlaku:
+* — Pernyataan Karya Arsitektur (lihat Bagian IV,Bagian 32.2.20), diperbarui jika perlu 
+* — Prinsip teknologi yang divalidasi, atau prinsip teknologi baru (jika dihasilkan di sini)
+
+2. Draf Dokumen Definisi Arsitektur (lihat Bagian IV,Bagian 32.2.3), termasuk: 
+* — Arsitektur Teknologi Target, Versi 1.0 (detail), termasuk:
+> *  Komponen Teknologi dan hubungannya dengan sistem informasi
+> *  Platform teknologi dan penguraiannya, menunjukkan kombinasi teknologi yang diperlukan untuk mewujudkan "tumpukan" teknologi tertentu
+> *  Lingkungan dan lokasi — pengelompokan teknologi yang diperlukan ke dalam lingkungan komputasi (misalnya, pengembangan, produksi)
+> *  Beban pemrosesan yang diharapkan dan distribusi beban di seluruh komponen teknologi
+> *  Komunikasi fisik (jaringan).
+> *  Spesifikasi perangkat keras dan jaringan
+* — Arsitektur Teknologi Dasar, Versi 1.0 (terperinci), jika sesuai 
+* — Tampilan yang sesuai dengan sudut pandang yang dipilih yang menangani masalah 
+     pemangku kepentingan utama
+
+3. Draf Spesifikasi Persyaratan Arsitektur (lihat Bagian IV,Bagian 32.2.6), termasuk persyaratan Arsitektur Teknologi seperti:
+4. Komponen Arsitektur Teknologi dari Roadmap Arsitektur (lihat Bagian IV,Bagian 32.2.7)
+
+Output dapat mencakup beberapa atau semua hal berikut:
+Katalog:
+Matriks:
+Diagram:
+
+
 
 
 
