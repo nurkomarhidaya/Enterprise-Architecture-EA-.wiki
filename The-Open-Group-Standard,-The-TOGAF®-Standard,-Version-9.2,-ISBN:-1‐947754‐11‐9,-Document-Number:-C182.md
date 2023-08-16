@@ -3192,15 +3192,58 @@ Ada beberapa masalah yang akan dibahas dalam kegiatan ini:
 * Kriteria Evaluasi Kinerja digunakan oleh manajer portofolio dan kemampuan untuk menyetujui dan memantau kemajuan transformasi arsitektur
 * Kriteria Pengembalian Investasi harus dirinci dan ditandatangani oleh berbagai pemangku kepentingan eksekutif
 * Nilai bisnis harus didefinisikan serta teknik, seperti rantai nilai, yang akan digunakan untuk menggambarkan peran dalam mencapai hasil bisnis yang nyata
-
-Nilai bisnis akan digunakan oleh manajer portofolio dan kapabilitas untuk mengalokasikan sumber daya dan, dalam kasus di mana ada pengurangan, nilai bisnis dalam kaitannya dengan pengembalian investasi dapat digunakan untuk menentukan apakah suatu upaya berlanjut, ditunda, atau dibatalkan.
-* Faktor Kesuksesan Kritis (CSF) harus ditetapkan untuk menentukan keberhasilan suatu proyek dan/atau peningkatan proyek
-
-Ini akan memberikan manajer dan pelaksana dengan ukuran seperti apa yang merupakan implementasi yang sukses.
-* Ukuran Efektivitas (MOE) seringkali merupakan kriteria kinerja dan banyak perusahaan memasukkannya ke dalam CSF
-
-Jika mereka diperlakukan secara terpisah, harus jelas bagaimana kriteria ini dikelompokkan.
+> Nilai bisnis akan digunakan oleh manajer portofolio dan kapabilitas untuk mengalokasikan sumber daya dan, dalam kasus di mana ada pengurangan, nilai bisnis dalam kaitannya dengan pengembalian investasi dapat digunakan untuk menentukan apakah suatu upaya berlanjut, ditunda, atau dibatalkan.
+* Faktor Kesuksesan Kritis (_Critical Success Factors_)(CSF) harus ditetapkan untuk menentukan keberhasilan suatu proyek dan/atau peningkatan proyek
+> Ini akan memberikan manajer dan pelaksana dengan ukuran seperti apa yang merupakan implementasi yang sukses.
+* Ukuran Efektivitas (_Measures of Effectiveness_) (MOE) seringkali merupakan kriteria kinerja dan banyak perusahaan memasukkannya ke dalam CSF
+> Jika mereka diperlakukan secara terpisah, harus jelas bagaimana kriteria ini dikelompokkan.
 * Kesesuaian Strategis berdasarkan Arsitektur Perusahaan secara keseluruhan (semua tingkatan) akan menjadi faktor penting untuk memungkinkan persetujuan proyek atau inisiatif baru dan untuk menentukan nilai dari setiap hasil kerja.
+
+Gunakan paket pekerjaan sebagai dasar untuk mengidentifikasi proyek yang akan di Implementasi dan Rencana Migrasi. Proyek yang teridentifikasi akan sepenuhnya dikembangkan dalam langkah lain di Fase F. Proyek, dan peningkatan proyek, mungkin memerlukan penyesuaian Peta Jalan Arsitektur dan Dokumen Definisi Arsitektur.
+
+Risiko kemudian harus ditetapkan ke proyek dan peningkatan proyek dengan menggabungkan risiko yang diidentifikasi dalam Matriks Kesenjangan, Solusi, dan Ketergantungan Konsolidasi (dari Fase E).
+Perkirakan nilai bisnis untuk setiap proyek dengan menggunakan Teknik Penilaian Nilai Bisnis (lihat Bagian III,Bagian 24.5).
+
+### 13.3.3 Perkiraan Kebutuhan Sumber Daya, Waktu Proyek, dan Kendaraan Ketersediaan/Pengiriman
+
+Langkah ini menentukan sumber daya dan waktu yang diperlukan untuk setiap proyek dan kenaikannya serta memberikan perkiraan biaya awal. Biaya harus dipecah menjadi modal (untuk menciptakan kemampuan) dan operasi dan pemeliharaan (untuk menjalankan dan mempertahankan kemampuan). Peluang harus diidentifikasi di mana biaya yang terkait dengan penyampaian kemampuan baru dan/atau lebih baik dapat diimbangi dengan penonaktifan sistem yang ada. Tetapkan sumber daya yang diperlukan untuk setiap aktivitas dan kumpulkan pada peningkatan proyek dan tingkat proyek
+
+### 13.3.4 Memprioritaskan Proyek Migrasi melalui Pelaksanaan Penilaian Biaya/Manfaat dan Validasi Risiko
+Prioritaskan proyek dengan memastikan nilai bisnis mereka terhadap biaya pengirimannya. Pendekatannya adalah pertama-tama menentukan, sejelas mungkin, manfaat bersih dari semua SBB yang disampaikan oleh proyek, dan kemudian memverifikasi bahwa risikonya telah dimitigasi dan diperhitungkan secara efektif. Setelah itu, tujuannya adalah untuk mendapatkan konsensus yang diperlukan untuk membuat daftar prioritas proyek yang akan memberikan dasar untuk alokasi sumber daya.
+
+Penting untuk menemukan semua biaya, dan untuk memastikan bahwa pembuat keputusan memahami manfaat bersih dari waktu ke waktu.
+Tinjau risiko untuk memastikan bahwa risiko hasil proyek telah dikurangi sebanyak mungkin. Daftar proyek kemudian diperbarui dengan komentar terkait risiko.
+
+Mintalah para pemangku kepentingan menyepakati prioritas proyek. Kriteria prioritas akan menggunakan unsur-unsur yang diidentifikasi dalam pembuatan draf Roadmap Arsitektur di Fase E serta yang berkaitan dengan agenda masing-masing pemangku kepentingan. Perhatikan bahwa proyek dapat memperoleh prioritas tinggi jika memberikan hasil kritis di jalur menuju beberapa manfaat besar, bahkan jika manfaat langsung dari proyek itu sendiri kecil.
+
+Tinjau penilaian risiko secara formal dan revisi seperlunya untuk memastikan bahwa ada pemahaman penuh tentang risiko sisa yang terkait dengan prioritas dan jalur pendanaan yang diproyeksikan.
+
+### 13.3.5 Mengonfirmasi Roadmap Arsitektur dan Memperbarui Dokumen Definisi Arsitektur
+Perbarui Roadmap Arsitektur termasuk semua Arsitektur Transisi. Tinjau pekerjaan hingga saat ini untuk menilai rentang waktu antara Arsitektur Transisi yang seharusnya, dengan mempertimbangkan peningkatan nilai dan kemampuan bisnis serta faktor lainnya, seperti risiko. Setelah peningkatan kemampuan diselesaikan, gabungkan hasil kerja berdasarkan proyek. Ini akan menghasilkan Roadmap Arsitektur yang direvisi.
+
+Ini diperlukan untuk mengoordinasikan pengembangan beberapa contoh bersamaan dari berbagai arsitektur. Tabel Evolusi Keadaan Arsitektur Transisi (lihat Bagian III,Bagian 24.4) dapat digunakan untuk menunjukkan keadaan arsitektur domain yang diusulkan pada berbagai tingkat detail.
+
+Jika pendekatan implementasi telah bergeser sebagai akibat dari konfirmasi peningkatan implementasi, perbarui Dokumen Definisi Arsitektur. Ini mungkin termasuk menetapkan tujuan proyek dan menyelaraskan proyek dan penyampaiannya dengan Arsitektur Transisi untuk membuat Tabel Peningkatan Definisi Arsitektur (lihat Bagian III,Bagian 24.3).
+
+### 13.3.6 Menyelesaikan Implementasi dan Rencana Migrasi
+Hasilkan Rencana Implementasi dan Migrasi yang telah selesai. Sebagian besar detail untuk rencana tersebut telah dikumpulkan dan langkah ini menyatukan semuanya dengan menggunakan teknik perencanaan dan manajemen yang diterima.
+
+Ini harus mencakup pengintegrasian semua proyek dan aktivitas serta ketergantungan dan dampak perubahan ke dalam rencana proyek. Setiap Arsitektur Transisi akan bertindak sebagai tonggak portofolio.
+
+Semua dependensi eksternal harus ditangkap dan disertakan, dan ketersediaan sumber daya secara keseluruhan dinilai. Rencana proyek dapat dimasukkan dalam Rencana Implementasi dan Migrasi.
+
+### 13.3.7 Menyelesaikan Siklus Pengembangan Arsitektur dan Dokumen Pembelajaran
+
+Langkah ini mentransisi tata kelola dari pengembangan arsitektur ke realisasi arsitektur. Jika jatuh tempo dari kemampuan Arsitektur menjamin, Model Tata Kelola Implementasi dapat diproduksi (lihat Bagian IV,Bagian 32.2.15).
+
+Pelajaran yang didapat selama pengembangan arsitektur harus didokumentasikan dan ditangkap oleh proses tata kelola yang sesuai di Fase H sebagai masukan untuk mengelola Kemampuan Arsitektur.
+
+Detail Peta Jalan Arsitektur dan Rencana Implementasi dan Migrasi harus dinyatakan pada tingkat detail yang sama dengan Dokumen Definisi Arsitektur yang dikembangkan di Fase B, C, dan D. Jika detail tambahan yang signifikan diperlukan pada fase berikutnya, arsitektur mungkin transisi ke tingkat yang berbeda. Bergantung pada tingkat Arsitektur Target dan Rencana Implementasi dan Migrasi, mungkin perlu untuk mengulangi siklus ADM lainnya pada tingkat detail yang lebih rendah. Lihat Bagian III,Bab 18DanBab 19untuk teknik mengelola iterasi dan berbagai tingkat detail.
+
+
+## 13.4 Keluaran
+
+
 
 
 
