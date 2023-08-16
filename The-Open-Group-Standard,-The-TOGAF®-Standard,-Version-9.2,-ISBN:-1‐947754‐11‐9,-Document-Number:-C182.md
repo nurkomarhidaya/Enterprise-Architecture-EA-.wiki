@@ -2454,7 +2454,60 @@ Identifikasi kendala apa pun pada Arsitektur Teknologi (terutama infrastruktur) 
 
 
 ## 10.4 Keluaran
+Keluaran Fase C (Arsitektur Aplikasi) dapat mencakup, tetapi tidak terbatas pada:
 
+1. Versi pengiriman fase Architecture Vision yang disempurnakan dan diperbarui, jika berlaku:
+* — Pernyataan Karya Arsitektur (lihat Bagian IV,Bagian 32.2.20), diperbarui jika perlu 
+* — Prinsip aplikasi yang divalidasi, atau prinsip aplikasi baru (jika dihasilkan di sini)
+
+2. Draf Dokumen Definisi Arsitektur (lihat Bagian IV,Bagian 32.2.3), termasuk: 
+* — Arsitektur Aplikasi Baseline, Versi 1.0, jika sesuai
+* — Arsitektur Aplikasi Target, Versi 1.0
+* — Tampilan yang sesuai dengan sudut pandang yang dipilih, menangani masalah pemangku kepentingan utama
+
+3. Draf Spesifikasi Persyaratan Arsitektur (lihat Bagian IV,Bagian 32.2.6), termasuk persyaratan Arsitektur Aplikasi seperti:
+* — Hasil analisis kesenjangan
+* — Persyaratan interoperabilitas aplikasi
+* — Persyaratan teknis yang relevan yang akan diterapkan pada evolusi siklus pengembangan arsitektur ini
+* — Kendala pada Arsitektur Teknologi yang akan dirancang
+* — Persyaratan bisnis yang diperbarui, jika sesuai
+* — Persyaratan data yang diperbarui, jika sesuai
+
+4. Komponen Arsitektur Aplikasi dari Roadmap Arsitektur (lihat Bagian IV,Bagian 32.2.7)
+   Output dapat mencakup beberapa atau semua hal berikut:
+6. Katalog
+* — Katalog Portofolio Aplikasi
+* — Katalog antarmuka
+
+7. Matriks:
+* — Matriks Aplikasi/Organisasi
+* — Matriks Peran/Aplikasi
+* — Matriks Aplikasi/Fungsi
+* — Matriks Interaksi Aplikasi
+
+8. Diagram
+* — Diagram Komunikasi Aplikasi
+* — Diagram Lokasi Aplikasi dan Pengguna
+* — Diagram Kasus Penggunaan Aplikasi
+* — Diagram Pengelolaan Perusahaan
+* — Diagram Realisasi Proses/Aplikasi
+* — Diagram Rekayasa Perangkat Lunak
+* — Diagram Migrasi Aplikasi
+* — Diagram Distribusi Perangkat Lunak
+
+## 10.5 Pendekatan
+### 10.5.1 Repositori Arsitektur
+Sebagai bagian dari fase ini, tim arsitektur perlu mempertimbangkan sumber daya Arsitektur Aplikasi relevan apa yang tersedia di Repositori Arsitektur (lihat Bagian V,Bab 37).
+
+Secara khusus:
+1. Model bisnis umum yang relevan dengan sektor "vertikal" industri organisasi; Misalnya:
+* — Grup Manajemen Objek (OMG) —www.omg.org— memiliki sejumlah Gugus Tugas Domain vertikal yang mengembangkan model perangkat lunak yang relevan dengan domain vertikal tertentu seperti Kesehatan, Transportasi, Keuangan, dll.
+* — Grup Terbuka telah mengembangkan model referensi arsitektur aplikasi terperinci untuk segmen TI organisasi (Arsitektur Referensi IT4IT)
+* — Forum TM —www.tmforum.org— telah mengembangkan model aplikasi terperinci yang relevan dengan industri Telekomunikasi
+
+2. Model aplikasi yang relevan dengan fungsi bisnis tingkat tinggi yang umum, seperti perdagangan elektronik, manajemen rantai pasokan, dll.
+
+Grup Terbuka memiliki Model Referensi untuk Infrastruktur Informasi Terintegrasi (III-RM) — lihat TOGAF®Panduan Seri: Model Referensi Infrastruktur Informasi Terintegrasi TOGAF (III-RM) — yang berfokus pada komponen dan layanan tingkat aplikasi yang diperlukan untuk menyediakan infrastruktur informasi terintegrasi.
 
 
 
