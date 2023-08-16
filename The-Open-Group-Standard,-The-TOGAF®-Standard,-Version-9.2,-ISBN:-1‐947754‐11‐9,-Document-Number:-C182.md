@@ -2736,6 +2736,47 @@ Verifikasi model arsitektur untuk konsistensi dan akurasi internal:
 * Catat perubahan pada sudut pandang yang direpresentasikan dalam model yang dipilih dari Repositori Arsitektur, dan dokumen
 * Uji model arsitektur untuk kelengkapan terhadap persyaratan
 
+Identifikasi kesenjangan antara garis dasar dan target, dengan menggunakan teknik analisis kesenjangan seperti yang dijelaskan pada Bagian III,Bab 23.
+
+### 11.3.5 Mendefinisikan Kandidat Roadmap Komponen
+Menyusul pembuatan Baseline Architecture, Target Architecture, dan gap analysis, Technology Roadmap diperlukan untuk memprioritaskan kegiatan pada fase mendatang.
+
+Roadmap Arsitektur Teknologi awal ini akan digunakan sebagai bahan baku untuk mendukung definisi yang lebih rinci dari roadmap lintas disiplin yang terkonsolidasi dalam fase Peluang & Solusi.
+
+### 11.3.6 Menyelesaikan Dampak di Lanskap Arsitektur
+Setelah Arsitektur Teknologi selesai, perlu untuk memahami dampak atau implikasi yang lebih luas.
+Pada tahap ini, artefak arsitektur lain dalam Lanskap Arsitektur harus diperiksa untuk mengidentifikasi:
+* Apakah Arsitektur Teknologi ini berdampak pada arsitektur yang sudah ada sebelumnya?
+* Apakah perubahan terbaru telah dilakukan yang berdampak pada Arsitektur Teknologi?
+* Apakah ada peluang untuk memanfaatkan pekerjaan dari Arsitektur Teknologi ini di area lain dalam organisasi?
+* Apakah Arsitektur Teknologi ini berdampak pada proyek lain (termasuk yang direncanakan maupun yang sedang berjalan)?
+* Apakah Arsitektur Teknologi ini akan terpengaruh oleh proyek lain (termasuk yang direncanakan maupun yang sedang berjalan)?
+
+### 11.3.7 Melakukan Tinjauan Pemangku Kepentingan Formal
+Periksa motivasi asli untuk proyek arsitektur dan Pernyataan Pekerjaan Arsitektur terhadap Arsitektur Teknologi yang diusulkan, tanyakan apakah cocok untuk tujuan mendukung pekerjaan selanjutnya di domain arsitektur lainnya. Sempurnakan Arsitektur Teknologi yang diusulkan hanya jika diperlukan.
+
+### 11.3.8 Finalisasi Arsitektur Teknologi
+* Pilih standar untuk setiap blok penyusun, gunakan kembali sebanyak mungkin dari model referensi yang dipilih dari Repositori Arsitektur
+* Sepenuhnya mendokumentasikan setiap blok bangunan
+* Melakukan pemeriksaan silang akhir dari keseluruhan arsitektur terhadap tujuan bisnis; mendokumentasikan alasan untuk keputusan blok bangunan dalam dokumen arsitektur
+* Mendokumentasikan laporan ketertelusuran persyaratan akhir
+* Dokumentasikan pemetaan akhir arsitektur dalam Architecture Repository; dari blok bangunan yang dipilih, identifikasi yang mungkin digunakan kembali (praktik kerja, peran, hubungan bisnis, deskripsi pekerjaan, dll.), dan publikasikan melalui Repositori Arsitektur
+* Finalisasi semua produk kerja, seperti analisis kesenjangan
+
+
+### 11.3.9 Buat Dokumen Definisi Arsitektur
+Dokumentasikan alasan untuk membuat keputusan blok dalam Dokumen Definisi Arsitektur.
+Persiapkan bagian teknologi dari Dokumen Definisi Arsitektur, yang terdiri dari beberapa atau semua:
+
+* Fungsionalitas dan atribut mendasar — ​​semantik, tidak ambigu termasuk kemampuan keamanan dan pengelolaan
+* Blok penyusun yang bergantung dengan fungsionalitas yang diperlukan dan antarmuka bernama
+* Antarmuka — set yang dipilih, disediakan (API, format data, protokol, antarmuka perangkat keras, standar)
+* Petakan ke entitas dan kebijakan bisnis/organisasi
+
+Jika sesuai, gunakan laporan dan/atau grafik yang dihasilkan oleh alat pemodelan untuk mendemonstrasikan tampilan utama arsitektur. Rutekan dokumen untuk ditinjau oleh pemangku kepentingan terkait, dan gabungkan umpan balik.
+
+## 11.4 Keluaran
+
 
 
 
