@@ -3247,18 +3247,18 @@ Keluaran Fase F dapat mencakup, namun tidak terbatas pada:
 1. Implementasi dan Rencana Migrasi, Versi 1.0 (lihat Bagian IV,Bagian 32.2.14), termasuk: 
 * — Implementasi dan Strategi Migrasi
 * — Perincian proyek dan portofolio implementasi:
-`* — Alokasi paket pekerjaan ke proyek dan portofolio`
-`* — Kemampuan yang diberikan oleh proyek`
-`* — Hubungan dengan Arsitektur Target dan Arsitektur Transisi apa pun`
-`* - Tonggak sejarah dan waktu`
-`* - Struktur rincian kerja`
+> * - Alokasi paket pekerjaan ke proyek dan portofolio
+> * - Kemampuan yang diberikan oleh proyek
+> * - Hubungan dengan Arsitektur Target dan Arsitektur Transisi apa pun
+> * - Tonggak sejarah dan waktu
+> * - Struktur rincian kerja
 * — Piagam proyek (opsional):
-`* — Paket pekerjaan terkait`
-`* - Nilai bisnis`
-`* — Risiko, masalah, asumsi, ketergantungan`
-`* - Kebutuhan sumber daya dan biaya`
-`* - Manfaat migrasi`
-`* — Perkiraan biaya opsi migrasi`
+> * - Paket pekerjaan terkait
+> * - Nilai bisnis
+> * - Risiko, masalah, asumsi, ketergantungan
+> * - Kebutuhan sumber daya dan biaya
+> * - Manfaat migrasi
+> * - Perkiraan biaya opsi migrasi
 
 2. Dokumen Definisi Arsitektur Final (lihat Bagian IV,Bagian 32.2.3), termasuk: 
 3. Spesifikasi Persyaratan Arsitektur Akhir (lihat Bagian IV,Bagian 32.2.6)
@@ -3268,9 +3268,35 @@ Keluaran Fase F dapat mencakup, namun tidak terbatas pada:
 7. Implementasi Model Tata Kelola (jika ada) (lihat Bagian IV,Bagian 32.2.15)
 8. Ubah Permintaan untuk Kemampuan Arsitektur yang timbul dari pelajaran yang dipetik
 
+## 13.5 Pendekatan (_Approach_)
+Fokus Fase F adalah pembuatan Rencana Implementasi dan Migrasi bekerja sama dengan manajer proyek dan portofolio.
+
+Fase E memberikan Peta Jalan Arsitektur dan Rencana Implementasi dan Migrasi yang tidak lengkap yang membahas Pernyataan Karya Arsitektur. Pada Fase F, Peta Jalan ini dan Rencana Implementasi dan Migrasi terintegrasi dengan aktivitas perubahan perusahaan lainnya.
+
+Kegiatan termasuk menilai ketergantungan, biaya, dan manfaat dari berbagai proyek migrasi dalam konteks kegiatan perusahaan lainnya. Peta Jalan Arsitektur, Versi 0.1 dan Rencana Implementasi dan Migrasi, Versi 0.1 dari Fase E akan membentuk dasar Rencana Implementasi dan Migrasi akhir yang akan mencakup portofolio dan detail tingkat proyek.
+
+Siklus pengembangan arsitektur kemudian harus diselesaikan dan pembelajaran didokumentasikan untuk memungkinkan peningkatan proses yang berkelanjutan.
+
+***
+# Bab 14
+# Fase G: Tata Kelola Implementasi (Implementation Governance)
+Bab ini memberikan pengawasan arsitektur implementasi.
+
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/a0feec55-59e9-43df-97e3-11673dcd6523)
+Gambar 14-1 Fase G: Tata Kelola Implementasi
+
+## 14.1 Tujuan
+## 14.2 Masukan
+### 14.2.1 Bahan Referensi Eksternal untuk Perusahaan
+### 14.2.2 Input Non-Arsitektural
+
+## 14.3 Langkah
+
+
 
 
 ***
+
 
 
 
