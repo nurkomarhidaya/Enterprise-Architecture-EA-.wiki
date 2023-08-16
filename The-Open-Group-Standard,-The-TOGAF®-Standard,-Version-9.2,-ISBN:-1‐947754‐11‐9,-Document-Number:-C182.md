@@ -2687,12 +2687,54 @@ Diagram berikut harus dipertimbangkan untuk pengembangan dalam Arsitektur Teknol
 * Diagram Komputasi Jaringan/Perangkat Keras
 * Diagram Jaringan dan Komunikasi
 
+Struktur diagram didasarkan pada atribut entitas metamodel, sebagaimana didefinisikan dalam Bagian IV,Bab 30.
+
+#### 11.3.1.5 Mengidentifikasi Jenis Persyaratan yang Dipungut
+Setelah katalog, matriks, dan diagram Arsitektur Teknologi telah dikembangkan, pemodelan arsitektur diselesaikan dengan memformalkan persyaratan yang berfokus pada teknologi untuk mengimplementasikan Arsitektur Target.
+
+Persyaratan ini mungkin:
+* Berkaitan dengan domain teknologi
+* Berikan panduan terperinci untuk direfleksikan selama desain dan implementasi untuk memastikan bahwa solusi memenuhi persyaratan arsitektur asli
+
+Dalam langkah ini, arsitek harus mengidentifikasi persyaratan yang harus dipenuhi oleh arsitektur (lihatBagian 16.5.2).
+
+#### 11.3.1.6 Pilih Layanan
+Portofolio layanan adalah kombinasi layanan dasar dari kategori layanan dalam taksonomi yang ditentukan yang tidak bertentangan. Kombinasi layanan diuji lagi untuk memastikan dukungan untuk aplikasi. Ini adalah prasyarat untuk langkah selanjutnya dalam mendefinisikan arsitektur sepenuhnya.
+
+Persyaratan yang diidentifikasi sebelumnya dapat memberikan informasi lebih rinci tentang:
+
+* Persyaratan untuk elemen khusus organisasi atau keputusan yang sudah ada sebelumnya (sebagaimana berlaku)
+* Elemen organisasi yang sudah ada dan tidak berubah (sebagaimana berlaku)
+* Kendala lingkungan eksternal yang diwariskan
+
+Jika persyaratan menuntut definisi layanan khusus yang tidak teridentifikasi dalam standar TOGAF, pertimbangan harus diberikan untuk bagaimana ini dapat diganti jika layanan standar tersedia di masa mendatang.
+
+Untuk setiap blok penyusun, bangun portofolio deskripsi layanan sebagai kumpulan layanan yang tidak bertentangan. Serangkaian layanan harus diuji untuk memastikan bahwa fungsionalitas yang disediakan memenuhi persyaratan aplikasi.
 
 
 
+### 11.3.2 Mengembangkan Deskripsi Arsitektur Teknologi Baseline
+Mengembangkan Deskripsi Dasar dari Arsitektur Teknologi yang ada, untuk mendukung Arsitektur Teknologi Sasaran. Cakupan dan tingkat detail yang akan didefinisikan akan tergantung pada sejauh mana komponen teknologi yang ada kemungkinan akan dibawa ke Arsitektur Teknologi Target, dan pada apakah ada deskripsi arsitektur, seperti yang dijelaskan dalamBagian 11.5.
 
+Identifikasi blok bangunan Arsitektur Teknologi yang relevan, menggambar artefak apa pun yang disimpan di Gudang Arsitektur. Jika tidak ada apa pun dalam Repositori Arsitektur, tentukan setiap aplikasi sesuai dengan katalog Portofolio Teknologi (lihat Bagian IV,Bab 30).
 
+Mulailah dengan mengubah deskripsi lingkungan yang ada ke dalam taksonomi organisasi layanan teknologi dan komponen teknologi (misalnya TOGAF TRM). Ini akan memungkinkan tim mengembangkan arsitektur untuk mendapatkan pengalaman dan pemahaman tentang taksonomi. Tim mungkin dapat memanfaatkan definisi arsitektural sebelumnya, tetapi diasumsikan bahwa beberapa adaptasi mungkin diperlukan untuk mencocokkan teknik definisi arsitektural yang dijelaskan sebagai bagian dari proses ini. Tugas penting lainnya adalah menetapkan daftar pertanyaan kunci yang nantinya dapat digunakan dalam proses pengembangan untuk mengukur keefektifan arsitektur baru.
 
+Jika model arsitektur baru perlu dikembangkan untuk memenuhi kepentingan pemangku kepentingan, gunakan model yang diidentifikasi dalam Langkah 1 sebagai panduan untuk membuat konten arsitektur baru untuk menjelaskan Arsitektur Baseline.
+
+### 11.3.3 Mengembangkan Deskripsi Arsitektur Teknologi Sasaran
+Mengembangkan Deskripsi Target untuk Arsitektur Teknologi, sejauh yang diperlukan untuk mendukung Visi Arsitektur, Arsitektur Target Bisnis, dan Arsitektur Sistem Informasi Target. Lingkup dan tingkat detail yang akan ditentukan akan bergantung pada relevansi elemen teknologi untuk mencapai Arsitektur Target, dan pada apakah ada deskripsi arsitektur. Sedapat mungkin, identifikasi blok bangunan Arsitektur Teknologi yang relevan, dengan menggambar di Repositori Arsitektur (lihat Bagian V,Bab 37).
+
+Proses kunci dalam pembuatan model arsitektur yang luas dari sistem target adalah konseptualisasi blok bangunan. Architecture Building Blocks (ABBs) menjelaskan fungsionalitas dan bagaimana penerapannya tanpa detail yang diperkenalkan oleh konfigurasi atau desain detail. Metode mendefinisikan blok bangunan, bersama dengan beberapa pedoman umum penggunaannya dalam membuat model arsitektur, dijelaskan di Bagian IV,Bagian 33.3.
+
+Jika model arsitektur baru perlu dikembangkan untuk memenuhi perhatian pemangku kepentingan, gunakan model yang diidentifikasi dalam Langkah 1 sebagai panduan untuk membuat konten arsitektur baru untuk menjelaskan Arsitektur Target.
+
+### 11.3.4 Lakukan Analisis Kesenjangan
+Verifikasi model arsitektur untuk konsistensi dan akurasi internal:
+* Lakukan analisis trade-off untuk menyelesaikan konflik (jika ada) di antara pandangan yang berbeda
+* Validasi bahwa model mendukung prinsip, tujuan, dan kendala
+* Catat perubahan pada sudut pandang yang direpresentasikan dalam model yang dipilih dari Repositori Arsitektur, dan dokumen
+* Uji model arsitektur untuk kelengkapan terhadap persyaratan
 
 
 
