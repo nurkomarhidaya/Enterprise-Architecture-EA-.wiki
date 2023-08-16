@@ -1603,6 +1603,149 @@ Peta aliran nilai menggambarkan bagaimana sebuah organisasi memberikan nilai dan
 
 Tingkat dan ketelitian dekomposisi yang diperlukan bervariasi dari satu perusahaan ke perusahaan lainnya, serta di dalam perusahaan, dan arsitek harus mempertimbangkan tujuan, sasaran, ruang lingkup, dan tujuan perusahaan dari upaya Arsitektur Perusahaan untuk menentukan tingkat dekomposisi.
 
+#### 7.3.1.2 Mengidentifikasi Tingkat Perincian Layanan yang Diperlukan, Batasan, dan Kontrak
+Kerangka konten TOGAF membedakan antara fungsi bisnis dan layanan bisnis. Layanan bisnis adalah fungsi spesifik yang memiliki batasan yang jelas dan jelas yang diatur secara eksplisit. Untuk memungkinkan fleksibilitas arsitek untuk menentukan layanan bisnis pada tingkat perincian yang sesuai untuk dan dapat dikelola oleh bisnis, fungsi dibagi sebagai berikut: fungsi tingkat mikro akan memiliki batasan yang jelas dan terdefinisi, tetapi mungkin tidak diatur secara eksplisit . Demikian pula, fungsi bisnis makro dapat diatur secara eksplisit, tetapi mungkin tidak memiliki batasan yang jelas dan jelas
+
+Oleh karena itu, fase Arsitektur Bisnis perlu mengidentifikasi komponen arsitektur mana yang merupakan fungsi dan mana yang merupakan layanan. Layanan dibedakan dari fungsi melalui definisi eksplisit dari kontrak layanan. Ketika Arsitektur Baseline sedang dikembangkan, mungkin kontrak eksplisit tidak ada dan oleh karena itu akan menjadi kebijaksanaan arsitek untuk menentukan apakah ada manfaat dalam mengembangkan kontrak tersebut sebelum memeriksa Arsitektur Target apa pun.
+
+Kontrak layanan mencakup antarmuka bisnis/fungsional dan juga antarmuka teknologi/data. Arsitektur Bisnis akan menentukan kontrak layanan di tingkat bisnis/fungsional, yang akan diperluas dalam fase Arsitektur Aplikasi dan Teknologi.
+
+Perincian layanan bisnis harus ditentukan sesuai dengan pendorong bisnis, sasaran, sasaran, dan ukuran untuk area bisnis ini. Layanan berbutir halus memungkinkan pengelolaan dan pengukuran yang lebih dekat (dan dapat digabungkan untuk menciptakan layanan berbutir kasar), tetapi memerlukan upaya yang lebih besar untuk mengaturnya. Pedoman untuk identifikasi layanan dan definisi mereka kontrak dapat ditemukan di TOGAF®Panduan Seri: Menggunakan TOGAF®Kerangka untuk Mendefinisikan dan Mengatur Arsitektur Berorientasi Layanan.
+
+#### 7.3.1.3 Mengidentifikasi Katalog Blok Bangunan Bisnis yang Diperlukan
+
+Katalog menangkap inventaris aset inti bisnis. Katalog bersifat hierarkis dan menangkap dekomposisi blok bangunan dan juga dekomposisi di seluruh blok bangunan terkait (misalnya, organisasi/aktor).
+Katalog membentuk bahan mentah untuk pengembangan matriks dan tampilan dan juga bertindak sebagai sumber daya utama untuk mengelola bisnis dan kapabilitas TI.
+
+Katalog berikut harus dipertimbangkan untuk pengembangan dalam Arsitektur Bisnis:
+* Katalog Aliran Nilai
+* Katalog Kemampuan Bisnis
+* Katalog Tahapan Value Stream
+* Katalog Organisasi/Aktor
+* Katalog Penggerak/Tujuan/Tujuan
+* Katalog peran
+* Katalog Layanan Bisnis/Fungsi
+* Katalog lokasi
+* Katalog Proses/Peristiwa/Kontrol/Produk
+* Katalog Kontrak/Ukuran
+Struktur katalog didasarkan pada atribut entitas metamodel, sebagaimana didefinisikan dalam Bagian IV,Bab 30.
+
+#### 7.3.1.4 Mengidentifikasi Matriks yang Diperlukan
+Matriks menunjukkan hubungan inti antara entitas model terkait.
+Matriks membentuk bahan mentah untuk pengembangan pandangan dan juga bertindak sebagai sumber utama untuk penilaian dampak, yang dilakukan sebagai bagian dari analisis kesenjangan.
+
+Matriks berikut harus dipertimbangkan untuk pengembangan dalam Arsitektur Bisnis:
+* Matriks Aliran Nilai/Kemampuan (menampilkan kemampuan yang diperlukan untuk mendukung setiap tahap aliran nilai)
+* Matriks Strategi/Kemampuan (menampilkan kemampuan yang diperlukan untuk mendukung pernyataan strategi tertentu)
+* Matriks Kapabilitas/Organisasi (menampilkan elemen organisasi yang mengimplementasikan setiap kapabilitas)
+* Matriks Interaksi Bisnis (menunjukkan ketergantungan dan komunikasi antara organisasi dan aktor)
+* Matriks Aktor/Peran (menunjukkan peran yang dilakukan oleh masing-masing aktor)
+
+Struktur matriks didasarkan pada atribut entitas metamodel, sebagaimana didefinisikan dalam Bagian IV,Bab 30.
+
+7.3.1.5 Identifikasi Diagram yang Diperlukan
+Diagram menyajikan informasi Arsitektur Bisnis dari sekumpulan perspektif (sudut pandang) yang berbeda sesuai dengan kebutuhan pemangku kepentingan.
+
+Diagram berikut harus dipertimbangkan untuk pengembangan dalam Arsitektur Bisnis:
+* Diagram Model Bisnis
+* Peta Kemampuan Bisnis
+* Peta Aliran Nilai
+* Peta Organisasi
+* Diagram Jejak Bisnis
+* Diagram Layanan/Informasi Bisnis
+* Diagram Dekomposisi Fungsional
+* Diagram Sasaran/Tujuan/Layanan
+* Diagram Kasus Penggunaan Bisnis
+* Diagram Dekomposisi Organisasi
+* Diagram Alur Proses
+* Diagram peristiwa
+
+Struktur diagram didasarkan pada atribut entitas metamodel, sebagaimana didefinisikan dalam Bagian IV,Bab 30.
+
+#### 7.3.1.6 Mengidentifikasi Jenis Persyaratan yang Dikumpulkan
+Setelah katalog, matriks, dan diagram Arsitektur Bisnis telah dikembangkan, pemodelan arsitektur diselesaikan dengan memformalkan persyaratan yang berfokus pada bisnis untuk mengimplementasikan Arsitektur Target.
+
+Persyaratan ini mungkin:
+* Berkaitan dengan domain bisnis
+* Memberikan input persyaratan ke Arsitektur Data, Aplikasi, dan Teknologi
+* Berikan panduan terperinci untuk direfleksikan selama desain dan implementasi untuk memastikan bahwa solusi memenuhi persyaratan arsitektur asli
+
+Dalam langkah ini, arsitek harus mengidentifikasi persyaratan yang harus dipenuhi oleh arsitektur (lihatBagian 16.5.2).
+
+Dalam banyak kasus, Definisi Arsitektur tidak dimaksudkan untuk memberikan persyaratan terperinci atau komprehensif untuk suatu solusi (karena ini dapat ditangani dengan lebih baik melalui disiplin manajemen persyaratan umum). Cakupan konten persyaratan yang diharapkan harus ditetapkan selama fase Visi Arsitektur dan didokumentasikan dalam Pernyataan Pekerjaan Arsitektur yang disetujui.
+
+Setiap persyaratan, atau perubahan persyaratan, yang berada di luar ruang lingkup yang ditentukan dalam Pernyataan Karya Arsitektur harus diserahkan ke Repositori Persyaratan untuk dikelola melalui proses Manajemen Persyaratan yang diatur.
+
+### 7.3.2 Mengembangkan Deskripsi Arsitektur Bisnis Baseline
+Mengembangkan Deskripsi Dasar dari Arsitektur Bisnis yang ada, sejauh yang diperlukan untuk mendukung Arsitektur Bisnis Sasaran. Ruang lingkup dan tingkat detail yang akan didefinisikan akan tergantung pada sejauh mana elemen bisnis yang ada kemungkinan akan dibawa ke dalam Arsitektur Bisnis Target, dan pada apakah Deskripsi Arsitektur ada, seperti yang dijelaskan dalamBagian 7.5. Sedapat mungkin, identifikasi blok bangunan Arsitektur Bisnis yang relevan, dengan menggambar di Architecture Repository (lihat Bagian V,Bab 37).
+
+Jika model arsitektur baru perlu dikembangkan untuk memenuhi kepentingan pemangku kepentingan, gunakan model yang diidentifikasi dalam Langkah 1 sebagai panduan untuk membuat konten arsitektur baru untuk menjelaskan Arsitektur Baseline.
+
+### 7.3.3 Mengembangkan Deskripsi Arsitektur Bisnis Sasaran
+Kembangkan Deskripsi Target untuk Arsitektur Bisnis, sejauh yang diperlukan untuk mendukung Visi Arsitektur. Cakupan dan tingkat detail yang akan ditentukan akan bergantung pada relevansi elemen bisnis untuk mencapai Visi Arsitektur Target, dan pada apakah ada deskripsi arsitektur. Sedapat mungkin, identifikasi blok bangunan Arsitektur Bisnis yang relevan, dengan menggambar di Architecture Repository (lihat Bagian V,Bab 37).
+
+Jika model arsitektur baru perlu dikembangkan untuk memenuhi perhatian pemangku kepentingan, gunakan model yang diidentifikasi dalam Langkah 1 sebagai panduan untuk membuat konten arsitektur baru untuk menjelaskan Arsitektur Target.
+
+### 7.3.4 Melakukan Analisis Kesenjangan
+Verifikasi model arsitektur untuk konsistensi dan akurasi internal:
+* Lakukan analisis trade-off untuk menyelesaikan konflik (jika ada) di antara pandangan yang berbeda
+* Validasi bahwa model mendukung prinsip, tujuan, dan kendala
+* Catat perubahan pada sudut pandang yang direpresentasikan dalam model yang dipilih dari Repositori Arsitektur, dan dokumen
+* Uji model arsitektur untuk kelengkapan terhadap persyaratan
+
+Identifikasi kesenjangan antara garis dasar dan target, dengan menggunakan teknik analisis kesenjangan seperti yang dijelaskan pada Bagian III,Bab 23.
+
+### 7.3.5 Mendefinisikan Kandidat Roadmap Komponen
+Menyusul pembuatan Baseline Architecture, Target Architecture, dan hasil gap analysis, business roadmap diperlukan untuk memprioritaskan aktivitas pada fase mendatang.
+
+Peta Jalan Arsitektur Bisnis awal ini akan digunakan sebagai bahan baku untuk mendukung definisi yang lebih terperinci dari peta jalan lintas disiplin yang terkonsolidasi dalam fase Peluang & Solusi.
+
+7.3.6 Menyelesaikan Dampak di Lanskap Arsitektur
+Setelah Arsitektur Bisnis selesai, perlu untuk memahami dampak atau implikasi yang lebih luas.
+Pada tahap ini, artefak arsitektur lain dalam Lanskap Arsitektur harus diperiksa untuk mengidentifikasi:
+* Apakah Arsitektur Bisnis ini berdampak pada arsitektur yang sudah ada sebelumnya?
+* Apakah perubahan terbaru telah dilakukan yang berdampak pada Arsitektur Bisnis?
+* Apakah ada peluang untuk memanfaatkan pekerjaan dari Arsitektur Bisnis ini di area lain dalam organisasi?
+* Apakah Arsitektur Bisnis ini memengaruhi proyek lain (termasuk yang direncanakan maupun yang sedang berjalan)?
+* Apakah Arsitektur Bisnis ini akan terpengaruh oleh proyek lain (termasuk yang direncanakan maupun yang sedang berjalan)?
+
+### 7.3.7 Melakukan Tinjauan Pemangku Kepentingan Formal
+Periksa motivasi asli untuk proyek arsitektur dan Pernyataan Pekerjaan Arsitektur terhadap Arsitektur Bisnis yang diusulkan, tanyakan apakah cocok untuk tujuan mendukung pekerjaan selanjutnya di domain arsitektur lainnya. Perbaiki Arsitektur Bisnis yang diusulkan hanya jika diperlukan.
+
+### 7.3.8 Finalisasi Arsitektur Bisnis
+* Pilih standar untuk setiap blok penyusun, gunakan kembali sebanyak mungkin dari model referensi yang dipilih dari Repositori Arsitektur
+* Sepenuhnya mendokumentasikan setiap blok bangunan
+* Melakukan pemeriksaan silang akhir dari keseluruhan arsitektur terhadap tujuan bisnis; mendokumentasikan alasan untuk keputusan blok bangunan dalam dokumen arsitektur
+* Mendokumentasikan laporan ketertelusuran persyaratan akhir
+* Dokumentasikan pemetaan akhir arsitektur dalam Architecture Repository; dari blok bangunan yang dipilih, identifikasi yang mungkin digunakan kembali (praktik kerja, peran, hubungan bisnis, deskripsi pekerjaan, dll.), dan publikasikan melalui Repositori Arsitektur
+* Finalisasi semua produk kerja, seperti hasil gap analysis
+
+### 7.3.9 Membuat Dokumen Definisi Arsitektur
+1. Dokumentasikan alasan untuk membuat keputusan blok dalam Dokumen Definisi Arsitektur
+2. Persiapkan bagian bisnis dari Dokumen Definisi Arsitektur, yang terdiri dari beberapa atau semua:
+* Jejak bisnis (deskripsi tingkat tinggi tentang orang dan lokasi yang terlibat dengan fungsi bisnis utama)
+* Penjelasan rinci tentang fungsi bisnis dan kebutuhan informasinya
+* Jejak manajemen (menunjukkan rentang kendali dan akuntabilitas)
+* Standar, aturan, dan pedoman yang menunjukkan praktik kerja, undang-undang, ukuran keuangan, dll.
+* Matriks keterampilan dan serangkaian deskripsi pekerjaan
+
+Jika sesuai, gunakan laporan dan/atau grafik yang dihasilkan oleh alat pemodelan untuk mendemonstrasikan tampilan utama arsitektur. Rutekan dokumen untuk ditinjau oleh pemangku kepentingan terkait, dan gabungkan umpan balik.
+
+## 7.4 Keluaran
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ***
 
 
