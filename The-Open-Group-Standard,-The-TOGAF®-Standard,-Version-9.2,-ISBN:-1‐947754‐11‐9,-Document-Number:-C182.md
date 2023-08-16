@@ -2655,6 +2655,39 @@ Arsitektur Teknologi harus membuat katalog teknologi sebagai berikut:
 * Mengklasifikasikan produk terhadap taksonomi yang dipilih jika sesuai, memperluas model seperlunya agar sesuai dengan klasifikasi produk teknologi yang digunakan
 * Jika standar teknologi saat ini ada, terapkan ini ke katalog komponen teknologi untuk mendapatkan pandangan dasar tentang kepatuhan terhadap standar teknologi
 
+Katalog berikut harus dipertimbangkan untuk pengembangan dalam Arsitektur Teknologi:
+* Standar teknologi
+* Portofolio teknologi
+
+Struktur katalog didasarkan pada atribut entitas metamodel, sebagaimana didefinisikan dalam Bagian IV,Bab 30.
+
+#### 11.3.1.3 Mengidentifikasi Matriks yang Diperlukan
+Matriks menunjukkan hubungan inti antara entitas model terkait.
+Matriks membentuk bahan mentah untuk pengembangan diagram dan juga bertindak sebagai sumber utama untuk penilaian dampak.
+Matriks berikut harus dipertimbangkan untuk pengembangan dalam Arsitektur Teknologi:
+* Matriks Aplikasi/Teknologi
+
+#### 11.3.1.4 Identifikasi Diagram yang Diperlukan
+Diagram menyajikan informasi Arsitektur Teknologi dari sekumpulan perspektif (sudut pandang) yang berbeda sesuai dengan kebutuhan pemangku kepentingan.
+
+Aktivitas ini menyediakan tautan antara persyaratan platform dan persyaratan hosting, karena satu aplikasi mungkin perlu ditempatkan secara fisik di beberapa lingkungan untuk mendukung akses lokal, siklus hidup pengembangan, dan persyaratan hosting.
+
+Untuk aplikasi dasar utama atau platform aplikasi (di mana beberapa aplikasi dihosting di tumpukan infrastruktur yang sama), buat diagram tumpukan yang menunjukkan bagaimana perangkat keras, sistem operasi, infrastruktur perangkat lunak, dan paket aplikasi digabungkan.
+
+Jika sesuai, perluas diagram Arsitektur Aplikasi distribusi perangkat lunak untuk menunjukkan bagaimana aplikasi memetakan ke platform teknologi.
+
+Untuk setiap lingkungan, buat diagram logis infrastruktur perangkat keras dan perangkat lunak yang menunjukkan konten lingkungan dan komunikasi logis antar komponen. Jika tersedia, kumpulkan informasi kapasitas pada infrastruktur yang dikerahkan.
+
+Untuk setiap lingkungan, buatlah diagram fisik dari infrastruktur komunikasi, seperti router, switch, firewall, dan link jaringan. Jika tersedia, kumpulkan informasi kapasitas pada infrastruktur komunikasi.
+
+Diagram berikut harus dipertimbangkan untuk pengembangan dalam Arsitektur Teknologi:
+* Diagram Lingkungan dan Lokasi
+* Diagram Dekomposisi Platform
+* Diagram pemrosesan
+* Diagram Komputasi Jaringan/Perangkat Keras
+* Diagram Jaringan dan Komunikasi
+
+
 
 
 
