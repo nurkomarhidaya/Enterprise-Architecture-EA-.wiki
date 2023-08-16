@@ -3081,9 +3081,131 @@ Arsitektur Transisi menggambarkan perusahaan pada keadaan arsitektural yang sign
 
 Rencana Implementasi dan Migrasi memberikan jadwal proyek yang akan mewujudkan Arsitektur Target.
 
+***
+# Bab 13
+# Fase F: Perencanaan Migrasi (_Migration Planning_)
+Bab ini membahas perencanaan migrasi; yaitu, bagaimana berpindah dari Baseline ke Arsitektur Target dengan menyelesaikan Rencana Implementasi dan Migrasi yang terperinci.
+
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/2b971275-242e-48f9-909b-98b90a416f8b)
+Gambar 13-1 Fase F: Perencanaan Migrasi
+
+## 13.1 Tujuan
+
+## 13.2 Masukan
+
+### 13.2.1 Bahan Referensi Eksternal untuk Perusahaan
+* Bahan referensi arsitektur (lihat Bagian IV,Bagian 32.2.5)
+
+### 13.2.2 Input Non-Arsitektural
+* Permintaan Pekerjaan Arsitektur (lihat Bagian IV,Bagian 32.2.17)
+* Penilaian Kemampuan (lihat Bagian IV,Bagian 32.2.10)
+* Rencana Komunikasi (lihat Bagian IV,Bagian 32.2.12)
+
+### 13.2.3 Input Arsitektur
+1. Model Organisasi untuk Arsitektur Perusahaan (lihat Bagian IV,Bagian 32.2.16), termasuk: 
+* Lingkup organisasi yang terkena dampak
+* Penilaian kematangan, kesenjangan, dan pendekatan resolusi
+* Peran dan tanggung jawab untuk tim arsitektur
+* Kendala pada pekerjaan arsitektur
+* Kebutuhan anggaran
+* Strategi tata kelola dan dukungan
+
+2. Model tata kelola dan kerangka kerja untuk:
+* Perencanaan Bisnis Perusahaan
+* Arsitektur Perusahaan
+* Portofolio, Program, Manajemen Proyek
+* Pengembangan / Rekayasa Sistem
+* Operasi (Layanan)
+
+3. Kerangka Kerja Arsitektur yang Disesuaikan (lihat Bagian IV,Bagian 32.2.21), termasuk:
+* Metode arsitektur yang disesuaikan
+* Konten arsitektur yang disesuaikan (kiriman dan artefak)
+* Alat yang dikonfigurasi dan digunakan
+
+4. Pernyataan Pekerjaan Arsitektur (lihat Bagian IV,Bagian 32.2.20)
+5. Visi Arsitektur (lihat Bagian IV,Bagian 32.2.8)
+6. Repositori Arsitektur (lihat Bagian IV,Bagian 32.2.5), termasuk:
+* Blok bangunan yang dapat digunakan kembali
+* Model referensi yang tersedia untuk umum
+* Model referensi khusus organisasi
+* Standar organisasi
+7. Draf Dokumen Definisi Arsitektur (lihat Bagian IV,Bagian 32.2.3), termasuk: 
+* Arsitektur Bisnis Dasar, Versi 1.0 (detail)
+* Arsitektur Bisnis Target, Versi 1.0 (detail)
+* Arsitektur Data Dasar, Versi 1.0 (detail)
+* Arsitektur Data Target, Versi 1.0 (detail)
+* Arsitektur Aplikasi Baseline, Versi 1.0 (detail)
+* Arsitektur Aplikasi Target, Versi 1.0 (detail)
+* Arsitektur Teknologi Dasar, Versi 1.0 (detail)
+* Arsitektur Teknologi Target, Versi 1.0 (detail)
+* Arsitektur Transisi, jika ada
+
+8. Draf Spesifikasi Persyaratan Arsitektur (lihat Bagian IV,Bagian 32.2.6), termasuk: 
+* Persyaratan arsitektur
+* Hasil analisis kesenjangan (dari Bisnis, Data, Aplikasi, dan Arsitektur Teknologi)
+* Persyaratan Manajemen Layanan TI
+9. Ubah Permintaan untuk program dan proyek bisnis yang ada (lihat Bagian IV,Bagian 32.2.11)
+10. Roadmap Arsitektur, Versi 0.1 (lihat Bagian IV,Bagian 32.2.7), termasuk:
+* Identifikasi paket pekerjaan
+* Identifikasi Arsitektur Transisi
+* Implementasi Penilaian Faktor dan Matriks Pengurangan
+11. Penilaian Kemampuan (lihat Bagian IV,Bagian 32.2.10), termasuk:
+* Penilaian Kemampuan Bisnis
+* Penilaian Kemampuan TI
+12. Implementasi dan Rencana Migrasi, Versi 0.1 (lihat Bagian IV,Bagian 32.2.14) termasuk Implementasi tingkat tinggi dan Strategi Migrasi
+
+## 13.3 Langkah
+Tingkat detail yang dibahas dalam Fase F akan bergantung pada ruang lingkup dan tujuan dari upaya arsitektur secara keseluruhan.
+
+Urutan langkah-langkah dalam Fase F serta waktu dimulai dan diselesaikan secara formal harus disesuaikan dengan situasi yang dihadapi sesuai dengan Tata Kelola Arsitektur yang ditetapkan.
+
+Semua aktivitas yang telah dimulai dalam langkah-langkah ini harus ditutup selama "Selesaikan siklus pengembangan arsitektur dan dokumentasikan langkah pembelajaran" (lihatBagian 13.3.7).
+
+Langkah-langkah dalam Fase F adalah sebagai berikut:
+* Konfirmasikan interaksi kerangka kerja manajemen untuk Implementasi dan Rencana Migrasi (lihatBagian 13.3.1)
+* Tetapkan nilai bisnis untuk setiap paket pekerjaan (lihatBagian 13.3.2)
+* Perkirakan kebutuhan sumber daya, waktu proyek, dan kendaraan ketersediaan/pengiriman (lihatBagian 13.3.3)
+* Prioritaskan proyek migrasi melalui pelaksanaan penilaian biaya/manfaat dan validasi risiko (lihatBagian 13.3.4)
+* Konfirmasi Roadmap Arsitektur dan perbarui Dokumen Definisi Arsitektur (lihatBagian 13.3.5)
+* Lengkapi Rencana Implementasi dan Migrasi (lihatBagian 13.3.6)
+* Selesaikan siklus pengembangan arsitektur dan dokumentasikan pelajaran yang didapat (lihatBagian 13.3.7)
+
+### 13.3.1 Mengkonfirmasi Interaksi Kerangka Manajemen untuk Implementasi dan Rencana Migrasi
+
+Langkah ini adalah tentang mengoordinasikan Rencana Implementasi dan Migrasi dengan kerangka kerja manajemen dalam organisasi. Biasanya ada empat kerangka kerja manajemen yang harus bekerja sama secara erat agar Implementasi dan Rencana Migrasi berhasil:
+
+* **Perencanaan bisnis** yang memahami, mengarahkan, dan menyediakan sumber daya untuk semua aktivitas yang diperlukan untuk mencapai tujuan/hasil bisnis yang konkret
+* **Arsitektur Perusahaan** yang menyusun dan memberi konteks pada semua aktivitas perusahaan yang memberikan hasil bisnis yang nyata terutama tetapi tidak secara eksklusif dalam domain TI
+* **Manajemen Proyek/Portofolio** yang mengoordinasikan, merancang, dan membangun sistem bisnis yang memberikan hasil bisnis yang nyata
+* **Manajemen operasi** yang mengintegrasikan, mengoperasikan, dan memelihara hasil kerja yang memberikan hasil bisnis yang nyata
+
+Implementasi dan Rencana Migrasi akan berdampak pada keluaran dari masing-masing kerangka kerja ini dan akibatnya harus tercermin di dalamnya. Selama langkah ini, pahami kerangka kerja di dalam organisasi dan pastikan bahwa rencana ini dikoordinasikan dan dimasukkan (dalam format ringkasan) ke dalam rencana masing-masing kerangka kerja ini.
+
+Hasil dari langkah ini mungkin Rencana Implementasi dan Migrasi dapat menjadi bagian dari rencana berbeda yang dihasilkan oleh kerangka kerja lain dengan partisipasi Arsitektur Perusahaan.
+
+### 13.3.2 Tetapkan Nilai Bisnis untuk Setiap Paket Pekerjaan
+Tetapkan dan tetapkan nilai bisnis untuk setiap paket pekerjaan. Tujuannya adalah untuk pertama menetapkan apa yang merupakan nilai bisnis dalam organisasi, bagaimana nilai dapat diukur, dan kemudian menerapkan ini ke masing-masing proyek dan peningkatan proyek.
+
+Jika Perencanaan Berbasis Kemampuan telah digunakan, maka nilai bisnis yang terkait dengan kemampuan dan peningkatan kemampuan terkait harus digunakan untuk menetapkan nilai bisnis untuk hasil kerja.
+
+Ada beberapa masalah yang akan dibahas dalam kegiatan ini:
+* Kriteria Evaluasi Kinerja digunakan oleh manajer portofolio dan kemampuan untuk menyetujui dan memantau kemajuan transformasi arsitektur
+* Kriteria Pengembalian Investasi harus dirinci dan ditandatangani oleh berbagai pemangku kepentingan eksekutif
+* Nilai bisnis harus didefinisikan serta teknik, seperti rantai nilai, yang akan digunakan untuk menggambarkan peran dalam mencapai hasil bisnis yang nyata
+
+Nilai bisnis akan digunakan oleh manajer portofolio dan kapabilitas untuk mengalokasikan sumber daya dan, dalam kasus di mana ada pengurangan, nilai bisnis dalam kaitannya dengan pengembalian investasi dapat digunakan untuk menentukan apakah suatu upaya berlanjut, ditunda, atau dibatalkan.
+* Faktor Kesuksesan Kritis (CSF) harus ditetapkan untuk menentukan keberhasilan suatu proyek dan/atau peningkatan proyek
+
+Ini akan memberikan manajer dan pelaksana dengan ukuran seperti apa yang merupakan implementasi yang sukses.
+* Ukuran Efektivitas (MOE) seringkali merupakan kriteria kinerja dan banyak perusahaan memasukkannya ke dalam CSF
+
+Jika mereka diperlakukan secara terpisah, harus jelas bagaimana kriteria ini dikelompokkan.
+* Kesesuaian Strategis berdasarkan Arsitektur Perusahaan secara keseluruhan (semua tingkatan) akan menjadi faktor penting untuk memungkinkan persetujuan proyek atau inisiatif baru dan untuk menentukan nilai dari setiap hasil kerja.
+
 
 
 ***
+
 
 
 
