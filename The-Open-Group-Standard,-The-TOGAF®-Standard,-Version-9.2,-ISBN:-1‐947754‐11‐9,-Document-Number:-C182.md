@@ -2512,6 +2512,149 @@ Grup Terbuka memiliki Model Referensi untuk Infrastruktur Informasi Terintegrasi
 
 
 ***
+# Bab 11
+# Fase D: Arsitektur Teknologi
+Bab ini menjelaskan pengembangan Arsitektur Teknologi untuk proyek arsitektur.
+
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/fd1211a3-c67b-4e58-b02f-b81c354f27ee)
+Tujuan Fase D: Arsitektur Teknologi
+
+
+## 11.1 Tujuan (Objectives)
+Tujuan Fase D adalah untuk:
+* Mengembangkan Arsitektur Teknologi Target yang memungkinkan Visi Arsitektur, target bisnis, data, dan blok bangunan aplikasi disampaikan melalui komponen teknologi dan layanan teknologi, dengan cara yang membahas Pernyataan Kerja Arsitektur dan perhatian pemangku kepentingan
+* Identifikasi calon komponen Roadmap Arsitektur berdasarkan kesenjangan antara Baseline dan Target Technology Architectures
+
+
+## 11.2 Masukan
+Bagian ini mendefinisikan input ke Fase D.
+
+### 11.2.1 Bahan Referensi Eksternal untuk Perusahaan
+* Bahan referensi arsitektur (lihat Bagian IV,Bagian 32.2.5)
+* Informasi produk pada produk kandidat
+
+
+### 11.2.2 Input Non-Arsitektural
+* Permintaan Pekerjaan Arsitektur (lihat Bagian IV,Bagian 32.2.17)
+* Penilaian Kemampuan (lihat Bagian IV,Bagian 32.2.10)
+* Rencana Komunikasi (lihat Bagian IV,Bagian 32.2.12)
+
+### 11.2.3 Input Arsitektur
+1. Model Organisasi untuk Arsitektur Perusahaan (lihat Bagian IV,Bagian 32.2.16), termasuk :
+* — Lingkup organisasi yang terkena dampak
+* — Penilaian kematangan, kesenjangan, dan pendekatan resolusi
+* — Peran dan tanggung jawab untuk tim arsitektur
+* - Kendala pada pekerjaan arsitektur
+* - Kebutuhan anggaran
+* — Strategi tata kelola dan dukungan
+
+2. Kerangka Kerja Arsitektur yang Disesuaikan (lihat Bagian IV,Bagian 32.2.21), termasuk:
+* — Metode arsitektur yang disesuaikan
+* — Konten arsitektur yang disesuaikan (kiriman dan artefak)
+* — Alat yang dikonfigurasi dan digunakan
+
+3. Prinsip-prinsip teknologi (lihat Bagian III,Bagian 20.6.4), jika ada
+4. Pernyataan Pekerjaan Arsitektur (lihat Bagian IV,Bagian 32.2.20)
+5. Visi Arsitektur (lihat Bagian IV,Bagian 32.2.8)
+6. Repositori Arsitektur (lihat Bagian IV,Bagian 32.2.5), termasuk:
+* - Blok bangunan yang dapat digunakan kembali
+* — Model referensi yang tersedia untuk umum
+* — Model referensi khusus organisasi
+* - Standar organisasi
+
+7. Draf Dokumen Definisi Arsitektur (lihat Bagian IV,Bagian 32.2.3), termasuk: 
+* — Arsitektur Bisnis Dasar, Versi 1.0 (detail)
+* — Target Arsitektur Bisnis Versi 1.0 (detail)
+* — Arsitektur Data Dasar, Versi 1.0 (detail)
+* — Arsitektur Data Target, Versi 1.0 (detail)
+* — Arsitektur Aplikasi Baseline, Versi 1.0 (detail)
+* — Arsitektur Aplikasi Target, Versi 1.0 (detail)
+* — Arsitektur Teknologi Dasar, Versi 0.1 (visi)
+* — Arsitektur Teknologi Target, Versi 0.1 (visi)
+
+8. Draf Spesifikasi Persyaratan Arsitektur (lihat Bagian IV,Bagian 32.2.6), termasuk:
+* — Hasil analisis kesenjangan (dari Arsitektur Bisnis, Data, dan Aplikasi)
+* — Persyaratan teknis yang relevan dari fase sebelumnya
+
+9. Komponen Arsitektur Bisnis, Data, dan Aplikasi dari Roadmap Arsitektur (lihat Bagian IV,Bagian 32.2.7)
+
+## 11.3 Langkah
+Tingkat detail yang dibahas dalam Fase D akan bergantung pada ruang lingkup dan tujuan dari upaya arsitektur secara keseluruhan.
+
+Blok penyusun teknologi baru yang diperkenalkan sebagai bagian dari upaya ini perlu didefinisikan secara rinci selama Fase D. Blok penyusun teknologi yang ada yang akan didukung di lingkungan target mungkin perlu didefinisikan ulang di Fase D untuk memastikan interoperabilitas dan kesesuaian untuk tujuan dalam Arsitektur Teknologi khusus ini.
+
+Urutan langkah-langkah dalam Fase D serta waktu dimulai dan diselesaikan secara formal harus disesuaikan dengan situasi yang dihadapi sesuai dengan Tata Kelola Arsitektur yang ditetapkan. Secara khusus, tentukan apakah dalam situasi ini tepat untuk melakukan pengembangan Baseline Description atau Target Architecture terlebih dahulu, seperti yang dijelaskan pada Bagian III,Bab 18.
+
+Semua aktivitas yang telah dimulai dalam langkah-langkah ini harus ditutup selama langkah Finalisasi Arsitektur Teknologi (lihatBagian 11.3.8). Dokumentasi yang dihasilkan dari langkah-langkah ini harus dipublikasikan secara formal dalam langkah Buat Dokumen Definisi Arsitektur (lihatBagian 11.3.9).
+
+Langkah-langkah dalam Fase D adalah sebagai berikut:
+* Pilih model referensi, sudut pandang, dan alat (melihat Bagian 11.3.1)
+* Mengembangkan Deskripsi Arsitektur Teknologi Baseline (lihat Bagian 11.3.2)
+* Mengembangkan Deskripsi Arsitektur Teknologi Target (lihat Bagian 11.3.3)
+* Lakukan analisis kesenjangan (lihat Bagian 11.3.4)
+* Tentukan kandidat komponen roadmap (lihat Bagian 11.3.5)
+* Selesaikan dampak di Lanskap Arsitektur (lihat Bagian 11.3.6)
+* Lakukan tinjauan pemangku kepentingan formal (lihat Bagian 11.3.7)
+* Finalisasi Arsitektur Teknologi (lihat Bagian 11.3.8)
+* Buat Dokumen Definisi Arsitektur (lihat Bagian 11.3.9)
+
+### 11.3.1 Memilih Model Referensi, Sudut Pandang, dan Alat
+Meninjau dan memvalidasi serangkaian prinsip teknologi. Ini biasanya akan menjadi bagian dari seperangkat Prinsip Arsitektur yang menyeluruh. Panduan untuk mengembangkan dan menerapkan prinsip, dan kumpulan contoh prinsip teknologi, diberikan di Bagian III,Bab 20.
+
+Pilih sumber daya Arsitektur Teknologi yang relevan (model referensi, pola, dll.) dari Repositori Arsitektur (lihat Bagian V,Bab 37, di halaman 391), berdasarkan penggerak bisnis, pemangku kepentingan, dan kepedulian mereka.
+
+Pilih sudut pandang Arsitektur Teknologi yang relevan yang akan memungkinkan arsitek untuk menunjukkan bagaimana perhatian pemangku kepentingan ditangani dalam Arsitektur Teknologi.
+
+Identifikasi alat dan teknik yang sesuai untuk digunakan untuk pengambilan, pemodelan, dan analisis, terkait dengan sudut pandang yang dipilih. Bergantung pada tingkat kecanggihan yang diperlukan, ini mungkin terdiri dari dokumen dan spreadsheet sederhana, atau alat dan teknik pemodelan yang lebih canggih.
+
+#### 11.3.1.1 Menentukan Keseluruhan Proses Pemodelan
+Untuk setiap sudut pandang, pilih model yang diperlukan untuk mendukung tampilan spesifik yang diperlukan, dengan menggunakan alat atau metode yang dipilih. Pastikan bahwa semua kekhawatiran pemangku kepentingan tercakup. Jika tidak, buat model baru untuk mengatasinya, atau tingkatkan model yang sudah ada (lihat di atas).
+
+Proses untuk mengembangkan Arsitektur Teknologi menggabungkan langkah-langkah berikut:
+1. Menentukan taksonomi layanan teknologi dan komponen teknologi logis (termasuk standar)
+2. Identifikasi lokasi yang relevan di mana teknologi diterapkan
+3. Melakukan inventarisasi fisik teknologi yang dikerahkan dan abstrak hingga sesuai dengan taksonomi
+4. Lihatlah persyaratan aplikasi dan bisnis untuk teknologi
+5. Apakah teknologi yang ada cocok untuk tujuan memenuhi persyaratan baru (yaitu, apakah memenuhi persyaratan fungsional dan non-fungsional)?
+* Perbaiki taksonomi
+* Pemilihan produk (termasuk produk dependen)
+
+6. Tentukan konfigurasi teknologi yang dipilih
+7. Tentukan dampak
+* Ukuran dan biaya
+* Perencanaan kapasitas
+* Dampak instalasi/tata kelola/migrasi
+
+Pada fase awal ADM, keputusan tertentu yang dibuat seputar granularitas layanan dan batasan layanan akan berimplikasi pada komponen teknologi dan layanan teknologi. Area di mana Arsitektur Teknologi mungkin terpengaruh akan mencakup hal-hal berikut:
+
+* **Pertunjukan**: perincian layanan akan berdampak pada persyaratan layanan teknologi
+
+Layanan berbutir kasar berisi beberapa unit fungsionalitas dengan persyaratan non-fungsional yang bervariasi, sehingga kinerja platform harus dipertimbangkan. Selain itu, layanan berbutir kasar terkadang dapat berisi lebih banyak informasi daripada yang sebenarnya dibutuhkan oleh sistem yang meminta.
+
+* **Pemeliharaan**: jika perincian layanan terlalu kasar, maka memperkenalkan perubahan pada layanan tersebut menjadi sulit dan berdampak pada pemeliharaan layanan dan platform tempat pengirimannya
+
+* **Lokasi dan Latensi**: layanan mungkin berinteraksi satu sama lain melalui tautan jarak jauh dan komunikasi antar layanan akan memiliki latensi bawaan
+Menggambar batas layanan dan menetapkan perincian layanan harus mempertimbangkan dampak platform/lokasi dari komunikasi antar layanan ini.
+
+* **Ketersediaan**: pemanggilan layanan tunduk pada kegagalan jaringan dan/atau layanan
+Jadi ketersediaan komunikasi yang tinggi merupakan pertimbangan penting selama dekomposisi layanan dan menentukan perincian layanan
+
+Proses pemilihan produk dapat terjadi dalam fase Arsitektur Teknologi di mana produk yang ada digunakan kembali, kapasitas tambahan ditambahkan, atau keputusan pemilihan produk menjadi kendala selama inisiasi proyek.
+
+Jika pemilihan produk menyimpang dari standar yang ada, melibatkan upaya yang signifikan, atau berdampak luas, aktivitas ini harus ditandai sebagai peluang dan ditangani melalui fase Peluang & Solusi.
+
+
+
+
+
+
+
+
+
+
+
+***
+
 # Referenced Documents
 
 The following documents are referenced in the TOGAF standard:
