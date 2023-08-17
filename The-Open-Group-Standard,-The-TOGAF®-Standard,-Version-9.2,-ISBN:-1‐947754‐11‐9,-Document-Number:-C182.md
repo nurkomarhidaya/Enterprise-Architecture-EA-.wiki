@@ -3286,14 +3286,162 @@ Bab ini memberikan pengawasan arsitektur implementasi.
 Gambar 14-1 Fase G: Tata Kelola Implementasi
 
 ## 14.1 Tujuan
+Tujuan Fase G adalah untuk:
+* Pastikan kesesuaian dengan Arsitektur Target dengan implementasi proyek
+* Lakukan fungsi Tata Kelola Arsitektur yang sesuai untuk solusi dan setiap Permintaan Perubahan arsitektur yang digerakkan oleh implementasi
+
 ## 14.2 Masukan
+* Bagian ini mendefinisikan input ke Fase G.
+
 ### 14.2.1 Bahan Referensi Eksternal untuk Perusahaan
+* Bahan referensi arsitektur (lihat Bagian IV,Bagian 32.2.5)
+
 ### 14.2.2 Input Non-Arsitektural
+* Permintaan Pekerjaan Arsitektur (lihat Bagian IV,Bagian 32.2.17)
+* Penilaian Kemampuan (lihat Bagian IV,Bagian 32.2.10)
 
-## 14.3 Langkah
+### 14.2.3 Input Arsitektur
+1. Model Organisasi untuk Arsitektur Perusahaan (lihat Bagian IV,Bagian 32.2.16), termasuk: 
+* — Lingkup organisasi yang terkena dampak
+* — Penilaian kematangan, kesenjangan, dan pendekatan resolusi
+* — Peran dan tanggung jawab untuk tim arsitektur
+* - Kendala pada pekerjaan arsitektur
+* - Kebutuhan anggaran
+* — Strategi tata kelola dan dukungan
 
+2. Kerangka Kerja Arsitektur yang Disesuaikan (lihat Bagian IV,Bagian 32.2.21), termasuk:
+* — Metode arsitektur yang disesuaikan
+* — Konten arsitektur yang disesuaikan (kiriman dan artefak)
+* — Alat yang dikonfigurasi dan digunakan
 
+3. Pernyataan Pekerjaan Arsitektur (lihat Bagian IV,Bagian 32.2.20)
+4. Visi Arsitektur (lihat Bagian IV,Bagian 32.2.8)
+5. Repositori Arsitektur (lihat Bagian IV,Bagian 32.2.5), termasuk:
+* - Blok bangunan yang dapat digunakan kembali
+* — Model referensi yang tersedia untuk umum
+* — Model referensi khusus organisasi
+* - Standar organisasi
 
+6. Dokumen Definisi Arsitektur (lihat Bagian IV,Bagian 32.2.3)
+7. Spesifikasi Persyaratan Arsitektur (lihat Bagian IV,Bagian 32.2.6), termasuk: 
+* — Persyaratan arsitektur
+* — Hasil analisis kesenjangan (dari Arsitektur Bisnis, Data, Aplikasi, dan Teknologi)
+
+8. Roadmap Arsitektur (lihat Bagian IV,Bagian 32.2.7)
+9. Implementasi Model Tata Kelola (lihat Bagian IV,Bagian 32.2.15)
+10. Kontrak Arsitektur (standar) (lihat Bagian VI,Bab 43)
+11. Permintaan Pekerjaan Arsitektur (lihat Bagian IV,Bagian 32.2.17) diidentifikasi selama Fase E dan F
+12. Rencana Implementasi dan Migrasi (lihat Bagian IV,Bagian 32.2.14)
+
+## 14.3 Langkah (_Steps_)
+Tingkat detail yang dibahas dalam Fase G akan bergantung pada ruang lingkup dan tujuan dari upaya arsitektur secara keseluruhan.
+
+Urutan langkah-langkah dalam Fase G serta waktu dimulai dan diselesaikan secara formal harus disesuaikan dengan situasi yang dihadapi sesuai dengan Tata Kelola Arsitektur yang ditetapkan.
+
+Langkah-langkah dalam Fase G adalah sebagai berikut:
+* Konfirmasikan ruang lingkup dan prioritas penerapan dengan manajemen pengembangan (lihatBagian 14.3.1)
+* Identifikasi sumber daya dan keterampilan penyebaran (lihatBagian 14.3.2)
+* Panduan pengembangan penyebaran solusi (lihatBagian 14.3.3)
+* Lakukan tinjauan Kepatuhan Arsitektur Perusahaan (lihatBagian 14.3.4)
+* Menerapkan operasi bisnis dan TI (lihatBagian 14.3.5)
+* Lakukan review pasca-implementasi dan tutup implementasi (lihatBagian 14.3.6)
+
+### 14.3.1 Konfirmasi Ruang Lingkup dan Prioritas Penerapan dengan Manajemen Pengembangan
+* Tinjau hasil perencanaan migrasi dan buat rekomendasi tentang penerapan
+* Identifikasi prioritas Arsitektur Perusahaan untuk tim pengembangan
+* Identifikasi masalah penerapan dan buat rekomendasi
+* Identifikasi blok bangunan untuk penggantian, pembaruan, dll.
+* Melakukan gap analysis pada Enterprise Architecture dan framework solusi
+Kesenjangan dalam kerangka solusi perusahaan yang ada perlu diidentifikasi dan Solution Building Blocks (SBB) spesifik yang diperlukan untuk mengisi kesenjangan ini akan diidentifikasi oleh Arsitek Solusi. SBB ini mungkin memiliki hubungan satu-ke-satu atau banyak-ke-satu
+proyek. Arsitek Solusi perlu menentukan dengan tepat bagaimana hal ini akan dilakukan. Mungkin ada proyek lain yang mengerjakan kemampuan yang sama ini dan Arsitek Solusi perlu memastikan bahwa mereka dapat memanfaatkan nilai terbaik dari investasi ini.
+
+* Membuat laporan analisis kesenjangan
+
+### 14.3.2 Mengidentifikasi Sumber Daya dan Keterampilan Penerapan
+Sumber daya proyek akan mencakup sumber daya pengembangan yang perlu dididik dalam penyampaian Arsitektur Perusahaan secara keseluruhan dan ekspektasi dari proyek pengembangan dan implementasi spesifik.
+
+Pertimbangan berikut harus ditangani dalam langkah ini:
+* Identifikasi metode pengembangan sistem yang diperlukan untuk pengembangan solusi
+> Catatan : Ada berbagai metode dan alat pengembangan sistem yang tersedia untuk tim proyek. Metode idealnya harus dapat beroperasi dengan output arsitektur; misalnya, menghasilkan kode dari artefak arsitektur yang dikirimkan hingga saat ini. Hal ini dapat dicapai melalui penggunaan bahasa pemodelan yang digunakan untuk pengembangan Enterprise Architecture yang dapat ditangkap sebagai masukan untuk alat pengembangan sistem dan dengan demikian mengurangi biaya pengembangan solusi.
+
+* Pastikan bahwa metode pengembangan sistem memungkinkan umpan balik kepada tim arsitektur tentang desain
+
+### 14.3.3 Panduan Pengembangan Penyebaran Solusi
+1. Merumuskan rekomendasi proyek
+Untuk setiap proyek implementasi dan penerapan terpisah, lakukan hal berikut:
+* — Mendokumentasikan ruang lingkup proyek individu dalam analisis dampak
+* — Mendokumentasikan persyaratan strategis (dari perspektif arsitektural) dalam analisis dampak
+* — Permintaan Perubahan Dokumen (seperti dukungan untuk antarmuka standar) dalam analisis dampak
+* — Aturan dokumen untuk kesesuaian dalam analisis dampak
+* — Mendokumentasikan persyaratan garis waktu dari peta jalan dalam analisis dampak
+
+2. Kontrak Arsitektur Dokumen
+* — Dapatkan tanda tangan dari semua organisasi berkembang dan organisasi sponsor
+3. Perbarui direktori dan repositori Enterprise Continuum untuk mendapatkan solusi
+4. Memandu pengembangan model operasi bisnis & TI untuk layanan
+5. Menyediakan persyaratan layanan yang berasal dari Arsitektur Perusahaan
+6. Panduan definisi persyaratan operasional bisnis & TI
+7. Melakukan analisis kesenjangan antara Arsitektur Solusi dan operasi
+8. Menghasilkan Rencana Implementasi
+
+### 14.3.4 Melakukan Tinjauan Kepatuhan Arsitektur Perusahaan
+* Tinjau tata kelola implementasi yang sedang berlangsung dan Kepatuhan Arsitektur untuk setiap blok bangunan
+* Melakukan review pasca pengembangan
+* Tutup bagian pengembangan dari proyek penerapan
+
+### 14.3.5 Menerapkan Operasi Bisnis dan TI
+* Melaksanakan proyek penyebaran termasuk: implementasi pengiriman layanan TI; pelaksanaan penyampaian layanan bisnis; pengembangan keterampilan & implementasi pelatihan; publikasi dokumentasi komunikasi
+* Publikasikan Arsitektur Dasar baru ke Repositori Arsitektur dan perbarui repositori lain yang terpengaruh, seperti penyimpanan manajemen konfigurasi operasional
+
+### 14.3.6 Melakukan Tinjauan Pasca Implementasi dan Menutup Implementasi
+* Melakukan review pasca implementasi
+* Publikasikan ulasan dan tutup proyek
+
+Penutupan pada Fase G adalah saat solusi diterapkan sepenuhnya satu kali.
+
+14.4 Keluaran (_Outputs_)
+Keluaran Fase G dapat mencakup, namun tidak terbatas pada:
+1. Kontrak Arsitektur (ditandatangani) (lihat Bagian VI,Bab 43), seperti yang direkomendasikan dalam arsitektur yang diimplementasikan sesuai arsitektur
+2. Penilaian Kepatuhan (lihat Bagian IV,Bagian 32.2.13)
+3. Permintaan Perubahan (lihat Bagian IV,Bagian 32.2.11)
+4. Solusi sesuai arsitektur yang diterapkan termasuk:
+* — Sistem yang diimplementasikan sesuai arsitektur
+> **Catatan** : Sistem yang diimplementasikan sebenarnya merupakan output dari proses pengembangan. Namun, mengingat pentingnya output ini, maka dinyatakan di sini sebagai output dari ADM. Keterlibatan langsung staf arsitektur dalam implementasi akan bervariasi menurut kebijakan organisasi, seperti yang dijelaskan dalam Bagian VI,Bab 44.
+* — Repositori Arsitektur Terpopulasi
+* — Rekomendasi dan dispensasi kepatuhan arsitektur
+* — Rekomendasi tentang persyaratan penyampaian layanan
+* — Rekomendasi tentang metrik kinerja
+* — Perjanjian Tingkat Layanan (SLA)
+* — Architecture Vision, diperbarui setelah implementasi
+* — Dokumen Definisi Arsitektur, diperbarui setelah implementasi
+* — Model operasi bisnis dan TI untuk solusi yang diimplementasikan
+
+## 14.5 Pendekatan (Approach)
+Di sinilah semua informasi untuk keberhasilan pengelolaan berbagai proyek implementasi disatukan. Perhatikan bahwa, sejalan dengan Fase G, ada pelaksanaan proses pengembangan khusus organisasi, di mana pengembangan sebenarnya terjadi.
+
+Untuk memungkinkan realisasi awal dari nilai dan manfaat bisnis, dan untuk meminimalkan risiko dalam program transformasi dan migrasi, pendekatan yang disukai adalah menerapkan Arsitektur Target sebagai rangkaian transisi. Setiap transisi mewakili langkah tambahan menuju target, dan masing-masing memberikan manfaat bisnis dengan caranya sendiri. Oleh karena itu, pendekatan keseluruhan dalam Fase G adalah untuk:
+
+* Tetapkan program implementasi yang memungkinkan pengiriman Arsitektur Transisi yang disetujui untuk implementasi selama fase Perencanaan Migrasi
+* Mengadopsi jadwal penyebaran bertahap yang mencerminkan prioritas bisnis yang terkandung dalam Roadmap Arsitektur
+* Ikuti standar organisasi untuk Tata Kelola perusahaan, TI, dan Arsitektur
+* Gunakan pendekatan manajemen program/portofolio organisasi, jika ada
+* Tentukan kerangka kerja operasi untuk memastikan umur panjang yang efektif dari solusi yang diterapkan
+
+Fase G menetapkan hubungan antara arsitektur dan organisasi implementasi, melalui Kontrak Arsitektur.
+
+Rincian proyek dikembangkan, termasuk:
+* Nama, deskripsi, dan tujuan
+* Cakupan, kiriman, dan kendala
+* Ukuran efektivitas
+* Kriteria penerimaan
+* Risiko dan masalah
+
+Tata kelola implementasi terkait erat dengan Tata Kelola Arsitektur secara keseluruhan, yang dibahas di Bagian VI,Bab 44.
+
+Aspek kunci dari Fase G adalah memastikan kesesuaian dengan arsitektur yang ditentukan, tidak hanya oleh proyek implementasi, tetapi juga oleh proyek lain yang sedang berjalan di dalam perusahaan. Pertimbangan terkait hal ini dijelaskan secara rinci di Bagian VI,Bab 42.
+
+# Bab 15
+# Fase H: Manajemen Perubahan Arsitektur
 
 ***
 
