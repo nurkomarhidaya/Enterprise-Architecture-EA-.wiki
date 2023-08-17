@@ -731,7 +731,7 @@ Pedoman dan teknik individu dijelaskan secara terpisah, sehingga dapat dirujuk d
 
 Berikut ini adalah poin-poin penting tentang ADM:
 
-* ■ADM bersifat iteratif, atas seluruh proses, antara fase, dan dalam fase (lihat Bagian III,Bab 18) Untuk setiap iterasi ADM, keputusan baru harus diambil untuk:
+* ADM bersifat iteratif, atas seluruh proses, antara fase, dan dalam fase (lihat Bagian III,Bab 18) Untuk setiap iterasi ADM, keputusan baru harus diambil untuk:
 1. Luas cakupan perusahaan yang akan didefinisikan
 2. Tingkat detail yang akan ditentukan
 3. Luasnya jangka waktu yang dituju, termasuk jumlah dan luasnya jangka waktu antara
@@ -739,9 +739,9 @@ Berikut ini adalah poin-poin penting tentang ADM:
 5. Aset yang dibuat dalam iterasi sebelumnya dari siklus ADM dalam perusahaan
 6. Aset tersedia di tempat lain dalam industri (kerangka kerja lain, model sistem, model industri vertikal, dll.)
 
-* ■ Keputusan-keputusan ini harus didasarkan pada penilaian praktis ketersediaan sumber daya dan kompetensi, dan nilai yang secara realistis dapat diharapkan untuk diperoleh perusahaan dari lingkup pekerjaan arsitektur yang dipilih.
+* Keputusan-keputusan ini harus didasarkan pada penilaian praktis ketersediaan sumber daya dan kompetensi, dan nilai yang secara realistis dapat diharapkan untuk diperoleh perusahaan dari lingkup pekerjaan arsitektur yang dipilih.
 
-* ■ Sebagai metode generik, ADM dimaksudkan untuk digunakan oleh perusahaan di berbagai geografi yang berbeda dan diterapkan di sektor vertikal/jenis industri yang berbeda.
+* Sebagai metode generik, ADM dimaksudkan untuk digunakan oleh perusahaan di berbagai geografi yang berbeda dan diterapkan di sektor vertikal/jenis industri yang berbeda.
 
 Dengan demikian, mungkin, tetapi tidak harus, disesuaikan dengan kebutuhan khusus. Misalnya, ini dapat digunakan bersama dengan serangkaian hasil kerja dari kerangka kerja lain, jika hal ini dianggap lebih sesuai untuk organisasi tertentu. (Misalnya, banyak lembaga Federal AS telah mengembangkan kerangka kerja individu yang menentukan kiriman khusus untuk kebutuhan departemen khusus mereka.)
 Masalah-masalah ini dipertimbangkan secara rinci diBagian 4.3.
