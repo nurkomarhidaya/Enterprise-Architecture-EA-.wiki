@@ -3918,11 +3918,59 @@ Beberapa siklus iterasi dapat dijalankan sekali, sedangkan yang lain memiliki ju
 
 Saat mempertimbangkan penggunaan siklus iterasi, perlu juga mempertimbangkan di mana menempatkan pos pemeriksaan yang sesuai dalam proses. Jika tingkat keterlibatan pemangku kepentingan yang diharapkan tinggi, mungkin masuk akal untuk melakukan pos pemeriksaan yang sangat sering namun informal untuk memastikan bahwa proses berjalan sesuai arah yang diinginkan. Jika pemangku kepentingan kurang terlibat, pos pemeriksaan mungkin lebih jarang tetapi lebih formal. Titik pemeriksaan pada penyelesaian setiap siklus iterasi, atau pada akhir beberapa siklus iterasi, adalah hal biasa.
 
-### 18.5.1 Iterasi antar Siklus ADM
+### 18.5.1 Iterasi antar Siklus ADM (_Iteration between ADM Cycles_)
 Setiap iterasi menyelesaikan siklus ADM pada satu tingkat Deskripsi Arsitektur. Pendekatan terhadap ADM ini menggunakan Fase F (Perencanaan Migrasi) untuk memulai proyek pengembangan arsitektur baru yang lebih detail. Pendekatan ini diilustrasikan dalamGambar 18-3. Jenis iterasi ini menyoroti perlunya arsitektur tingkat tinggi untuk memandu dan membatasi arsitektur yang lebih detail. Ini juga menyoroti bahwa Lanskap Arsitektur lengkap dikembangkan oleh beberapa iterasi ADM.
+
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/d7d11f98-948c-4b74-9126-84ef69bd6d27)
+Gambar 18-3 Contoh Hierarki Proses ADM
+
+### 18.5.2 Iterasi dalam Siklus ADM
+Setiap siklus iterasi melintasi beberapa fase TOGAF ADM. Tabel berikut menunjukkan pada tingkat tinggi fase mana yang harus diselesaikan untuk siklus iterasi mana, menunjukkan aktivitas yang merupakan inti (yaitu, fokus utama iterasi), aktivitas yang ringan (yaitu, fokus sekunder iterasi), dan kegiatan yang mungkin dilakukan secara informal (yaitu, beberapa kegiatan dapat dilakukan, tetapi tidak disebutkan secara eksplisit dalam ADM).
+
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/9b3c7582-2937-40dd-8eab-d7f4e4713d72)
+Gambar 18-4 Aktivitas dengan Iterasi untuk Definisi Arsitektur Dasar Pertama
+
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/9e06f4fa-8300-4d72-a66d-6318eb95e2af)
+Gambar 18-5 Aktivitas dengan Iterasi untuk Definisi Arsitektur Target Pertama
+
+Siklus iterasi yang disarankan yang dipetakan ke fase TOGAF dijelaskan dalam tabel berikut:
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/ce0601fe-2b4e-4e33-b5e1-03dbfda61267)
+
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/8f14ed96-ebc3-4cbf-832f-e1236983dbab)
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/0b7c104f-0a84-497d-841d-2e1be21f008f)
+
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/e5237036-86f4-4abb-ad16-ad7bc56cc995)
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/b7186445-2a57-46fb-847f-d7ea24948a31)
+
+
+## 18.6 Kesimpulan (Conclusions)
+Semua teknik ini adalah aplikasi ADM yang valid. Dikombinasikan bersama, mereka mewakili bagaimana ADM dapat digunakan dalam praktik. ADM harus selalu digunakan dalam proses berulang. Bagaimana proses ini dilakukan tergantung pada faktor organisasi. Faktor-faktor tertentu untuk dipertimbangkan meliputi:
+
+* Formalitas dan sifat dari pos pemeriksaan proses yang ditetapkan dalam organisasi
+> Apakah organisasi mengamanatkan bahwa kelompok kegiatan tertentu dilakukan di antara pos pemeriksaan? Apakah organisasi mengamanatkan bahwa kegiatan tertentu harus diselesaikan sebelum kegiatan lain dapat dilakukan ?
+* Tingkat keterlibatan pemangku kepentingan yang diharapkan dalam proses
+> Apakah pemangku kepentingan berharap untuk terlibat erat dalam pengembangan solusi, atau apakah mereka mengharapkan untuk melihat satu set lengkap hasil untuk ditinjau dan disetujui?
+* Jumlah tim yang terlibat dan hubungan antara tim yang berbeda (The number of teams involved and the relationships between different teams)
+> Apakah seluruh arsitektur dikembangkan oleh tim tertentu, atau apakah ada hierarki tim dengan hubungan tata kelola di antara mereka?
+* Kematangan area solusi dan jumlah pengerjaan ulang dan penyempurnaan yang diharapkan diperlukan untuk sampai pada solusi yang dapat diterima (The maturity of the solution area and the expected amount of rework and refinement required to arrive at an acceptable solution )
+> Bisakah solusi dicapai dalam sekali jalan, atau apakah itu memerlukan pembuktian konsep dan pekerjaan pembuatan prototipe yang ekstensif untuk mengembangkan hasil yang sesuai?
+* Sikap terhadap risiko (Attitude to risk)
+> Apakah budaya organisasi bereaksi negatif terhadap produk kerja setengah jadi yang diedarkan? Apakah budaya organisasi memerlukan solusi untuk dibuktikan dalam lingkungan percobaan sebelum dapat diimplementasikan untuk aplikasi arus utama?
+* Kelas pertunangan (The class of engagement)
+> Apa konteks pengembangan Enterprise Architecture?
+
+***
+# Bab 19
+# Menerapkan ADM di Lanskap Arsitektur
+
+19.1 Ikhtisar
+
+19.2 Arsitektur Lansekap
+
 
 
 ***
+
 
 
 
