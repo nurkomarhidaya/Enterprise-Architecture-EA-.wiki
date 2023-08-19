@@ -3774,8 +3774,156 @@ Ada sejumlah besar, dan terus meningkat, alat Komersial Off-The-Shelf (COTS) yan
 # Bagian III:
 # Pedoman dan Teknik ADM (ADM Guidelines and Techniques)
 
+# Bab 17
+# Pengantar Bagian III
+Bab ini memberikan pengenalan pedoman dan teknik yang diberikan dalam Bagian III: Pedoman & Teknik ADM.2 
+
+## 17.1 Pedoman Penyesuaian Proses ADM
+Proses Metode Pengembangan Arsitektur (ADM) dapat diadaptasi untuk menangani sejumlah skenario penggunaan yang berbeda, termasuk gaya proses yang berbeda (misalnya, penggunaan iterasi) dan juga arsitektur spesialis tertentu (seperti keamanan). Panduan yang termasuk dalam bagian ini adalah sebagai berikut:
+
+* Menerapkan Iterasi ke ADM (lihat Bab 18) membahas konsep iterasi dan menunjukkan strategi potensial untuk menerapkan konsep iterasi ke ADM
+* Menerapkan ADM di Lanskap Arsitektur (lihat Bab 19) membahas berbagai jenis keterlibatan arsitektur yang mungkin terjadi pada berbagai tingkat perusahaan — bagian ini kemudian juga membahas bagaimana proses ADM dapat difokuskan untuk mendukung berbagai jenis keterlibatan
+
+## 17.2 Teknik Pengembangan Arsitektur
+Teknik berikut dijelaskan dalam Bagian III: Pedoman & Teknik ADM untuk mendukung tugas-tugas tertentu dalam ADM:
+* Prinsip Arsitektur (lihat Bab 20)—prinsip untuk penggunaan dan penyebaran sumber daya TI di seluruh perusahaan — menjelaskan cara mengembangkan seperangkat aturan umum dan panduan untuk arsitektur yang sedang dikembangkan
+* Manajemen Pemangku Kepentingan (lihat Bab 21) menjelaskan manajemen pemangku kepentingan, sebuah disiplin penting yang dapat digunakan oleh praktisi arsitektur yang sukses untuk mendapatkan dukungan untuk proyek mereka
+* Pola Arsitektur (lihat Bab 22) memberikan panduan dalam menggunakan pola arsitektur
+* Analisis Kesenjangan (lihat Bab 23) menjelaskan teknik yang dikenal sebagai analisis kesenjangan; itu banyak digunakan dalam TOGAF ADM untuk memvalidasi arsitektur yang sedang dikembangkan
+* Teknik Perencanaan Migrasi (lihat Bab 24) menjelaskan sejumlah teknik untuk mendukung perencanaan migrasi di Fase E dan F
+* Persyaratan Interoperabilitas (lihatBab 25) menjelaskan teknik untuk menentukan persyaratan interoperabilitas
+* Penilaian Kesiapan Transformasi Bisnis (lihatBab 26) menjelaskan teknik untuk mengidentifikasi masalah transformasi bisnis
+* Manajemen Risiko (lihatBab 27) menjelaskan teknik untuk mengelola risiko selama proyek arsitektur/transformasi bisnis
+* Perencanaan Berbasis Kemampuan (lihatBab 28) menjelaskan teknik perencanaan berbasis kemampuan
+
+## 17.3 Menggunakan Kerangka TOGAF dengan Gaya Arsitektur yang Berbeda
+Kerangka TOGAF dirancang agar fleksibel dan dapat digunakan dengan berbagai gaya arsitektur. Informasi lebih lanjut dapat ditemukan di Panduan berikut:
+* Mengintegrasikan Risiko dan Keamanan dalam TOGAF®Arsitektur Perusahaan
+* TOGAF®Panduan Seri: Menggunakan TOGAF®Kerangka untuk Mendefinisikan dan Mengatur Arsitektur Berorientasi Layanan
+
+Gaya arsitektur berbeda dalam hal fokus, bentuk, teknik, bahan, subjek, dan periode waktu. Beberapa gaya dapat dianggap modis, yang lain berfokus pada aspek tertentu dari Arsitektur Perusahaan. Standar TOGAF adalah kerangka umum yang dimaksudkan untuk digunakan di berbagai lingkungan. Ini adalah kerangka kerja yang fleksibel dan dapat diperluas yang dapat dengan mudah disesuaikan dengan sejumlah gaya arsitektur.
+
+Lanskap Arsitektur suatu organisasi dapat diharapkan memuat karya arsitektur yang dikembangkan dalam banyak gaya arsitektur. Standar TOGAF memastikan bahwa kebutuhan setiap pemangku kepentingan ditangani secara tepat dalam konteks pemangku kepentingan lainnya dan Arsitektur Baseline.
+
+Saat menggunakan standar TOGAF untuk mendukung gaya arsitektur tertentu, praktisi harus mempertimbangkan kombinasi fitur khas di mana arsitektur dilakukan atau diekspresikan. Sebagai langkah pertama, ciri khas suatu gaya harus diidentifikasi.
+
+Misalnya, definisi Open Group untuk SOA mengidentifikasi fitur-fitur khusus berikut:
+* Ini didasarkan pada desain layanan — yang mencerminkan aktivitas bisnis dunia nyata — yang terdiri dari proses bisnis perusahaan (atau antar perusahaan).
+* Representasi layanan menggunakan deskripsi bisnis untuk menyediakan konteks (yaitu, proses bisnis, tujuan, aturan, kebijakan, antarmuka layanan, dan komponen layanan) dan mengimplementasikan layanan menggunakan orkestrasi layanan
+* Ini menempatkan persyaratan unik pada infrastruktur — disarankan agar implementasi menggunakan standar terbuka untuk mewujudkan interoperabilitas dan transparansi lokasi
+* Implementasi bersifat spesifik lingkungan — mereka dibatasi atau diaktifkan oleh konteks dan harus dijelaskan dalam konteks itu
+
+Langkah kedua adalah menentukan bagaimana ciri-ciri khusus ini akan ditangani. Mengatasi gaya yang khas seharusnya tidak memerlukan perubahan signifikan pada kerangka TOGAF; melainkan harus menyesuaikan model, sudut pandang, dan alat yang digunakan oleh praktisi.
+
+Dalam Fase B, Fase C, dan Fase D, praktisi diharapkan untuk memilih sumber daya arsitektur yang relevan, termasuk model, sudut pandang, dan alat, untuk mendeskripsikan domain arsitektur dengan tepat dan menunjukkan bahwa kekhawatiran pemangku kepentingan telah ditangani (lihat Bagian II, Bagian 7.3.1,Bagian 9.3.1,Bagian 10.3.1, DanBagian 11.3.1). Tergantung pada fitur khas, berbeda gaya arsitektural akan menambah elemen baru yang harus dideskripsikan, menonjolkan elemen yang ada, menyesuaikan notasi yang digunakan untuk mendeskripsikan arsitektur, dan memfokuskan arsitek pada beberapa pemangku kepentingan atau perhatian pemangku kepentingan.
+
+Mengatasi fitur khas biasanya akan mencakup ekstensi ke Metamodel Konten Arsitektur dan penggunaan notasi khusus atau teknik pemodelan dan identifikasi sudut pandang. Apakah gaya tersebut dominan akan menentukan apakah perlu meninjau kembali Fase Awal dan membuat perubahan pada Kemampuan Arsitektur atau apakah dukungan untuk fitur pembeda dimungkinkan dalam lingkup pemilihan yang diharapkan dalam satu siklus ADM.
+
+Model referensi khusus gaya dan model kematangan adalah alat yang umum digunakan yang mendukung seorang praktisi.
+
+Selama masa pakai kerangka TOGAF, banyak gaya arsitektur telah dikembangkan untuk mengatasi masalah utama yang dihadapi para praktisi dan untuk menunjukkan bagaimana kerangka TOGAF dapat dibuat lebih relevan dalam konteks yang ditentukan.
+
+Beberapa di antaranya telah dikembangkan oleh Forum Kelompok Terbuka dan Kelompok Kerja yang bekerja di bidang tertentu dan telah diterbitkan dalam Panduan, Buku Putih, dan Standar. Contohnya meliputi:
+
+* TOGAF®Panduan Seri: Menggunakan TOGAF®Kerangka untuk Mendefinisikan dan Mengatur Arsitektur Berorientasi Layanan
+* Mengintegrasikan Risiko dan Keamanan dalam TOGAF®Arsitektur Perusahaan
+
+Beberapa di antaranya telah dikembangkan secara kolaboratif antara The Open Group dan badan lainnya. Contohnya meliputi:
+* TOGAF®dan SABSA®Integrasi
+* Mengintegrasikan TOGAF®Standar dengan BIAN Service Landscape
+* Menjajaki Sinergi antar TOGAF®dan Frameworkx
+* TOGAF®9 dan DoDAF 2.0
+
+Perpustakaan TOGAF (lihat https://publications.opengroup.org/togaf-library) termasuk daftar dokumen yang terus berkembang yang memberikan saran dan panduan untuk penerapan kerangka TOGAF dalam konteks tertentu.
 
 ***
+# Bab 18
+# Menerapkan Iterasi ke ADM (Applying Iteration to the ADM)
+
+# 18.1 Ikhtisar (Overview)
+
+Representasi grafis dari TOGAF ADM, seperti yang ditunjukkan padaGambar 4-1, dan deskripsi fase ADM secara terpisah sesuai urutan di Bagian II, dapat dibaca untuk mengimplikasikan metodologi air terjun deterministik. Metode presentasi ini disediakan untuk tujuan mengkomunikasikan dengan cepat dasar-dasar pengembangan arsitektur dan siklus hidup arsitektur. Dalam praktiknya, dua konsep utama digunakan untuk mengelola kompleksitas pengembangan Arsitektur Perusahaan dan mengelola siklus hidupnya — iterasi dan level (lihatBab 19). Kedua konsep tersebut terkait erat.
+
+ADM mendukung sejumlah konsep yang dicirikan sebagai iterasi. Pertama, iterasi menjelaskan proses keduanya menggambarkan Lanskap Arsitektur yang komprehensif melalui beberapa siklus ADM berdasarkan inisiatif individu yang terikat pada ruang lingkup Permintaan Pekerjaan Arsitektur. Kedua, iterasi menjelaskan proses integrasi pengembangan arsitektur dimana aktivitas yang dijelaskan dalam fase ADM berbeda berinteraksi untuk menghasilkan arsitektur terintegrasi. Untuk menggambarkan aktivitas dan output secara ringkas, iterasi terakhir ini dijelaskan secara berurutan. Ketiga, iterasi menjelaskan proses mengelola perubahan terhadap Kemampuan Arsitektur organisasi.
+
+Iterasi untuk mengembangkan Lanskap Arsitektur yang komprehensif:
+* Proyek akan dilaksanakan melalui seluruh siklus ADM, dimulai dengan Fase A
+> Setiap siklus ADM akan diikat dengan Request for Architecture Work. Keluaran arsitektur akan mengisi Lansekap Arsitektur, baik memperluas lanskap yang dijelaskan, atau mengubah lanskap jika diperlukan.
+* Proyek terpisah dapat mengoperasikan siklus ADM mereka sendiri secara bersamaan, dengan hubungan antara proyek yang berbeda
+* Satu proyek dapat memicu dimulainya proyek lain
+> Biasanya, ini digunakan saat inisiatif arsitektur tingkat tinggi mengidentifikasi peluang atau solusi yang memerlukan arsitektur lebih detail, atau saat proyek mengidentifikasi dampak lanskap di luar cakupan Permintaan Pekerjaan Arsitekturnya.
+
+Iterasi dalam siklus ADM (Iterasi Pengembangan Arsitektur):
+* Proyek dapat mengoperasikan beberapa fase ADM secara bersamaan
+> Biasanya, ini digunakan untuk mengelola hubungan timbal balik antara Arsitektur Bisnis, Arsitektur Sistem Informasi, dan Arsitektur Teknologi.
+* Proyek dapat berputar di antara fase-fase ADM, dalam siklus terencana yang mencakup beberapa fase Biasanya, ini digunakan untuk menyatu pada Arsitektur Target yang mendetail saat level yang lebih tinggi arsitektur tidak ada untuk menyediakan konteks dan kendala.
+* Proyek dapat kembali ke fase sebelumnya untuk berputar kembali dan memperbarui produk kerja dengan informasi baru
+> Biasanya, ini digunakan untuk menyatukan Roadmap Arsitektur yang dapat dieksekusi atau Rencana Implementasi dan Migrasi, ketika detail implementasi dan ruang lingkup perubahan memicu perubahan atau memprioritaskan kembali persyaratan pemangku kepentingan.
+
+Iterasi untuk mengelola Kemampuan Arsitektur (Iterasi Kemampuan Arsitektur):
+* Proyek mungkin memerlukan iterasi baru dari Fase Pendahuluan untuk (kembali) membangun aspek Kemampuan Arsitektur yang diidentifikasi dalam Fase A untuk menangani Permintaan Pekerjaan Arsitektur
+* Proyek mungkin memerlukan iterasi baru dari Fase Awal untuk menyesuaikan Kemampuan Arsitektur organisasi sebagai hasil dari identifikasi persyaratan baru atau perubahan untuk Kemampuan Arsitektur sebagai hasil dari Permintaan Perubahan di Fase H
+
+## 18.2 Siklus Iterasi (Iteration Cycles)
+Siklus iterasi yang disarankan untuk TOGAF ADM ditunjukkan padaGambar 18-1, dan dapat digunakan untuk mengelompokkan aktivitas arsitektur terkait secara efektif untuk mencapai tujuan tertentu. Siklus iterasi ini direferensikan dalamBagian 18.3DanBagian 18.5.
+
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/21a8034c-3e23-4ee6-90df-d66f28d79ec7)
+Gambar 18-1 Siklus Iterasi
+
+* **Kemampuan Arsitektur** iterasi mendukung penciptaan3dan evolusi Kemampuan Arsitektur yang diperlukan
+> Ini termasuk mobilisasi awal aktivitas arsitektur untuk tujuan tertentu atau jenis keterlibatan arsitektur dengan menetapkan atau menyesuaikan pendekatan arsitektur, prinsip, ruang lingkup, visi, dan tata kelola.
+* **Pengembangan Arsitektur** iterasi memungkinkan pembuatan konten arsitektur dengan bersepeda melalui, atau mengintegrasikan, fase Bisnis, Sistem Informasi, dan Arsitektur Teknologi
+> Iterasi ini memastikan bahwa arsitektur dipertimbangkan secara keseluruhan. Dalam jenis tinjauan pemangku kepentingan iterasi biasanya lebih luas. Saat iterasi menyatu pada target, perluasan ke fase Peluang & Solusi dan Perencanaan Migrasi memastikan bahwa penerapan arsitektur dipertimbangkan saat arsitektur diselesaikan.
+* **Perencanaan Transisi** iterasi mendukung pembuatan roadmap perubahan formal untuk arsitektur yang ditentukan
+* **Tata Kelola Arsitektur** iterasi mendukung tata kelola aktivitas perubahan yang berkembang menuju Arsitektur Target yang ditentukan
+
+## 18.3 Kelas Keterlibatan Arsitektur
+Fungsi arsitektur atau organisasi layanan dapat dipanggil untuk membantu perusahaan dalam sejumlah konteks yang berbeda, karena arsitektur yang dikembangkan dapat berkisar dari ringkasan hingga detail, cakupan luas hingga sempit, dan kondisi saat ini hingga kondisi masa depan. Dalam konteks ini konsep iterasi harus digunakan dalam mengembangkan arsitektur.
+
+Biasanya, ada tiga bidang keterlibatan untuk arsitek:
+* I**dentifikasi Perubahan yang Diperlukan** : di luar konteks inisiatif perubahan apa pun, arsitektur dapat digunakan sebagai teknik untuk memberikan visibilitas kapabilitas TI guna mendukung pengambilan keputusan strategis dan penyelarasan eksekusi
+* **Definisi Perubahan** : dimana perubahan telah diidentifikasi, arsitektur dapat digunakan sebagai teknik untuk mendefinisikan sifat dan tingkat perubahan secara terstruktur
+> Dalam inisiatif perubahan skala besar, arsitektur dapat dikembangkan untuk memberikan Definisi Arsitektur yang terperinci untuk inisiatif perubahan yang dibatasi oleh ruang lingkup program atau portofolio.
+* **Implementasi Perubahan**: arsitektur di semua tingkat perusahaan dapat digunakan sebagai teknik untuk menyediakan tata kelola desain untuk mengubah inisiatif dengan menyediakan visibilitas gambaran besar, menyediakan kendala struktural, dan menentukan kriteria untuk mengevaluasi keputusan teknis
+
+Gambar 18-2 dan tabel berikut menunjukkan kelas keterlibatan Arsitektur Perusahaan.
+
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/e679f2b3-fc50-4d87-a6b1-de4727769abc)
+
+Masing-masing jenis keterlibatan arsitektur ini dijelaskan dalam tabel di bawah ini.
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/6f66c45e-fc0a-4a25-8c8d-ab33adde3ef9)
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/3e34443a-1c21-4d56-a08e-04009c9a2af7)
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/af40f77e-ee33-46b5-9278-1516580653f1)
+
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/7c79d269-78c3-4947-a5ab-efdb61790e0d)
+
+Kelas keterlibatan arsitektur yang berbeda pada tingkat perusahaan yang berbeda akan membutuhkan fokus pada area tertentu, seperti yang ditunjukkan di bawah ini.
+![image](https://github.com/nurkomarhidaya/Enterpri* * se-Architecture-EA-/assets/36031213/3a407895-aac1-452b-9753-7c78778daba2)
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/7e963dc0-98dc-4ab0-8d10-9444f73dd469)
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/6f08988b-0412-473e-8c79-8a97606696f8)
+
+## 18.4 Pendekatan Pengembangan Arsitektur (_Approaches to Architecture Development_)
+Dua pendekatan dapat diadopsi dalam ADM untuk pengembangan arsitektur:
+* Dasar Pertama (_Baseline First:_): dalam gaya ini, penilaian lanskap dasar digunakan untuk mengidentifikasi area masalah dan peluang perbaikan
+> Proses ini paling cocok bila baselinenya rumit, tidak dipahami dengan jelas, atau disepakati. Pendekatan ini umum di mana unit organisasi memiliki tingkat otonomi yang tinggi.
+* Sasaran Pertama (_Target First_): dalam gaya ini, solusi target dijabarkan secara detail dan kemudian dipetakan kembali ke baseline, untuk mengidentifikasi aktivitas perubahan
+> Proses ini cocok ketika negara target disetujui pada tingkat tinggi dan di mana perusahaan ingin secara efektif beralih ke model target
+
+Biasanya, jika garis dasar dipahami secara luas, nilai yang lebih tinggi akan diperoleh dengan berfokus pada target terlebih dahulu kemudian garis dasar sejauh yang diperlukan untuk mengidentifikasi perubahan.
+
+Dalam istilah praktis, tim arsitektur akan selalu memberikan pertimbangan informal pada baseline saat menganalisis target (dandan sebaliknya). Dalam situasi di mana baseline dan target diharapkan dipertimbangkan secara paralel oleh pemangku kepentingan, disarankan agar tim arsitektur memfokuskan prioritas pada satu keadaan untuk mempertahankan fokus dan konsistensi eksekusi.
+
+## 18.5 Pertimbangan Iterasi (_Iteration Considerations_)
+Beberapa siklus iterasi dapat dijalankan sekali, sedangkan yang lain memiliki jumlah siklus minimum alami. Untuk beberapa siklus iterasi, setiap iterasi mengikuti proses yang sama; di mana ada lebih dari satu iterasi dalam satu siklus, prosesnya sedikit berbeda untuk setiap iterasi.
+
+Saat mempertimbangkan penggunaan siklus iterasi, perlu juga mempertimbangkan di mana menempatkan pos pemeriksaan yang sesuai dalam proses. Jika tingkat keterlibatan pemangku kepentingan yang diharapkan tinggi, mungkin masuk akal untuk melakukan pos pemeriksaan yang sangat sering namun informal untuk memastikan bahwa proses berjalan sesuai arah yang diinginkan. Jika pemangku kepentingan kurang terlibat, pos pemeriksaan mungkin lebih jarang tetapi lebih formal. Titik pemeriksaan pada penyelesaian setiap siklus iterasi, atau pada akhir beberapa siklus iterasi, adalah hal biasa.
+
+### 18.5.1 Iterasi antar Siklus ADM
+Setiap iterasi menyelesaikan siklus ADM pada satu tingkat Deskripsi Arsitektur. Pendekatan terhadap ADM ini menggunakan Fase F (Perencanaan Migrasi) untuk memulai proyek pengembangan arsitektur baru yang lebih detail. Pendekatan ini diilustrasikan dalamGambar 18-3. Jenis iterasi ini menyoroti perlunya arsitektur tingkat tinggi untuk memandu dan membatasi arsitektur yang lebih detail. Ini juga menyoroti bahwa Lanskap Arsitektur lengkap dikembangkan oleh beberapa iterasi ADM.
+
+
+***
+
 
 
 
