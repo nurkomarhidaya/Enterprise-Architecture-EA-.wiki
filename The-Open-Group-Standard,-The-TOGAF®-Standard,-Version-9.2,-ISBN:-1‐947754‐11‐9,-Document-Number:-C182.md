@@ -4063,6 +4063,133 @@ Setiap Prinsip Arsitektur harus secara jelas terkait kembali ke tujuan bisnis da
 ## 20.3 Komponen Prinsip Arsitektur (Components of Architecture Principles)
 Sangat berguna untuk memiliki cara standar dalam mendefinisikan prinsip. Selain pernyataan definisi, setiap prinsip harus memiliki pernyataan rasional dan implikasi terkait, baik untuk mempromosikan pemahaman dan penerimaan prinsip itu sendiri, dan untuk mendukung penggunaan prinsip dalam menjelaskan dan membenarkan mengapa keputusan tertentu dibuat.
 
+Templat yang direkomendasikan diberikan di Tabel 20-1.
+
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/327572cf-438a-4475-9e39-a4fb6131e361)
+
+Tabel 20-1 Format yang Direkomendasikan untuk Menentukan Prinsip
+
+## 20.4 Mengembangkan Prinsip Arsitektur (Developing Architecture Principles)
+Prinsip Arsitektur biasanya dikembangkan oleh Arsitek Perusahaan, bersama dengan pemangku kepentingan utama, dan disetujui oleh Dewan Arsitektur.
+
+Prinsip Arsitektur akan diinformasikan oleh prinsip di tingkat perusahaan, jika ada.
+
+Prinsip Arsitektur harus dapat dilacak dengan jelas dan diartikulasikan dengan jelas untuk memandu pengambilan keputusan. Mereka dipilih untuk memastikan keselarasan arsitektur dan implementasi Arsitektur Target dengan strategi dan visi bisnis.
+
+Secara khusus, pengembangan Prinsip Arsitektur biasanya dipengaruhi oleh hal-hal berikut:
+* **Misi dan rencana perusahaan (Enterprise mission and plans:)**: misi, rencana, dan infrastruktur organisasi perusahaan
+* **Inisiatif strategis perusahaan (Enterprise strategic initiatives:)**: karakteristik perusahaan — kekuatan, kelemahan, peluang, dan ancamannya — dan inisiatif seluruh perusahaan saat ini (seperti peningkatan proses dan manajemen mutu)
+* **Kendala eksternal (External constraints:)**: faktor pasar (persyaratan waktu ke pasar, harapan pelanggan, dll.); perundang-undangan yang ada dan potensial
+* **Sistem dan teknologi saat ini (Current systems and technology)**: kumpulan sumber daya informasi yang digunakan dalam perusahaan, termasuk dokumentasi sistem, inventaris peralatan, diagram konfigurasi jaringan, kebijakan, dan prosedur
+* **Tren industri yang muncul (Emerging industry trends)**: prediksi tentang faktor ekonomi, politik, teknis, dan pasar yang mempengaruhi lingkungan perusahaan
+
+### 20.4.1 Kualitas Prinsip (Qualities of Principles)
+Hanya memiliki pernyataan tertulis yang disebut prinsip tidak berarti bahwa prinsip itu baik, meskipun semua orang setuju dengannya.
+
+Serangkaian prinsip yang baik akan dibangun dalam keyakinan dan nilai-nilai organisasi dan dinyatakan dalam bahasa yang dipahami dan digunakan oleh bisnis. Prinsip harus sedikit jumlahnya, berorientasi pada masa depan, dan didukung dan diperjuangkan oleh manajemen senior. Mereka memberikan dasar yang kuat untuk membuat keputusan arsitektur dan perencanaan, membingkai kebijakan, prosedur, dan standar, dan mendukung penyelesaian situasi yang kontradiktif. Serangkaian prinsip yang buruk akan segera menjadi tidak digunakan, dan arsitektur, kebijakan, dan standar yang dihasilkan akan tampak sewenang-wenang atau mementingkan diri sendiri, sehingga kurang kredibilitas. Pada dasarnya, prinsip mendorong perilaku.
+
+Ada lima kriteria yang membedakan seperangkat prinsip yang baik:
+1. Dapat dimengerti (Understandable): prinsip dasar dapat dengan cepat dipahami dan dipahami oleh individu di seluruh organisasi
+
+Maksud dari prinsip tersebut jelas dan tidak ambigu, sehingga pelanggaran baik disengaja maupun tidak dapat diminimalkan.
+
+2. Kokoh (Robust): memungkinkan keputusan berkualitas baik tentang arsitektur dan rencana yang akan dibuat, dan kebijakan dan standar yang dapat diterapkan akan dibuat
+
+Setiap prinsip harus cukup definitif dan tepat untuk mendukung pengambilan keputusan yang konsisten dalam situasi yang kompleks dan berpotensi kontroversial.
+
+3. Menyelesaikan (Complete): setiap prinsip berpotensi penting yang mengatur pengelolaan informasi dan teknologi untuk organisasi didefinisikan — prinsip mencakup setiap situasi yang dirasakan
+
+4. Konsisten (Consistent): kepatuhan yang ketat terhadap satu prinsip mungkin memerlukan penafsiran yang longgar terhadap prinsip lain
+
+Serangkaian prinsip harus diungkapkan dengan cara yang memungkinkan keseimbangan interpretasi. Prinsip tidak boleh bertentangan sampai pada titik di mana berpegang pada satu prinsip akan melanggar semangat yang lain. Setiap kata dalam pernyataan prinsip harus dipilih dengan hati-hati untuk memungkinkan interpretasi yang konsisten namun fleksibel.
+
+5. Stabil (Stable): prinsip harus bertahan, namun mampu mengakomodasi perubahan
+
+Proses amandemen harus ditetapkan untuk menambah, menghapus, atau mengubah prinsip-prinsip setelah mereka diratifikasi pada awalnya.
+
+## 20.5 Menerapkan Prinsip Arsitektur (Applying Architecture Principles)
+Prinsip Arsitektur digunakan untuk menangkap kebenaran mendasar tentang bagaimana perusahaan akan menggunakan dan menyebarkan sumber daya dan aset TI. Prinsip-prinsip tersebut digunakan dalam beberapa cara yang berbeda:
+
+1. Untuk menyediakan kerangka kerja di mana perusahaan dapat mulai membuat keputusan sadar tentang Arsitektur Perusahaan dan proyek yang mengimplementasikan Arsitektur Perusahaan target
+2. Sebagai panduan untuk menetapkan kriteria evaluasi yang relevan, sehingga memberikan pengaruh yang kuat pada pemilihan produk, solusi, atau arsitektur solusi pada tahap selanjutnya dalam mengelola kepatuhan terhadap Arsitektur Perusahaan
+3. Sebagai driver untuk menentukan persyaratan fungsional dari arsitektur
+4. Sebagai masukan untuk menilai implementasi yang ada dan portofolio strategis, untuk kesesuaian dengan arsitektur yang ditetapkan; penilaian ini akan memberikan wawasan berharga tentang aktivitas transisi yang diperlukan untuk mengimplementasikan arsitektur, untuk mendukung tujuan dan prioritas bisnis
+5. Pernyataan Rasional dalam Prinsip Arsitektur menyoroti nilai bisnis dari implementasi yang konsisten dengan prinsip dan memberikan panduan untuk keputusan yang sulit dengan penggerak atau tujuan yang bertentangan
+6. Pernyataan Implikasi dalam Prinsip Arsitektur memberikan garis besar tugas utama, sumber daya, dan potensi biaya bagi perusahaan untuk mengikuti prinsip tersebut; mereka juga memberikan masukan berharga untuk prakarsa transisi dan kegiatan perencanaan di masa depan
+7. Mendukung kegiatan Tata Kelola Arsitektur dalam hal:
+* — Memberikan "pendukung" untuk penilaian Kepatuhan Arsitektur standar di mana beberapa interpretasi diperbolehkan atau diperlukan
+* — Mendukung keputusan untuk memulai permintaan dispensasi di mana implikasi dari amandemen arsitektur tertentu tidak dapat diselesaikan dalam prosedur operasi lokal
+
+Prinsip saling terkait, dan perlu diterapkan sebagai satu set.
+
+Prinsip terkadang akan bersaing; misalnya, prinsip "aksesibilitas" dan "keamanan" cenderung bertentangan dengan keputusan. Setiap prinsip harus dipertimbangkan dalam konteks "semua hal lain dianggap sama".
+
+Kadang-kadang keputusan akan diperlukan untuk prinsip mana yang akan diutamakan pada masalah tertentu. Alasan untuk keputusan tersebut harus selalu didokumentasikan.
+
+Reaksi umum saat pertama kali membaca sebuah prinsip adalah "ini sudah jelas dan tidak perlu didokumentasikan". Fakta bahwa suatu prinsip tampak jelas dengan sendirinya tidak berarti bahwa pedoman dalam suatu prinsip diikuti. Memiliki prinsip yang tampak jelas membantu memastikan bahwa keputusan benar-benar mengikuti hasil yang diinginkan.
+
+Meskipun hukuman khusus tidak ditentukan dalam deklarasi prinsip, pelanggaran prinsip umumnya menyebabkan masalah operasional dan menghambat kemampuan organisasi untuk memenuhi misinya.
+
+## 20.6 Kumpulan Contoh Prinsip Arsitektur (Example Set of Architecture Principles)
+Terlalu banyak prinsip dapat mengurangi fleksibilitas arsitektur. Banyak organisasi lebih suka mendefinisikan prinsip tingkat tinggi saja, dan membatasi jumlahnya antara 10 dan 20.
+
+Contoh berikut mengilustrasikan konten khas dari seperangkat Prinsip Arsitektur, dan format yang direkomendasikan untuk mendefinisikannya, seperti yang dijelaskan di atas.
+
+### 20.6.1 Prinsip Bisnis (Business Principles)
+
+* Prinsip 1: Keutamaan Prinsip (Primacy of Principles)
+Pernyataan	: Prinsip-prinsip manajemen informasi ini berlaku untuk semua organisasi dalam perusahaan.
+Dasar Rasional	: Satu-satunya cara kita dapat memberikan tingkat kualitas informasi yang konsisten dan terukur kepada para pembuat keputusan adalah jika semua organisasi mematuhi prinsip-prinsip tersebut.
+Implikasi 		: 
+1. Tanpa prinsip ini, pengecualian, favoritisme, dan ketidakkonsistenan akanmerusak pengelolaan informasi dengan cepat
+2. Inisiatif manajemen informasi tidak akan dimulai sampai merekadiperiksa untuk memenuhi prinsip-prinsip
+3. Konflik dengan prinsip akan diselesaikan dengan mengubah kerangka inisiatif
+
+
+* Prinsip 2: Maksimalkan Manfaat bagi Perusahaan (Maximize Benefit to the Enterprise)
+Pernyataan		: Keputusan manajemen informasi dibuat untuk memberikan manfaat maksimal bagi perusahaan secara keseluruhan.
+Dasar Rasional		: Prinsip ini mewujudkan “pelayanan di atas diri sendiri”. Keputusan yang dibuat dari perspektif seluruh perusahaan memiliki nilai jangka panjang yang lebih besar daripada keputusan yang dibuat dari perspektif organisasi tertentu. Pengembalian maksimum aktif
+investasi membutuhkan keputusan manajemen informasi untuk dipatuhi penggerak dan prioritas di seluruh perusahaan. Tidak ada kelompok minoritas yang akan mengurangi manfaat keseluruhan. Namun, prinsip ini tidak akan menghalangi apapun kelompok minoritas untuk menyelesaikan pekerjaannya.
+
+Implikasi	:
+1. Mencapai manfaat maksimal di seluruh perusahaan akan membutuhkan perubahan dalam cara kita merencanakan dan mengelola informasi — teknologi saja tidak akan menghasilkan tentang perubahan ini
+2. Beberapa organisasi mungkin harus mengakui preferensi mereka sendiri untuk manfaat yang lebih besar dari seluruh perusahaan
+3. Prioritas pengembangan aplikasi harus ditetapkan oleh keseluruhan perusahaan untuk seluruh perusahaan
+4. Komponen aplikasi harus dibagikan di seluruh organisasi batasan
+5. Inisiatif manajemen informasi harus dilakukan sesuai dengan rencana perusahaan
+6. Organisasi individu harus mengejar manajemen informasi
+7. inisiatif yang sesuai dengan cetak biru dan prioritas yang ditetapkan oleh
+8. perusahaan. Rencana akan diubah sesuai kebutuhan.
+9. Saat kebutuhan muncul, prioritas harus disesuaikan; sebuah forum dengan komprehensif
+10. perwakilan perusahaan harus membuat keputusan ini
+
+
+* Prinsip 3: Manajemen Informasi adalah Urusan Semua Orang (Information Management is Everybody’s Business)
+* Prinsip 4: Kelangsungan Bisnis (Business Continuity)
+* Prinsip 5: Aplikasi Penggunaan Umum (Common Use Applications)
+* Prinsip 6: Orientasi Layanan (Service Orientation)
+* Prinsip 7: Kepatuhan terhadap Hukum (Compliance with Law)
+* Prinsip 8: Tanggung Jawab TI (IT Responsibility)
+* Prinsip 9: Perlindungan Kekayaan Intelektual (Protection of Intellectual Property)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ***
 
 
