@@ -3963,13 +3963,108 @@ Semua teknik ini adalah aplikasi ADM yang valid. Dikombinasikan bersama, mereka 
 # Bab 19
 # Menerapkan ADM di Lanskap Arsitektur
 
-19.1 Ikhtisar
+## 19.1 Ikhtisar (Overview)
 
-19.2 Arsitektur Lansekap
+Dalam perusahaan tipikal, banyak arsitektur akan dijelaskan dalam Lanskap Arsitektur kapan saja. Beberapa arsitektur akan memenuhi kebutuhan yang sangat spesifik; yang lain akan lebih umum. Beberapa akan membahas detail; beberapa akan memberikan gambaran besar. Untuk mengatasi kompleksitas ini, standar TOGAF menggunakan konsep level dan Enterprise Continuum untuk menyediakan kerangka kerja konseptual untuk mengatur Lanskap Arsitektur. Konsep-konsep ini terkait erat dengan pengorganisasian konten aktual di Architecture Repository dan setiap partisi arsitektur yang dibahas di Bagian V.
+
+## 19.2 Arsitektur Lansekap (Architecture Landscape)
+Level menyediakan kerangka kerja untuk membagi Lanskap Arsitektur menjadi tiga tingkat perincian:
+
+1. Arsitektur Strategis (Strategic Architecture) menyediakan kerangka pengorganisasian untuk aktivitas operasional dan perubahan dan memungkinkan penetapan arah pada tingkat eksekutif.
+2. Arsitektur Segmen  (Segment Architecture) menyediakan kerangka kerja pengorganisasian untuk aktivitas operasional dan perubahan dan memungkinkan penetapan arah dan pengembangan roadmap arsitektur yang efektif pada tingkat program atau portofolio.
+3. Arsitektur Kemampuan (Capability Architecture) menyediakan kerangka kerja pengorganisasian untuk aktivitas perubahan dan pengembangan peta jalan arsitektur yang efektif yang mewujudkan peningkatan kemampuan.
+
+Gambar 19-1 menunjukkan ringkasan model klasifikasi untuk Arsitektur Lanskap.
+
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/09b0f7de-6f37-457d-8488-2618b4cb87be)
+
+Kontinuum Arsitektur menyediakan metode untuk membagi setiap tingkat Lansekap Arsitektur (lihat Bagian 35.4.1) dengan abstraksi. Ini menawarkan cara yang konsisten untuk mendefinisikan dan memahami aturan umum, representasi, dan hubungan dalam arsitektur, termasuk ketertelusuran dan hubungan derivasi. Kontinuum Arsitektur menunjukkan hubungan dari elemen dasar hingga arsitektur khusus organisasi, seperti yang ditunjukkan pada Gambar 19-2.
+
+The Architecture Continuum adalah alat yang berguna untuk menemukan kesamaan dan menghilangkan redundansi yang tidak perlu.
+
+![image](https://github.com/nurkomarhidaya/Enterprise-Architecture-EA-/assets/36031213/21ceaaac-df7d-4d5c-b128-24a2cdddfd60)
+
+Levels dan Architecture Continuum menyediakan mekanisme komprehensif untuk menggambarkan dan mengklasifikasikan Landscape Arsitektur. Konsep-konsep ini dapat digunakan untuk mengatur Lanskap Arsitektur menjadi satu set arsitektur terkait dengan:
+
+* Kompleksitas yang dapat dikelola untuk setiap arsitektur atau solusi individu
+* Pengelompokan yang ditentukan
+* Hirarki dan struktur navigasi yang ditentukan
+* Proses, peran, dan tanggung jawab yang sesuai yang melekat pada setiap pengelompokan
+
+Tidak ada model pengorganisasian definitif untuk arsitektur, karena setiap perusahaan harus mengadopsi model yang mencerminkan model operasinya sendiri.
+
+## 19.3 Pengorganisasian Lanskap Arsitektur untuk Memahami Keadaan Perusahaan (Organizing the Architecture Landscape to Understand the State of the Enterprise)
+
+Karakteristik berikut biasanya digunakan untuk mengatur Lanskap Arsitektur:
+
+* **Luasnya (Breadth)** : area luas (materi pelajaran) umumnya merupakan karakteristik pengorganisasian utama untuk menggambarkan Lanskap Arsitektur
+
+ Arsitektur secara fungsional didekomposisi menjadi hierarki bidang atau segmen subjek tertentu.
+
+* **Kedalaman (Depth)**: dengan bidang studi yang lebih luas, detail yang lebih sedikit diperlukan untuk memastikan bahwa arsitektur memiliki ukuran dan kompleksitas yang dapat dikelola
+
+Bidang materi pelajaran yang lebih spesifik umumnya akan mengizinkan (dan membutuhkan) arsitektur yang lebih rinci.
+
+* **Waktu (Time)**: untuk keluasan dan kedalaman tertentu, suatu perusahaan dapat membuat Arsitektur Baseline dan sekumpulan Arsitektur Target yang merentang ke masa depan
+
+Arsitektur yang lebih luas dan kurang rinci umumnya akan berlaku untuk jangka waktu yang lebih lama dan dapat memberikan visi untuk perusahaan yang membentang lebih jauh ke masa depan.
+
+* **Kebaruan (Recency)**: terakhir, setiap tampilan arsitektur akan berkembang melalui siklus pengembangan yang akurasinya meningkat hingga akhirnya disetujui
+Setelah persetujuan, arsitektur akan mulai berkurang akurasinya jika tidak dipelihara secara aktif. Dalam beberapa kasus kebaruan dapat digunakan sebagai faktor pengorganisasian untuk arsitektur bersejarah.
 
 
+## 19.4 Mengembangkan Arsitektur di Berbagai Tingkat (Developing Architectures at Different Levels)
+
+Bagian sebelumnya telah mengidentifikasi bahwa berbagai jenis arsitektur diperlukan untuk memenuhi kebutuhan pemangku kepentingan yang berbeda di berbagai tingkat organisasi. Setiap arsitektur biasanya tidak ada dalam isolasi dan karena itu harus berada dalam hierarki tata kelola. Luas, arsitektur ringkasan menetapkan arah untuk arsitektur yang sempit dan terperinci.
+
+Sejumlah teknik dapat digunakan untuk menggunakan ADM sebagai proses yang mendukung hierarki arsitektur tersebut. Pada dasarnya ada dua strategi yang dapat diterapkan:
+
+1. Arsitektur pada level yang berbeda dapat dikembangkan melalui iterasi dalam satu siklus proses ADM
+2. Arsitektur pada level yang berbeda dapat dikembangkan melalui hirarki proses ADM, yang dijalankan secara bersamaan
+
+Pada skala ekstrem, salah satu dari dua opsi ini dapat diadopsi sepenuhnya. Dalam praktiknya, seorang arsitek mungkin perlu memadukan elemen masing-masing agar sesuai dengan persyaratan yang tepat dari Permintaan Pekerjaan Arsitektur mereka. Masing-masing pendekatan ini dijelaskan dalam Bab 18.
 
 ***
+# Bab 20
+# Prinsip Arsitektur (Architecture Principles)
+
+Bab ini menjelaskan prinsip-prinsip untuk digunakan dalam pengembangan Enterprise Architecture.
+
+## 20.1 Pendahuluan (Introduction)
+Prinsip adalah aturan dan pedoman umum, yang dimaksudkan untuk bertahan lama dan jarang diubah, yang menginformasikan dan mendukung cara yang ditetapkan organisasi untuk memenuhi misinya.
+
+Pada gilirannya, prinsip mungkin hanyalah salah satu elemen dalam sekumpulan ide terstruktur yang secara kolektif menentukan dan memandu organisasi, dari nilai hingga tindakan dan hasil.
+
+Tergantung pada organisasinya, prinsip-prinsip dapat ditetapkan dalam domain yang berbeda dan pada tingkat yang berbeda. Dua domain kunci menginformasikan pengembangan dan pemanfaatan arsitektur:
+
+* Prinsip Perusahaan (Enterprise Principles) memberikan dasar untuk pengambilan keputusan di seluruh perusahaan, dan menginformasikan bagaimana organisasi mulai memenuhi misinya
+
+Prinsip-prinsip tersebut umumnya ditemukan sebagai sarana untuk menyelaraskan pengambilan keputusan di seluruh organisasi. Secara khusus, mereka adalah elemen kunci dalam strategi Tata Kelola Arsitektur yang sukses (lihatBab 44).
+
+Dalam domain yang luas dari prinsip-prinsip perusahaan, adalah umum untuk memiliki prinsip anak perusahaan dalam bisnis atau unit organisasi. Contohnya termasuk TI, SDM, operasi domestik, atau operasi luar negeri. Prinsip-prinsip ini memberikan dasar untuk pengambilan keputusan dalam domain anak perusahaan dan akan menginformasikan pengembangan arsitektur dalam domain tersebut. Perawatan harus diambil untuk memastikan bahwa prinsip-prinsip yang digunakan untuk menginformasikan pengembangan arsitektur selaras dengan konteks organisasi Kemampuan Arsitektur.
+
+
+* Prinsip Arsitektur (Architecture Principles) seperangkat prinsip yang berhubungan dengan pekerjaan arsitektur
+
+Mereka mencerminkan tingkat konsensus di seluruh perusahaan, dan mewujudkan semangat dan pemikiran prinsip-prinsip perusahaan yang ada. Prinsip Arsitektur mengatur proses arsitektur, yang memengaruhi pengembangan, pemeliharaan, dan penggunaan Arsitektur Perusahaan.
+
+Merupakan hal yang umum untuk memiliki kumpulan prinsip yang membentuk hierarki, di mana prinsip segmen akan diinformasikan oleh, dan dijabarkan, prinsip di tingkat perusahaan. Prinsip Arsitektur akan diinformasikan dan dibatasi oleh prinsip perusahaan.
+
+Prinsip Arsitektur dapat menyatakan kembali panduan perusahaan lain dalam istilah dan bentuk yang secara efektif memandu pengembangan arsitektur.
+Sisa dari bagian ini membahas secara eksklusif Prinsip Arsitektur.
+
+
+## 20.2 Karakteristik Prinsip Arsitektur (Characteristics of Architecture Principles)
+Prinsip Arsitektur menentukan aturan umum yang mendasari dan pedoman untuk penggunaan dan penyebaran semua sumber daya dan aset TI di seluruh perusahaan. Mereka mencerminkan tingkat konsensus di antara berbagai elemen perusahaan, dan menjadi dasar untuk membuat keputusan TI di masa mendatang.
+
+Setiap Prinsip Arsitektur harus secara jelas terkait kembali ke tujuan bisnis dan penggerak arsitektur utama.
+
+
+## 20.3 Komponen Prinsip Arsitektur (Components of Architecture Principles)
+Sangat berguna untuk memiliki cara standar dalam mendefinisikan prinsip. Selain pernyataan definisi, setiap prinsip harus memiliki pernyataan rasional dan implikasi terkait, baik untuk mempromosikan pemahaman dan penerimaan prinsip itu sendiri, dan untuk mendukung penggunaan prinsip dalam menjelaskan dan membenarkan mengapa keputusan tertentu dibuat.
+
+***
+
 
 
 
