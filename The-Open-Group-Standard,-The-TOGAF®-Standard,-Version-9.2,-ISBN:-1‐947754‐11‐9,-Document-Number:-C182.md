@@ -4138,16 +4138,21 @@ Contoh berikut mengilustrasikan konten khas dari seperangkat Prinsip Arsitektur,
 ### 20.6.1 Prinsip Bisnis (Business Principles)
 
 * Prinsip 1: Keutamaan Prinsip (Primacy of Principles)
+
 Pernyataan	: Prinsip-prinsip manajemen informasi ini berlaku untuk semua organisasi dalam perusahaan.
+
 Dasar Rasional	: Satu-satunya cara kita dapat memberikan tingkat kualitas informasi yang konsisten dan terukur kepada para pembuat keputusan adalah jika semua organisasi mematuhi prinsip-prinsip tersebut.
-Implikasi 		: 
+
+Implikasi 	: 
 1. Tanpa prinsip ini, pengecualian, favoritisme, dan ketidakkonsistenan akanmerusak pengelolaan informasi dengan cepat
 2. Inisiatif manajemen informasi tidak akan dimulai sampai merekadiperiksa untuk memenuhi prinsip-prinsip
 3. Konflik dengan prinsip akan diselesaikan dengan mengubah kerangka inisiatif
 
 
 * Prinsip 2: Maksimalkan Manfaat bagi Perusahaan (Maximize Benefit to the Enterprise)
+
 Pernyataan		: Keputusan manajemen informasi dibuat untuk memberikan manfaat maksimal bagi perusahaan secara keseluruhan.
+
 Dasar Rasional		: Prinsip ini mewujudkan “pelayanan di atas diri sendiri”. Keputusan yang dibuat dari perspektif seluruh perusahaan memiliki nilai jangka panjang yang lebih besar daripada keputusan yang dibuat dari perspektif organisasi tertentu. Pengembalian maksimum aktif
 investasi membutuhkan keputusan manajemen informasi untuk dipatuhi penggerak dan prioritas di seluruh perusahaan. Tidak ada kelompok minoritas yang akan mengurangi manfaat keseluruhan. Namun, prinsip ini tidak akan menghalangi apapun kelompok minoritas untuk menyelesaikan pekerjaannya.
 
