@@ -96,7 +96,7 @@ Arsitektur Perusahaan yang efektif dapat membawa manfaat penting bagi organisasi
 * Mengurangi kompleksitas dalam bisnis dan TI
 * Pengembalian investasi maksimum dalam bisnis yang ada dan infrastruktur TI
 * Fleksibilitas untuk membuat, membeli, atau mengalihdayakan bisnis dan solusi TI
-* Mengurangi risiko secara keseluruhan dalam investasi baru dan biaya kepemilikannya
+* Mengurangi risiko dalam berinvestasi baru dan biaya kepemilikannya
 
 **4. Pengadaan yang lebih cepat, sederhana, dan lebih murah:**
 * Keputusan pembelian lebih sederhana, karena informasi yang mengatur pengadaan sudah tersedia dalam rencana yang koheren
