@@ -4169,13 +4169,13 @@ Implikasi	:
 10. perwakilan perusahaan harus membuat keputusan ini
 
 
-* Prinsip 3: Manajemen Informasi adalah Urusan Semua Orang (Information Management is Everybody’s Business)
-* Prinsip 4: Kelangsungan Bisnis (Business Continuity)
-* Prinsip 5: Aplikasi Penggunaan Umum (Common Use Applications)
-* Prinsip 6: Orientasi Layanan (Service Orientation)
-* Prinsip 7: Kepatuhan terhadap Hukum (Compliance with Law)
-* Prinsip 8: Tanggung Jawab TI (IT Responsibility)
-* Prinsip 9: Perlindungan Kekayaan Intelektual (Protection of Intellectual Property)
+*** Prinsip 3: Manajemen Informasi adalah Urusan Semua Orang (Information Management is Everybody’s Business)**
+*** Prinsip 4: Kelangsungan Bisnis (Business Continuity)**
+*** Prinsip 5: Aplikasi Penggunaan Umum (Common Use Applications)**
+*** Prinsip 6: Orientasi Layanan (Service Orientation)**
+*** Prinsip 7: Kepatuhan terhadap Hukum (Compliance with Law)**
+*** Prinsip 8: Tanggung Jawab TI (IT Responsibility)**
+*** Prinsip 9: Perlindungan Kekayaan Intelektual (Protection of Intellectual Property)**
 
 
 
