@@ -4250,7 +4250,13 @@ Implikasi:
 1. Kebijakan keamanan, yang mengatur aktor manusia dan TI, akan diperlukan untuk itu secara substansial dapat meningkatkan perlindungan IP; ini harus mampu keduanya menghindari kompromi dan mengurangi kewajiban
 1. Sumber daya tentang kebijakan semacam itu dapat ditemukan di SANS Institute (lihat [www.sans.org/security-resources/policies](http://www.sans.org/security-resources/policies))
 
+### 20.6.2 Prinsip Data (Data Principles)
+####  Prinsip 10 : Data adalah Aset (Data is an Asset)
 
+
+### 20.6.3 Prinsip Penerapan (Application Principles)
+
+### 20.6.4 Prinsip Teknologi
 
 
 
