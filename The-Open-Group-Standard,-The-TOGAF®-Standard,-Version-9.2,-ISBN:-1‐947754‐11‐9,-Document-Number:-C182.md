@@ -4169,14 +4169,73 @@ Implikasi	:
 10. perwakilan perusahaan harus membuat keputusan ini
 
 
-** Prinsip 3: Manajemen Informasi adalah Urusan Semua Orang (Information Management is Everybody’s Business)*
+* Prinsip 3: Manajemen Informasi adalah Urusan Semua Orang (Information Management is Everybody’s Business)
+Pernyataan	: Semua organisasi dalam perusahaan berpartisipasi dalam keputusan manajemen informasi yang diperlukan untuk mencapai tujuan bisnis.
 
-** Prinsip 4: Kelangsungan Bisnis (Business Continuity)**
-** Prinsip 5: Aplikasi Penggunaan Umum (Common Use Applications)**
-** Prinsip 6: Orientasi Layanan (Service Orientation)**
-** Prinsip 7: Kepatuhan terhadap Hukum (Compliance with Law)**
-** Prinsip 8: Tanggung Jawab TI (IT Responsibility)**
-** Prinsip 9: Perlindungan Kekayaan Intelektual (Protection of Intellectual Property)**
+Rasional	: Pengguna informasi adalah pemangku kepentingan utama, atau pelanggan, dalam penerapan teknologi untuk memenuhi kebutuhan bisnis. Untuk memastikan informasi manajemen selaras dengan bisnis, semua organisasi dalam perusahaan harus terlibat dalam semua aspek lingkungan informasi. Bisnis ahli dari seluruh perusahaan dan staf teknis yang bertanggung jawab mengembangkan dan mempertahankan lingkungan informasi perlu datang bersama sebagai tim untuk bersama-sama menentukan tujuan dan sasaran TI.
+
+Implikasi	:
+1. Untuk beroperasi sebagai sebuah tim, setiap pemangku kepentingan, atau pelanggan, perlu menerima tanggung jawab untuk mengembangkan lingkungan informasi
+1. Komitmen sumber daya akan diperlukan untuk menerapkan prinsip ini
+
+
+* Prinsip 4: Kelangsungan Bisnis (Business Continuity)
+Pernyataan	: Operasi perusahaan dipertahankan meskipun ada gangguan sistem.
+
+Rasional	: Saat operasi sistem menjadi lebih menyebar, kita menjadi lebih bergantung padanya; oleh karena itu, kita harus mempertimbangkan keandalan sistem tersebut secara menyeluruh desain dan penggunaan mereka. Tempat bisnis di seluruh perusahaan harus disediakan dengan kemampuan untuk melanjutkan fungsi bisnis mereka terlepas dari peristiwa eksternal. Kegagalan perangkat keras, bencana alam, dan kerusakan data tidak diperbolehkan untuk  mengganggu atau menghentikan kegiatan perusahaan. Perusahaan fungsi bisnis harus mampu beroperasi pada informasi alternatif mekanisme pengiriman.
+
+Implikasi	:
+1. Ketergantungan pada aplikasi sistem bersama mengamanatkan bahwa risiko gangguan bisnis harus ditetapkan terlebih dahulu dan dikelola Manajemen termasuk tetapi tidak terbatas pada tinjauan berkala, pengujian untuk kerentanan dan keterpaparan, atau merancang layanan mission-critical untuk
+memastikan kelangsungan fungsi bisnis melalui redundan atau alternatif kemampuan.
+1. Pemulihan, redundansi, dan pemeliharaan harus ditangani diwak tu desain
+1. Aplikasi harus dinilai untuk kekritisan dan dampak pada misi perusahaan, untuk menentukan tingkat kontinuitas diperlukan dan rencana pemulihan yang sesuai apa yang diperlukan
+
+
+
+* Prinsip 5: Aplikasi Penggunaan Umum (Common Use Applications)
+Pernyataan	: Pengembangan aplikasi yang digunakan di seluruh perusahaan lebih disukai daripada pengembangan aplikasi serupa atau duplikat yang hanya disediakan untuk suatu organisasi tertentu.
+
+Rasional	: Kemampuan duplikat mahal dan memperbanyak data yang bertentangan.
+
+Implikasi	:
+1. Organisasi yang bergantung pada kemampuan yang tidak melayani seluruh perusahaan harus berubah menjadi pengganti di seluruh perusahaan
+kemampuan; ini akan membutuhkan pembentukan dan kepatuhan terhadap suatu kebijakan membutuhkan ini
+1. Organisasi tidak akan diizinkan untuk mengembangkan kemampuan mereka sendiri penggunaan yang mirip/duplikat dengan kemampuan seluruh perusahaan; di dalam cara, pengeluaran sumber daya yang langka untuk mengembangkan dasarnya sama kemampuan dengan cara yang sedikit berbeda akan berkurang
+1. Data dan informasi yang digunakan perusahaan untuk mendukung pengambilan keputusan akan distandarisasi ke tingkat yang jauh lebih besar dari sebelumnya.
+ 
+Hal ini dikarenakan semakin kecil kemampuan organisasi yang dihasilkan data yang berbeda (yang tidak dibagi di antara organisasi lain) akan digantikan oleh kapabilitas seluruh perusahaan. Dorongan untuk menambah serangkaian kapabilitas di seluruh perusahaan mungkin berasal dari organisasi membuat kasus yang meyakinkan untuk nilai data / informasi sebelumnya diproduksi oleh kemampuan organisasinya, tetapi hasilnya kapabilitas akan menjadi bagian dari sistem seluruh perusahaan, dan data yang dihasilkannya akan dibagikan ke seluruh perusahaan.
+
+
+* Prinsip 6: Orientasi Layanan (Service Orientation)
+Pernyataan	: Arsitektur didasarkan pada desain layanan yang mencerminkan aktivitas bisnis dunia nyata yang terdiri dari bisnis perusahaan (atau antar perusahaan). proses.
+
+Rasional	: Orientasi layanan memberikan kelincahan perusahaan dan Aliran Informasi Tanpa Batas.
+
+Implikasi:
+1. Representasi layanan menggunakan deskripsi bisnis untuk menyediakan konteks (yaitu, proses bisnis, tujuan, aturan, kebijakan, antarmuka layanan, dan layanan).
+komponen) dan mengimplementasikan layanan menggunakan orkestrasi layanan
+1. Orientasi layanan menempatkan persyaratan unik pada infrastruktur, dan implementasi harus menggunakan standar terbuka untuk mewujudkan interoperabilitas dan transparansi lokasi
+1. Implementasi bersifat spesifik lingkungan; mereka dibatasi atau diaktifkan oleh konteks dan harus dijelaskan dalam konteks itu
+1. Tata kelola representasi dan implementasi layanan yang kuat adalah diperlukan
+1. Diperlukan "Uji Litmus", yang menentukan "pelayanan yang baik".
+
+
+* Prinsip 7: Kepatuhan terhadap Hukum (Compliance with Law)
+Pernyataan	: Proses manajemen informasi perusahaan mematuhi semua undang-undang, kebijakan, dan peraturan yang relevan.
+Rasional	: Kebijakan perusahaan adalah untuk mematuhi hukum, kebijakan, dan peraturan. Ini tidak akan menghalangi perbaikan proses bisnis yang mengarah pada perubahan kebijakan dan peraturan.
+
+Implikasi:
+1. Perusahaan harus berhati-hati untuk mematuhi undang-undang, peraturan, dan kebijakan eksternal mengenai pengumpulan, penyimpanan, dan pengelolaan data
+1. Pendidikan dan akses ke aturan Efisiensi, kebutuhan, dan akal sehat bukanlah satu-satunya pendorong. Perubahan dalam hukum dan perubahan peraturan dapat mendorong perubahan dalam proses kita atau aplikasi.
+
+
+* Prinsip 8: Tanggung Jawab TI (IT Responsibility)
+Pernyataan	: Organisasi TI bertanggung jawab untuk memiliki dan menerapkan proses dan infrastruktur TI yang memungkinkan solusi untuk memenuhi persyaratan yang ditentukan pengguna fungsionalitas, tingkat layanan, biaya, dan waktu pengiriman.
+
+Dasar Rasional	: Menyelaraskan harapan secara efektif dengan kemampuan dan biaya sehingga semua proyek hemat biaya. Solusi yang efisien dan efektif memiliki biaya yang masuk akal dan jelas manfaat.
+
+
+* Prinsip 9: Perlindungan Kekayaan Intelektual (Protection of Intellectual Property)
 
 
 
