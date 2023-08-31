@@ -4234,10 +4234,21 @@ Pernyataan	: Organisasi TI bertanggung jawab untuk memiliki dan menerapkan prose
 
 Dasar Rasional	: Menyelaraskan harapan secara efektif dengan kemampuan dan biaya sehingga semua proyek hemat biaya. Solusi yang efisien dan efektif memiliki biaya yang masuk akal dan jelas manfaat.
 
+Implikasi	:
+1. Sebuah proses harus dibuat untuk memprioritaskan proyek
+1. Fungsi TI harus mendefinisikan proses untuk mengelola unit bisnis harapan
+1. Model data, aplikasi, dan teknologi harus dibuat agar memungkinkan solusi kualitas terintegrasi dan untuk memaksimalkan hasil
 
 * Prinsip 9: Perlindungan Kekayaan Intelektual (Protection of Intellectual Property)
 
+Pernyataan	: Kekayaan Intelektual (IP) perusahaan harus dilindungi. Perlindungan ini harus tercermin dalam arsitektur, implementasi, dan tata kelola TI proses.
 
+Rasional	: Sebagian besar IP perusahaan dihosting di domain TI.
+
+Implikasi:
+1. Sementara perlindungan aset IP adalah urusan semua orang, sebagian besar perlindungan sebenarnya diimplementasikan dalam domain TI — bahkan kepercayaan pada non-TI proses dapat dikelola oleh proses TI (email, catatan wajib, dll.)
+1. Kebijakan keamanan, yang mengatur aktor manusia dan TI, akan diperlukan untuk itu secara substansial dapat meningkatkan perlindungan IP; ini harus mampu keduanya menghindari kompromi dan mengurangi kewajiban
+1. Sumber daya tentang kebijakan semacam itu dapat ditemukan di SANS Institute (lihat [www.sans.org/security-resources/policies](http://www.sans.org/security-resources/policies))
 
 
 
